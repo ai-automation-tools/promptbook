@@ -5,7 +5,7 @@ tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 upstream:
   match: exact
-  repo: affaan-m/everything-claude-code
+  repo: affaan-m/ECC
   path: agents/refactor-cleaner.md
   ref: 3f14a103a8694e51c1df9a806217a6d0b5f7a6f7
   checked: 2026-11-18

@@ -30,7 +30,7 @@ Every file carries an `upstream:` block (`scripts/attribute-upstream.mjs --agent
 `exact` copies, a few `similar`, and a few `unknown` (our own). Sources:
 `VoltAgent/awesome-claude-code-subagents` (46), `wshobson/agents` (13),
 `anthropics/claude-plugins-official` (11), `davila7/claude-code-templates` (22),
-`github/awesome-copilot` (17), `affaan-m/everything-claude-code` (4), `0xfurai/claude-code-subagents` (3). The
+`github/awesome-copilot` (17), `affaan-m/ECC` (4), `0xfurai/claude-code-subagents` (3). The
 Monday drift check compares the `exact` and `similar` ones with their upstream and the Saturday
 roadmap job resyncs drifted ones (`scripts/resync-upstream.mjs 2_Agents/<path>`).
 

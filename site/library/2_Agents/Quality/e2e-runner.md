@@ -5,7 +5,7 @@ tools: Read, Write, Edit, Bash, Grep, Glob
 model: sonnet
 upstream:
   match: exact
-  repo: affaan-m/everything-claude-code
+  repo: affaan-m/ECC
   path: agents/e2e-runner.md
   license: MIT
   ref: 4adeee6732a12d1540f49a4d50a38ce8c97f9a53
