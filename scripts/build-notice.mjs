@@ -22,7 +22,7 @@ const END = "--- End of generated list. ---";
 /** The copyright line of each MIT-licensed source repo of agents, prompts and system prompts. */
 export const COPYRIGHT = {
   "0xfurai/claude-code-subagents": "Copyright (c) 2025 0xfurai",
-  "affaan-m/everything-claude-code": "Copyright (c) 2026 Affaan Mustafa",
+  "affaan-m/ECC": "Copyright (c) 2026 Affaan Mustafa",
   "anomalyco/opencode": "Copyright (c) 2025 opencode",
   "anthropics/claude-code-action": "Copyright (c) 2025 Anthropic, PBC",
   "anthropics/claude-cookbooks": "Copyright (c) 2023 Anthropic",

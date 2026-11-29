@@ -4,6 +4,19 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-11-28 — Follow the everything-claude-code rename to affaan-m/ECC
+
+**Provenance**
+- The four agents copied from Affaan Mustafa's collection (`2_Agents/Development/{build-error-resolver,planner,refactor-cleaner}.md`, `Quality/e2e-runner.md`) name `upstream.repo: affaan-m/ECC`, the repo's name since its rename (GitHub still redirects the old one). Same paths, same MIT licence; `ref` and `checked` untouched.
+- `scripts/build-notice.mjs` keys the copyright line on `affaan-m/ECC`, and `NOTICE` is regenerated. `2_Agents/README.md`'s source count follows. The `sickn33` and `xfstudio` library cards still say `everything-claude-code` because they quote upstream READMEs verbatim. `api/upstream-status.json` picks the new name up on the next Monday drift run.
+
+**Drift**
+- `Design/archify`, the one `behind` skill, was not resynced: upstream relicensed it from MIT to Apache-2.0 on 2026-10-25 and grew it to 601 files. Asked in `docs/OPEN-QUESTIONS.md`. The resync and drift scripts skip the licence comparison when a skill folder has its own LICENSE, which is why the report said `behind` rather than `relicensed`; queued under **Upkeep**.
+
+_Touched: `site/library/2_Agents/` (4 agents, README), `scripts/build-notice.mjs`, `NOTICE`, `site/api/prompt-index.json`, `docs/ROADMAP.md`, `docs/OPEN-QUESTIONS.md`_
+
+---
+
 ## 2026-11-28 — Library refresh — prompts and agents
 
 No library file changed. All 116 agents in `2_Agents/` are `current` in `upstream-status.json` (checked 2026-11-23), and no resync PR is open. All 12 prompt source repos and 6 agent source repos still exist, are not archived and keep an MIT or Apache-2.0 licence. One rename found: `affaan-m/everything-claude-code` is now `affaan-m/ECC`; left as is because `NOTICE` and `scripts/build-notice.mjs` key on the old name, queued on the roadmap under **Upkeep**.

@@ -20,7 +20,7 @@ repository license.
   3 in site/library/2_Agents/
 - aaif-goose/goose: Apache License, Version 2.0
   2 in site/library/5_System_Prompts/
-- affaan-m/everything-claude-code: MIT License, Copyright (c) 2026 Affaan Mustafa
+- affaan-m/ECC: MIT License, Copyright (c) 2026 Affaan Mustafa
   4 in site/library/2_Agents/
 - anomalyco/opencode: MIT License, Copyright (c) 2025 opencode
   5 in site/library/5_System_Prompts/
