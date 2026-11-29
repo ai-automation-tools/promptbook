@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-11-28 — Library data-flow diagram refreshed
+
+Re-read the 11 cited files that changed and re-pinned `docs/diagrams/library-data-flow.json`: line ranges moved (the index walk now lives in `lib/library.ts`, pack ZIPs are cached), the duplicate-copy rule now includes the subcategory, and the MCP card notes full-text search and fenced library text (org upkeep).
+
+---
+
 ## 2026-11-28 — Library refresh — prompts and agents
 
 No library file changed. All 116 agents in `2_Agents/` are `current` in `upstream-status.json` (checked 2026-11-23), and no resync PR is open. All 12 prompt source repos and 6 agent source repos still exist, are not archived and keep an MIT or Apache-2.0 licence. One rename found: `affaan-m/everything-claude-code` is now `affaan-m/ECC`; left as is because `NOTICE` and `scripts/build-notice.mjs` key on the old name, queued on the roadmap under **Upkeep**.
