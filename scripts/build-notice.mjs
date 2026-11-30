@@ -35,6 +35,7 @@ export const COPYRIGHT = {
   "openai/openai-cookbook": "Copyright (c) 2025 OpenAI",
   "pnp/copilot-prompts": "Copyright (c) 2024 Microsoft 365 & Power Platform Community",
   "rockbenben/ChatGPT-Shortcut": "Copyright (c) 2023 rockbenben",
+  "Vincentwei1021/mg-styles-15": "Copyright (c) 2026 Vincentwei1021",
   "VoltAgent/awesome-claude-code-subagents": "Copyright (c) 2025 VoltAgent",
   "wshobson/agents": "Copyright (c) 2024 Seth Hobson",
 };
