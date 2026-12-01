@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-01 — Library: new skills
+
+- Four skill library cards in `3_Skills/Libraries/`, each describing and linking its repo (nothing copied but the README): `garrytan/gstack` (MIT; review, QA and destructive-command-guard workflow), `nestjs/agent-skills` (MIT; NestJS's own skills), `NVIDIA/skills` (Apache-2.0; CUDA, robotics, simulation, RAG) and `EL4CTEO/blender-skills` (MIT; Blender 3D pipelines).
+
+---
+
 ## 2026-11-30 — Library: new prompts
 
 - New collection `4_Prompts/MG_Styles_15/General/`: five of the fifteen 10-second motion-design film prompts from `Vincentwei1021/mg-styles-15` (MIT): flat vector, cyberpunk HUD, synthwave/VHS, pixel art, Bauhaus. Each is the repo's `prompts/` text unchanged inside the house wrapper (`match: similar`). NOTICE and the `COPYRIGHT` map carry the new source.

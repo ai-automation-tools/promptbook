@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-11-30T22:02:08.144Z",
-  "promptCount": 897,
+  "buildTime": "2026-12-01T22:04:38.235Z",
+  "promptCount": 901,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -4407,6 +4407,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Libraries/el4cteo-blender-skills.md",
+      "title": "EL4CTEO/blender-skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "el4cteo-blender-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "blender",
+        "3d",
+        "pbr"
+      ],
+      "contentPreview": "# EL4CTEO/blender-skills\n\nProfessional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.\n\nA s",
+      "lastModified": "2026-12-01T22:03:03.177Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Libraries/elastic-agent-skills.md",
       "title": "elastic/agent-skills",
       "section": "3_Skills",
@@ -4489,6 +4506,23 @@
       ],
       "contentPreview": "# firebase/agent-skills\n\nAgent Skills for Firebase\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/firebase/agent-skills). Promptbook keeps one card for it",
       "lastModified": "2026-11-18T23:07:28.096Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/garrytan-gstack.md",
+      "title": "garrytan/gstack",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "garrytan-gstack",
+      "tags": [
+        "skill",
+        "skill-library",
+        "code-review",
+        "qa",
+        "claude-code"
+      ],
+      "contentPreview": "# garrytan/gstack\n\nShip agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.\n\nA skill library: brow",
+      "lastModified": "2026-12-01T22:03:10.727Z",
       "isUserOwned": false
     },
     {
@@ -4824,6 +4858,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Libraries/nestjs-agent-skills.md",
+      "title": "nestjs/agent-skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "nestjs-agent-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "nestjs",
+        "nodejs",
+        "typescript"
+      ],
+      "contentPreview": "# nestjs/agent-skills\n\nAgent skills for Nest framework (node.js) 🕵️‍♂️\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/nestjs/agent-skills). Promptbook ke",
+      "lastModified": "2026-12-01T22:03:38.785Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Libraries/netlify-context-and-tools.md",
       "title": "netlify/context-and-tools",
       "section": "3_Skills",
@@ -4855,6 +4906,24 @@
       ],
       "contentPreview": "# nextlevelbuilder/ui-ux-pro-max-skill\n\nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\nA skill library: browse and install its skills from [t",
       "lastModified": "2026-11-18T23:07:28.099Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/nvidia-skills.md",
+      "title": "NVIDIA/skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "nvidia-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "nvidia",
+        "cuda",
+        "robotics",
+        "rag"
+      ],
+      "contentPreview": "# NVIDIA/skills\n\nAgent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.\n\n",
+      "lastModified": "2026-12-01T22:03:42.574Z",
       "isUserOwned": false
     },
     {
