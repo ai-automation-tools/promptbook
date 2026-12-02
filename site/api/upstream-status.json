@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "items": {
     "2_Agents/AI_ML/AI_Engineering_SMEs/ai-engineer.md": {
       "verdict": "current",
@@ -548,11 +548,11 @@
       "extra": 0
     },
     "2_Agents/Development/Backend/typescript-mcp-expert.md": {
-      "verdict": "current",
+      "verdict": "behind",
       "repo": "github/awesome-copilot",
       "path": "agents/typescript-mcp-expert.agent.md",
       "branch": "main",
-      "extra": 0
+      "extra": 0.89
     },
     "2_Agents/Development/Backend/typescript-pro.md": {
       "verdict": "current",
@@ -570,7 +570,7 @@
     },
     "2_Agents/Development/build-error-resolver.md": {
       "verdict": "current",
-      "repo": "affaan-m/everything-claude-code",
+      "repo": "affaan-m/ECC",
       "path": "agents/build-error-resolver.md",
       "branch": "main",
       "extra": 0
@@ -619,14 +619,14 @@
     },
     "2_Agents/Development/planner.md": {
       "verdict": "current",
-      "repo": "affaan-m/everything-claude-code",
+      "repo": "affaan-m/ECC",
       "path": "agents/planner.md",
       "branch": "main",
       "extra": 0
     },
     "2_Agents/Development/refactor-cleaner.md": {
       "verdict": "current",
-      "repo": "affaan-m/everything-claude-code",
+      "repo": "affaan-m/ECC",
       "path": "agents/refactor-cleaner.md",
       "branch": "main",
       "extra": 0
@@ -752,7 +752,7 @@
     },
     "2_Agents/Quality/e2e-runner.md": {
       "verdict": "current",
-      "repo": "affaan-m/everything-claude-code",
+      "repo": "affaan-m/ECC",
       "path": "agents/e2e-runner.md",
       "branch": "main",
       "extra": 0

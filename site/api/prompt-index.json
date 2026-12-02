@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-01T22:04:38.235Z",
+  "buildTime": "2026-12-02T19:48:28.467Z",
   "promptCount": 901,
   "prompts": [
     {
@@ -3926,9 +3926,9 @@
         "agents",
         "workflow"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-11-30",
       "contentPreview": "\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## FIRST: Restore Project State\n\n**Before continuing**, resolve the plan this task owns:\n\n1. U",
-      "lastModified": "2026-11-18T16:31:36.841Z",
+      "lastModified": "2026-12-02T19:48:03.358Z",
       "isUserOwned": false
     },
     {
@@ -4420,7 +4420,7 @@
         "pbr"
       ],
       "contentPreview": "# EL4CTEO/blender-skills\n\nProfessional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.\n\nA s",
-      "lastModified": "2026-12-01T22:03:03.177Z",
+      "lastModified": "2026-12-02T19:48:04.331Z",
       "isUserOwned": false
     },
     {
@@ -4522,7 +4522,7 @@
         "claude-code"
       ],
       "contentPreview": "# garrytan/gstack\n\nShip agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.\n\nA skill library: brow",
-      "lastModified": "2026-12-01T22:03:10.727Z",
+      "lastModified": "2026-12-02T19:48:04.331Z",
       "isUserOwned": false
     },
     {
@@ -4871,7 +4871,7 @@
         "typescript"
       ],
       "contentPreview": "# nestjs/agent-skills\n\nAgent skills for Nest framework (node.js) 🕵️‍♂️\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/nestjs/agent-skills). Promptbook ke",
-      "lastModified": "2026-12-01T22:03:38.785Z",
+      "lastModified": "2026-12-02T19:48:04.332Z",
       "isUserOwned": false
     },
     {
@@ -4923,7 +4923,7 @@
         "rag"
       ],
       "contentPreview": "# NVIDIA/skills\n\nAgent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.\n\n",
-      "lastModified": "2026-12-01T22:03:42.574Z",
+      "lastModified": "2026-12-02T19:48:04.333Z",
       "isUserOwned": false
     },
     {
