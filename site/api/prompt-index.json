@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-02T19:48:28.467Z",
-  "promptCount": 901,
+  "buildTime": "2026-12-02T22:04:14.389Z",
+  "promptCount": 905,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -321,6 +321,26 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/API_Providers/mastra-guide.md",
+      "title": "🧭 Mastra Guide: TypeScript Framework for AI Agents and Workflows",
+      "section": "1_Guides",
+      "category": "API_Providers",
+      "subcategory": "mastra-guide",
+      "tags": [
+        "agent-guides",
+        "mastra",
+        "typescript",
+        "agents",
+        "workflows",
+        "mcp",
+        "framework"
+      ],
+      "checked": "2026-12-02",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-02 - Checked against the Mastra README; API details live in mastra.ai/docs -->\n\n# Mastra Guide\n\nMastra is a TypeScript framework for AI agents and applications. It plugs in",
+      "lastModified": "2026-12-02T22:04:02.237Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/API_Providers/mcp-python-sdk-guide.md",
       "title": "🐍 MCP Python SDK Guide: Build a Server and Client",
       "section": "1_Guides",
@@ -570,6 +590,26 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/CLI_Tools/antigravity-cli-guide.md",
+      "title": "🛸 Antigravity CLI Guide: Google's Terminal Agent (agy)",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "antigravity-cli-guide",
+      "tags": [
+        "agent-guides",
+        "antigravity",
+        "google",
+        "cli",
+        "coding-agent",
+        "headless",
+        "acp"
+      ],
+      "checked": "2026-12-02",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-02 - Checked against the repo README and CHANGELOG (v1.5.22) -->\n\n# Antigravity CLI Guide\n\nAntigravity CLI (`agy`) is the terminal front end of Google's Antigravity 2.0 age",
+      "lastModified": "2026-12-02T22:03:43.329Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/CLI_Tools/bito_cli_guide.md",
       "title": "💻 Bito CLI Guide",
       "section": "1_Guides",
@@ -656,6 +696,26 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/CLI_Tools/fx-guide.md",
+      "title": "⚡ fx Guide: Vercel Labs' Native Terminal Coding Agent",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "fx-guide",
+      "tags": [
+        "agent-guides",
+        "fx",
+        "vercel",
+        "cli",
+        "coding-agent",
+        "acp",
+        "mcp"
+      ],
+      "checked": "2026-12-02",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-02 - Checked against the fx README and the fx.sh docs (Markdown versions) -->\n\n# fx Guide\n\nfx is Vercel Labs' coding agent for the terminal: one native binary written in Zi",
+      "lastModified": "2026-12-02T22:03:24.966Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/CLI_Tools/goose-guide.md",
       "title": "🪿 goose Guide",
       "section": "1_Guides",
@@ -726,6 +786,25 @@
       ],
       "contentPreview": "\n# LocalAI CLI Tools\n\n## Overview\nLocalAI is a drop-in replacement REST API that’s compatible with OpenAI API specifications for local inferencing. It allows you to run LLMs, generate images, or perfo",
       "lastModified": "2026-10-26T15:19:23.500Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "1_Guides/CLI_Tools/modern-web-guidance-guide.md",
+      "title": "🌐 Modern Web Guidance Guide: Steer Coding Agents to Modern Web APIs",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "modern-web-guidance-guide",
+      "tags": [
+        "agent-guides",
+        "modern-web-guidance",
+        "chrome",
+        "skills",
+        "cli",
+        "web-platform"
+      ],
+      "checked": "2026-12-02",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-02 - Checked against the repo README -->\n\n# Modern Web Guidance Guide\n\nModern Web Guidance is a skill plus a small CLI that puts current web-platform guidance into your\ncod",
+      "lastModified": "2026-12-02T22:03:52.781Z",
       "isUserOwned": false
     },
     {
