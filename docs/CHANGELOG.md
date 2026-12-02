@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-11-30 — Library: new prompts
+
+- New collection `4_Prompts/MG_Styles_15/General/`: five of the fifteen 10-second motion-design film prompts from `Vincentwei1021/mg-styles-15` (MIT): flat vector, cyberpunk HUD, synthwave/VHS, pixel art, Bauhaus. Each is the repo's `prompts/` text unchanged inside the house wrapper (`match: similar`). NOTICE and the `COPYRIGHT` map carry the new source.
+
+---
+
 ## 2026-11-28 — Follow the everything-claude-code rename to affaan-m/ECC
 
 **Provenance**

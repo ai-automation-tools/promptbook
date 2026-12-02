@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-11-30T21:51:23.476Z",
-  "promptCount": 892,
+  "buildTime": "2026-12-02T17:33:08.780Z",
+  "promptCount": 897,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -3928,7 +3928,7 @@
       ],
       "checked": "2026-11-30",
       "contentPreview": "\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## FIRST: Restore Project State\n\n**Before continuing**, resolve the plan this task owns:\n\n1. U",
-      "lastModified": "2026-11-30T21:50:47.528Z",
+      "lastModified": "2026-12-02T17:32:41.960Z",
       "isUserOwned": false
     },
     {
@@ -13457,6 +13457,101 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# Scheduled Issue Triage\n\nTriages issues on a schedule with Gemini CLI.\n\n````\n## Role\n\nYou are a highly efficient and precise Issue Triage Engineer. Your function is to analyze GitHub issues and appl",
       "lastModified": "2026-11-18T23:08:29.411Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/cyberpunk-hud-fui-film.md",
+      "title": "🛰️ Cyberpunk HUD (FUI) Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "hud",
+        "sci-fi"
+      ],
+      "checked": "2026-11-30",
+      "contentPreview": "\n# Cyberpunk HUD (FUI) Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of th",
+      "lastModified": "2026-12-02T17:32:42.857Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/flat-vector-motion-graphics-film.md",
+      "title": "🎬 Flat Vector Motion Graphics Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "flat-vector",
+        "explainer"
+      ],
+      "checked": "2026-11-30",
+      "contentPreview": "\n# Flat Vector Motion Graphics Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning fo",
+      "lastModified": "2026-12-02T17:32:42.858Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/geometric-bauhaus-motion-film.md",
+      "title": "🟦 Geometric Bauhaus Motion Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "bauhaus",
+        "geometric"
+      ],
+      "checked": "2026-11-30",
+      "contentPreview": "\n# Geometric Bauhaus Motion Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form ",
+      "lastModified": "2026-12-02T17:32:42.858Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/pixel-art-8-bit-film.md",
+      "title": "👾 Pixel Art 8-bit Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "pixel-art",
+        "8-bit"
+      ],
+      "checked": "2026-11-30",
+      "contentPreview": "\n# Pixel Art 8-bit Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this s",
+      "lastModified": "2026-12-02T17:32:42.859Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/synthwave-vhs-retro-film.md",
+      "title": "🌆 80s Synthwave / VHS Retro Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "synthwave",
+        "retro"
+      ],
+      "checked": "2026-11-30",
+      "contentPreview": "\n# 80s Synthwave / VHS Retro Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form",
+      "lastModified": "2026-12-02T17:32:42.859Z",
       "isUserOwned": false
     },
     {
