@@ -4,6 +4,18 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-01 — Library: new skills
+
+- Four skill library cards in `3_Skills/Libraries/`, each describing and linking its repo (nothing copied but the README): `garrytan/gstack` (MIT; review, QA and destructive-command-guard workflow), `nestjs/agent-skills` (MIT; NestJS's own skills), `NVIDIA/skills` (Apache-2.0; CUDA, robotics, simulation, RAG) and `EL4CTEO/blender-skills` (MIT; Blender 3D pipelines).
+
+## 2026-12-01 — Security: minimatch and cross-spawn
+
+- `site/`: `minimatch` 11.0.4 → 11.0.10 (GHSA-hqmv-qgp3-jx75, a pattern cache that could grow without bound; Dependabot #19) and the dev-only `cross-spawn` 7.0.6 → 7.1.2 (GHSA-ghv9-86vm-4v8m). Lockfile only: the existing `minimatch` override already allows the patched release.
+
+_Touched: `site/package-lock.json`_
+
+---
+
 ## 2026-11-30 — Library: new prompts
 
 - New collection `4_Prompts/MG_Styles_15/General/`: five of the fifteen 10-second motion-design film prompts from `Vincentwei1021/mg-styles-15` (MIT): flat vector, cyberpunk HUD, synthwave/VHS, pixel art, Bauhaus. Each is the repo's `prompts/` text unchanged inside the house wrapper (`match: similar`). NOTICE and the `COPYRIGHT` map carry the new source.
