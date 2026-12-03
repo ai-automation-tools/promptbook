@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-03 — Library: new agents
+
+- Four exact copies, each with an `upstream:` block: `Quality/threat-modeling-expert.md` and `DevOps/monorepo-architect.md` (`wshobson/agents`, MIT), `Research/market-research-analyst.md` and `Research/technical-researcher.md` (`davepoon/buildwithclaude`, MIT; new `Research/` folder).
+
+---
+
 ## 2026-12-02 — Library: new guides
 
 - Four guides, each written from the tool's own README and docs read that day (no licensed text copied): `CLI_Tools/fx-guide.md` (`vercel-labs/fx`, Apache-2.0), `CLI_Tools/antigravity-cli-guide.md` (`google-antigravity/antigravity-cli`, no licence declared by the API), `CLI_Tools/modern-web-guidance-guide.md` (`GoogleChrome/modern-web-guidance`, Apache-2.0) and `API_Providers/mastra-guide.md` (`mastra-ai/mastra`, Apache-2.0 plus an `ee/` enterprise licence).

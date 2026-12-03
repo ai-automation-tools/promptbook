@@ -34,6 +34,8 @@ repository license.
   5 in site/library/4_Prompts/, 1 in site/library/5_System_Prompts/
 - danielmiessler/Fabric: MIT License, Copyright (c) 2012-2024 Scott Chacon and others
   265 in site/library/4_Prompts/
+- davepoon/buildwithclaude: MIT License, Copyright (c) 2025 davepoon
+  2 in site/library/2_Agents/
 - davila7/claude-code-templates: MIT License, Copyright (c) 2025 Daniel (San) Ávila
   22 in site/library/2_Agents/
 - github/awesome-copilot: MIT License, Copyright GitHub, Inc.
@@ -63,7 +65,7 @@ repository license.
 - VoltAgent/awesome-claude-code-subagents: MIT License, Copyright (c) 2025 VoltAgent
   46 in site/library/2_Agents/
 - wshobson/agents: MIT License, Copyright (c) 2024 Seth Hobson
-  13 in site/library/2_Agents/
+  15 in site/library/2_Agents/
 
 Skills: 27 from 27 repositories, each with its source's licence
 text beside its SKILL.md and named in its upstream: block.
