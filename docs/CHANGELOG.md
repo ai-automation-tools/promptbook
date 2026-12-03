@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-02 — Library: new guides
+
+- Four guides, each written from the tool's own README and docs read that day (no licensed text copied): `CLI_Tools/fx-guide.md` (`vercel-labs/fx`, Apache-2.0), `CLI_Tools/antigravity-cli-guide.md` (`google-antigravity/antigravity-cli`, no licence declared by the API), `CLI_Tools/modern-web-guidance-guide.md` (`GoogleChrome/modern-web-guidance`, Apache-2.0) and `API_Providers/mastra-guide.md` (`mastra-ai/mastra`, Apache-2.0 plus an `ee/` enterprise licence).
+
+---
+
 ## 2026-12-01 — Library: new skills
 
 - Four skill library cards in `3_Skills/Libraries/`, each describing and linking its repo (nothing copied but the README): `garrytan/gstack` (MIT; review, QA and destructive-command-guard workflow), `nestjs/agent-skills` (MIT; NestJS's own skills), `NVIDIA/skills` (Apache-2.0; CUDA, robotics, simulation, RAG) and `EL4CTEO/blender-skills` (MIT; Blender 3D pipelines).
