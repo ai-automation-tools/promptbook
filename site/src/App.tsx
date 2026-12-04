@@ -6,7 +6,7 @@
 import { useState, useEffect, useMemo, useCallback, useRef, lazy, Suspense, type ComponentType, type UIEvent } from 'react';
 import { ArrowLeft, Check, LayoutGrid, Link2, Plus, Sparkles } from 'lucide-react';
 import SourceBar from './components/SourceBar';
-import { EMBED, onShellTheme, tellShell } from './lib/embed';
+import { EMBED, forwardShellKeys, onShellTheme, tellShell } from './lib/embed';
 import { LazyMotion, MotionConfig, m, AnimatePresence } from 'motion/react';
 import { ToastContainer, type ToastProps } from './components/Toast';
 import { type Prompt } from './components/PromptCard';
@@ -88,10 +88,13 @@ export default function App() {
   const [selectedPrompt, setSelectedPrompt] = useState<Prompt | null>(null);
   const [isPaletteOpen, setIsPaletteOpen] = useState(false);
   const [theme, setTheme] = useTheme();
-  // Inside the suite shell (?embed=1 in a frame): announce ourselves and take its theme.
+  // Inside the suite shell (?embed=1 in a frame): announce ourselves, take its theme and
+  // hand it its shortcuts.
   useEffect(() => {
     tellShell({ type: 'ready', app: 'promptbook' });
-    return onShellTheme(setTheme);
+    const offTheme = onShellTheme(setTheme);
+    const offKeys = forwardShellKeys();
+    return () => { offTheme(); offKeys(); };
   }, [setTheme]);
   const [palette, setPalette] = usePalette();
   const [isSettingsOpen, setIsSettingsOpen] = useState(false);
