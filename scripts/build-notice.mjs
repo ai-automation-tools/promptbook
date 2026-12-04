@@ -38,6 +38,7 @@ export const COPYRIGHT = {
   "Vincentwei1021/mg-styles-15": "Copyright (c) 2026 Vincentwei1021",
   "VoltAgent/awesome-claude-code-subagents": "Copyright (c) 2025 VoltAgent",
   "wshobson/agents": "Copyright (c) 2024 Seth Hobson",
+  "davepoon/buildwithclaude": "Copyright (c) 2025 davepoon",
 };
 
 const LICENSE_NAME = { MIT: "MIT License", "Apache-2.0": "Apache License, Version 2.0" };
