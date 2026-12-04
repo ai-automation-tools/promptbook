@@ -334,13 +334,19 @@ try {
   await shell.goto("http://shell.test/");
   await shell.waitForFunction(() => msgs.some((m) => m.type === "route"));
   const msgs = await shell.evaluate(() => msgs);
-  assert.deepEqual(msgs[0], { suite: 1, contract: 1, type: "ready", app: "promptbook" }, "ready comes first");
+  assert.deepEqual(msgs[0], { suite: 1, contract: 2, type: "ready", app: "promptbook" }, "ready comes first");
   assert.match(msgs.find((m) => m.type === "route").path, /^\/\?.*embed=1/, "the route keeps embed=1");
   const framed = shell.frame({ url: /embed=1/ });
   await framed.locator(".rail").waitFor();
   assert.equal(await framed.locator(".theme-sw, .rail-logo, .src-bar").count(), 0, "the shell's chrome is hidden");
   await shell.evaluate(() => document.querySelector("iframe").contentWindow.postMessage({ suite: 1, type: "theme", value: "light" }, "*"));
   await framed.waitForFunction(() => document.documentElement.classList.contains("light"));
+  // A click puts the focus inside the frame, where the shell would otherwise never see its keys.
+  await framed.getByPlaceholder(/Filter prompts/).click();
+  await shell.keyboard.press("Alt+2");
+  await shell.keyboard.press("Control+Alt+3");
+  await shell.waitForFunction(() => msgs.some((m) => m.type === "key"));
+  assert.deepEqual((await shell.evaluate(() => msgs)).filter((m) => m.type === "key"), [{ suite: 1, contract: 2, type: "key", key: "2" }], "Alt+digit goes to the shell, Ctrl+Alt doesn't");
 
   assert.deepEqual(problems, [], "no page errors, console errors or failed requests");
   console.log("browser-smoke: listing, card keyboard actions, detail, Related without a bounce, hero counter, Settings focus, the command palette's focus trap and full-text results, My Library export and import, My Library links, server-side favorites (and the move from localStorage), category suggestions, links and Back/Forward for categories, prompts and packs, a slow load that loses to a newer one, a 409 that keeps the draft, Skill Packs listed once, the phone New item button stepping aside on scroll, bad or blocked storage, the suite embed contract and the vercel.json CSP all pass on the built app");

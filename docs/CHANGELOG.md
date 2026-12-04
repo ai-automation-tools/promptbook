@@ -4,6 +4,20 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-03 — The suite's shortcuts work inside Promptbook
+
+- Embed contract v2 (`site/src/lib/embed.ts`): framed with `?embed=1`, Alt+S and Alt+0…9 go to the shell as `{suite: 1, contract: 2, type: 'key', key: 's' | '0'…'9'}` instead of stopping at the frame, so the suite switcher's shortcuts work wherever the focus is. Ctrl, Meta or Shift held means it's not the shell's. Every message now carries `contract: 2`. `test:browser` presses them inside the frame.
+
+_Touched: `site/src/lib/embed.ts`, `site/src/App.tsx`, `site/scripts/browser-smoke.test.mjs`_
+
+---
+
+## 2026-12-02 — Library: new guides
+
+- Four guides, each written from the tool's own README and docs read that day (no licensed text copied): `CLI_Tools/fx-guide.md` (`vercel-labs/fx`, Apache-2.0), `CLI_Tools/antigravity-cli-guide.md` (`google-antigravity/antigravity-cli`, no licence declared by the API), `CLI_Tools/modern-web-guidance-guide.md` (`GoogleChrome/modern-web-guidance`, Apache-2.0) and `API_Providers/mastra-guide.md` (`mastra-ai/mastra`, Apache-2.0 plus an `ee/` enterprise licence).
+
+---
+
 ## 2026-12-01 — Library: new skills
 
 - Four skill library cards in `3_Skills/Libraries/`, each describing and linking its repo (nothing copied but the README): `garrytan/gstack` (MIT; review, QA and destructive-command-guard workflow), `nestjs/agent-skills` (MIT; NestJS's own skills), `NVIDIA/skills` (Apache-2.0; CUDA, robotics, simulation, RAG) and `EL4CTEO/blender-skills` (MIT; Blender 3D pipelines).
