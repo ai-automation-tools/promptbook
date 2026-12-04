@@ -4,6 +4,10 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-04 — Library: new MCP servers
+
+- Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
+
 ## 2026-12-03 — Library: new agents
 
 - Four exact copies, each with an `upstream:` block: `Quality/threat-modeling-expert.md` and `DevOps/monorepo-architect.md` (`wshobson/agents`, MIT), `Research/market-research-analyst.md` and `Research/technical-researcher.md` (`davepoon/buildwithclaude`, MIT; new `Research/` folder).
