@@ -7,6 +7,11 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## 2026-12-03 — Library: new agents
 
 - Four exact copies, each with an `upstream:` block: `Quality/threat-modeling-expert.md` and `DevOps/monorepo-architect.md` (`wshobson/agents`, MIT), `Research/market-research-analyst.md` and `Research/technical-researcher.md` (`davepoon/buildwithclaude`, MIT; new `Research/` folder).
+## 2026-12-03 — The suite's shortcuts work inside Promptbook
+
+- Embed contract v2 (`site/src/lib/embed.ts`): framed with `?embed=1`, Alt+S and Alt+0…9 go to the shell as `{suite: 1, contract: 2, type: 'key', key: 's' | '0'…'9'}` instead of stopping at the frame, so the suite switcher's shortcuts work wherever the focus is. Ctrl, Meta or Shift held means it's not the shell's. Every message now carries `contract: 2`. `test:browser` presses them inside the frame.
+
+_Touched: `site/src/lib/embed.ts`, `site/src/App.tsx`, `site/scripts/browser-smoke.test.mjs`_
 
 ---
 
