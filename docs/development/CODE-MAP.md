@@ -66,7 +66,7 @@ site/
                        both keys keep the pre-rename name so saved preferences survive);
                        index.html applies both before first paint
     lib/               mode (READ_ONLY), embed (the suite embed contract: framed with ?embed=1, hide brand,
-                       source bar and Light | Dark; post ready/route to the parent, take its theme), cn (clsx + tailwind-merge), markdown-file (the Download .md), sections (the seven sections: tab id, folder,
+                       source bar and Light | Dark; post ready/route/key to the parent, take its theme), cn (clsx + tailwind-merge), markdown-file (the Download .md), sections (the seven sections: tab id, folder,
                        label, rail label, icon, accent token, blurb — every tab switch reads from here;
                        categoryHue() gives each category a stable hue, applied with the .hue class)
     components/        SectionRail (md up: logo, six section tiles (NAV_SECTIONS: Skill Packs is reached from the Skills
