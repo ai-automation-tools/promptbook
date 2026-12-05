@@ -7,6 +7,11 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## 2026-12-04 — Library: new MCP servers
 
 - Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
+## 2026-12-05 — Library refresh — skills and MCP
+
+- 42 skill library cards in `3_Skills/Libraries/` refreshed from each repo's GitHub description and README (`refresh-library-cards.mjs`); a contact email in the obra/superpowers README is replaced by the script with a pointer to the repo page.
+- MCP cards re-read against their READMEs and stamped `server.checked: 2026-12-05`: `Browser_Automation/playwright.md` (`microsoft/playwright-mcp`), `Cloud_Platforms/aws.md` (`awslabs/mcp`), `Cloud_Platforms/supabase.md` (`supabase/mcp`), `Developer_Tools/context7.md` (`upstash/context7`), all unchanged otherwise; `Cloud_Platforms/cloudflare.md` (`cloudflare/mcp-server-cloudflare`) now says "Browser Run" and drops the deprecated Workers observability server from its blurb.
+- Left for the Monthly Upkeep: `Apps_and_Services/blender.md` (card says MIT, GitHub says GPL-3.0); `3_Skills/Content/General/humanizer` and `3_Skills/Design/diagram-design` (drifted, resync not safe, see PR); `3_Skills/Design/archify` (open question).
 
 ## 2026-12-03 — Library: new agents
 

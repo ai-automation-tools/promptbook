@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 ![LOGO](https://raw.githubusercontent.com/elevenlabs/skills/main/logo.png)
 
@@ -34,6 +34,7 @@ npx skills add elevenlabs/skills
 | [speech-to-text](https://github.com/elevenlabs/skills/blob/main/speech-to-text) | Transcribe audio files to text with timestamps |
 | [speech-engine](https://github.com/elevenlabs/skills/blob/main/speech-engine) | Add real-time voice conversations to a custom LLM or chat agent |
 | [realtime](https://github.com/elevenlabs/skills/blob/main/realtime) | Run agents on ElevenLabs Realtime models, or migrate an OpenAI Realtime voice app to them |
+| [migration](https://github.com/elevenlabs/skills/blob/main/migration) | Move a project's speech code from another provider to ElevenLabs (OpenAI text to speech and transcription today) |
 | [agents](https://github.com/elevenlabs/skills/blob/main/agents) | Build conversational voice AI agents |
 | [sound-effects](https://github.com/elevenlabs/skills/blob/main/sound-effects) | Generate sound effects from text descriptions |
 | [music](https://github.com/elevenlabs/skills/blob/main/music) | Generate music tracks using AI composition |

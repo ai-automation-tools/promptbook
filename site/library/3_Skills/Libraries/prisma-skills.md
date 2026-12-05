@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 # Prisma Skills
 
@@ -151,7 +151,7 @@ Also keeps existing Prisma 6/7 applications on their version, with provider refe
 
 Reuse or provision a Prisma Postgres database, connect it to the application, and verify a query. Hands Prisma ORM configuration to `prisma-orm-setup`, and honors explicit driver, alternative ORM, or database-only choices.
 
-**Use when:** the user needs a database and has none yet ("I need a database"), runs `npx create-db`, or connects Prisma Postgres through v0/Vercel Marketplace, Console, Platform CLI, MCP, `create-db`, or the Management API. Marketplace guidance is a reference in this skill, not a separate skill. In a project that deploys to Vercel, the agent also suggests the [Vercel plugin](https://github.com/vercel/vercel-plugin) (`npx plugins add vercel/vercel-plugin`) and installs it only with the user's OK.
+**Use when:** the user needs a database and has none yet ("I need a database"), is about to deploy, host or share an app that has no hosted database ("deploy my app", "put it online"), runs `npx create-db`, or connects Prisma Postgres through v0/Vercel Marketplace, Console, Platform CLI, MCP, `create-db`, or the Management API. Marketplace guidance is a reference in this skill, not a separate skill. In a project that deploys to Vercel, the agent also suggests the [Vercel plugin](https://github.com/vercel/vercel-plugin) (`npx plugins add vercel/vercel-plugin`) and installs it only with the user's OK.
 
 ---
 

@@ -7,7 +7,7 @@ server:
   license: "Apache-2.0"
   maintainer: "AWS Labs (official)"
   transport: "stdio"
-  checked: 2026-10-21
+  checked: 2026-12-05
 ---
 
 # AWS MCP server
@@ -62,4 +62,4 @@ Several servers in the repo are marked deprecated; check the table in its README
 | **Auth** | Your AWS credentials, for the servers that call AWS |
 | **Needs** | uv (for uvx) |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-05. The Monthly Upkeep re-checks every card._

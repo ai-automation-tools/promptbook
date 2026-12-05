@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-02:*
+*The repo's README, copied 2026-12-05:*
 
 <div align="center">
 
@@ -3893,7 +3893,7 @@ Use the built‑in **doctor** command to verify installation and environment.
 
 ```bash
 # Every 15 minutes (a crontab entry must stay on one line)
-*/15 * * * * "$HOME/.local/bin/claude" doctor >/dev/null 2>&1 || mail -s "Claude Code doctor failed" admin@company.com </dev/null
+*/15 * * * * "$HOME/.local/bin/claude" doctor >/dev/null 2>&1 || mail -s "Claude Code doctor failed" (email on the repo page) </dev/null
 ```
 
 **2) Log analysis batch job**

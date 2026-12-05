@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-10-27:*
+*The repo's README, copied 2026-12-05:*
 
 # Superpowers
 
@@ -63,7 +63,7 @@ There's a bunch more to it, but that's the core of the system. And because the s
 
 ## Commercial Services
 
-If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hesitate to drop us a line at sales@primeradiant.com.
+If you're using Superpowers in enterprise and could benefit from commercial support, additional tooling, or managed spending, please don't hesitate to drop us a line at (email on the repo page).
 
 ## Installation
 

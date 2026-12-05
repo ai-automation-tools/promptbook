@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 # Pulumi Agent Skills
 
@@ -72,6 +72,7 @@ Entry-point and specialized skills for writing and operating Pulumi infrastructu
 | [pulumi-context-api](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-context-api) | Query the Pulumi Context API graph for relationship and impact-analysis questions across an organization's infrastructure |
 | [pulumi-create-agent](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-create-agent) | Prepare and create a reusable Pulumi Agent through supported CLI operations |
 | [pulumi-setup-agent-automation](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-setup-agent-automation) | Configure schedules and event triggers for saved Pulumi Agents, or pause and resume automations |
+| [pulumi-delivery](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-delivery) | Author, register, operate, debug and migrate to Pulumi Delivery pipelines (delivery as code) |
 
 Agent creation requires supported definition, role, and integration APIs on the target backend, including `ListAgentIntegrations`. If a required operation is unavailable or integration verification fails, the skill preserves a local draft, explains the blocker, and stops before creating the agent without changing the requested integration selection.
 
@@ -157,7 +158,7 @@ gemini extensions update pulumi
 Install all end-user skills by installing each plugin group:
 
 ```bash
-npx skills add pulumi/agent-skills/pulumi --skill '*'       # 11 Pulumi skills
+npx skills add pulumi/agent-skills/pulumi --skill '*'       # 12 Pulumi skills
 npx skills add pulumi/agent-skills/migration --skill '*'    # 5 migration skills
 npx skills add pulumi/agent-skills/delegation --skill '*'   # 1 Neo handoff skill
 ```

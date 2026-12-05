@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 # .NET Agent Skills
 
@@ -53,7 +53,7 @@ Plugin support is component-specific:
 | [dotnet-test](https://github.com/dotnet/skills/blob/main/plugins/dotnet-test/) | Skills for running, generating, analyzing, and improving .NET tests: test execution, filtering, platform detection, coverage, testability, and MSTest workflows. |
 | [dotnet-test-migration](https://github.com/dotnet/skills/blob/main/plugins/dotnet-test-migration/) | Skills and a GitHub Copilot orchestrator agent for migrating .NET test frameworks and platforms: MSTest and xUnit version upgrades, xUnit-to-MSTest conversion, and VSTest to Microsoft.Testing.Platform. |
 | [dotnet-aspnetcore](https://github.com/dotnet/skills/blob/main/plugins/dotnet-aspnetcore/) | ASP.NET Core web development skills including middleware, endpoints, real-time communication, and API patterns. |
-| [dotnet-blazor](https://github.com/dotnet/skills/blob/main/plugins/dotnet-blazor/) | Skills for Blazor development: component authoring, interactivity, and web application patterns. |
+| [dotnet-blazor](https://github.com/dotnet/skills/blob/main/plugins/dotnet-blazor/) | Skills for Blazor development: component authoring, interactivity, Aspire integration, and web application patterns. |
 | [dotnet-winforms](https://github.com/dotnet/skills/blob/main/plugins/dotnet-winforms/) | Skills for Windows Forms development: project setup, UI design, data binding, accessibility, and modern .NET practices. |
 | [dotnet11](https://github.com/dotnet/skills/blob/main/plugins/dotnet11/) | Skills for new .NET 11 APIs and language features. |
 
@@ -160,6 +160,14 @@ You can also install individual skills using the `skill-installer` CLI with the 
 ```bash
 $ skill-installer install https://github.com/dotnet/skills/tree/main/plugins/<plugin>/skills/<skill-name>
 ```
+
+## Microsoft Learn MCP Server
+
+Use the optional [Microsoft Learn MCP Server](https://learn.microsoft.com/en-us/training/support/mcp)
+for current Microsoft documentation and code samples. Follow the official
+[client-specific installation instructions](https://github.com/MicrosoftDocs/mcp#-installation--getting-started)
+to configure it in VSCode, GitHub Copilot CLI, Claude Code, Visual Studio,
+Cursor, Codex, or another supported client.
 
 ## Contributing
 

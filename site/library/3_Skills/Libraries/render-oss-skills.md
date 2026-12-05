@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 # Render Skills for AI Agents
 
@@ -181,7 +181,7 @@ skills/
 
 - Documentation: <https://render.com/docs>
 - Issues: <https://github.com/render-oss/skills/issues>
-- Render Support: <mailto:Render support>
+- Render Support: <(email on the repo page)>
 
 ## License
 

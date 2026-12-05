@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-10-27:*
+*The repo's README, copied 2026-12-05:*
 
 <h1 align="center">Awesome Claude Skills</h1>
 
@@ -494,7 +494,7 @@ We welcome contributions! Please read our [Contributing Guidelines](https://gith
 
 - [Join our Discord](https://discord.com/invite/composio) - Chat with other developers building Claude Skills
 - [Follow on Twitter/X](https://x.com/composio) - Stay updated on new skills and features
-- Questions? [support@composio.dev](mailto:support@composio.dev)
+- Questions? [(email on the repo page)]((email on the repo page))
 
 ---
 
