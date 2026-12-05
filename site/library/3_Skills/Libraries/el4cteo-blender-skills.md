@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-01:*
+*The repo's README, copied 2026-12-05:*
 
 <p align="center"><img src="https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/assets/banner.png" width="420" alt="Blender Agent Skills"></p>
 
@@ -112,8 +112,22 @@ Same model, same prompts: **[see the comparison](https://el4cteo.github.io/blend
 
 ```bash
 python tools/validate_skills.py   # spec + token budget checks
-python tools/run_tests.py         # 79 headless Blender tests (BLENDER_EXE to override)
+python tools/run_tests.py         # headless Blender tests (BLENDER_EXE to override)
 ```
+
+## Star History
+
+<a href="https://star-history.com/#EL4CTEO/blender-skills&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=EL4CTEO/blender-skills&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=EL4CTEO/blender-skills&type=Date" />
+    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=EL4CTEO/blender-skills&type=Date" />
+  </picture>
+</a>
+
+## Contributors
+
+<a href="https://github.com/EL4CTEO/blender-skills/graphs/contributors"><img src="https://contrib.rocks/image?repo=EL4CTEO/blender-skills" alt="Contributors"></a>
 
 ## Sponsors
 

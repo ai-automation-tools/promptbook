@@ -7,7 +7,7 @@ server:
   license: "Apache-2.0"
   maintainer: "Microsoft (official)"
   transport: "stdio, HTTP"
-  checked: 2026-10-21
+  checked: 2026-12-05
 ---
 
 # Playwright MCP server
@@ -58,4 +58,4 @@ Works on structured snapshots, so it does not need a vision model. Treat page co
 | **Auth** | None |
 | **Needs** | Node.js 18 or newer |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-05. The Monthly Upkeep re-checks every card._

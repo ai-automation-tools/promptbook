@@ -12,12 +12,14 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 # Plugins, agents, and skills for AI coding tools
 
 <a id="agentic-plugin-marketplace"></a>
 <a id="claude-code-plugins-agents-and-skills"></a>
+
+**New:** A deterministic judge scored the Verified versions of two workflows. [See the scorecards](https://github.com/wshobson/agents/blob/main/docs/verified/README.md) or join the [agents Verified waitlist](https://buy.polar.sh/polar_cl_yAj2XSCMpSY3vYTcoymlT102uGuJIAKgAI6134QYG9n). Verified is a paid product from Major7 Apps, founded by this repository’s maintainer.
 
 Use one collection of plugins, agents, skills, and commands across Claude Code, OpenAI Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi. A harness is the coding tool that loads and runs the components.
 
@@ -68,6 +70,15 @@ uv run --project plugins/plugin-eval plugin-eval score plugins/python-developmen
 ```
 
 The LLM judge and Monte Carlo layers are experimental and are not validated against human labels. Their scores describe model assessments and repeated simulations and do not prove that a task succeeds in a project. They require the optional `llm` dependencies. Model calls use `ANTHROPIC_API_KEY` when it is set and bill that API account. Otherwise they use your Claude Code login. See the [evaluation guide](https://github.com/wshobson/agents/blob/main/docs/plugin-eval.md) for setup and limits.
+
+## Verified workflows
+
+Some workflows in this repo are being measured. Each one runs on a fixed set of test cases, several times per harness and model, and the results are published with confidence intervals. Runs repeat after each Claude Code release, and other coding tools join as their runs are wired up.
+
+- Method and current scores: [docs/verified](https://github.com/wshobson/agents/blob/main/docs/verified/README.md)
+- Join the [waitlist for agents Verified](https://buy.polar.sh/polar_cl_yAj2XSCMpSY3vYTcoymlT102uGuJIAKgAI6134QYG9n), the tuned and re-tested versions.
+
+The free catalog stays MIT and keeps getting updates. Verified is a separate, paid layer sold by Major7 Apps, which this repository's maintainer founded. To support the free catalog directly, see [SPONSORING.md](https://github.com/wshobson/agents/blob/main/SPONSORING.md).
 
 ## Quick start
 
@@ -169,6 +180,7 @@ The agent, skill, and command counts cover local source files. External plugins 
 | [Usage](https://github.com/wshobson/agents/blob/main/docs/usage.md) and [tool setup](https://github.com/wshobson/agents/blob/main/docs/harnesses.md) | Commands, examples, and installation |
 | [Architecture](https://github.com/wshobson/agents/blob/main/ARCHITECTURE.md) and [design details](https://github.com/wshobson/agents/blob/main/docs/architecture.md) | Source layout and adapters |
 | [Quality evaluation](https://github.com/wshobson/agents/blob/main/docs/plugin-eval.md) and [CLI verification](https://github.com/wshobson/agents/blob/main/docs/round-trip-results.md) | Checks and their limits |
+| [Verified scorecards](https://github.com/wshobson/agents/blob/main/docs/verified/README.md) | Measured pass rates and how they are produced |
 
 See [CONTRIBUTING.md](https://github.com/wshobson/agents/blob/main/CONTRIBUTING.md) to propose a change and [authoring conventions](https://github.com/wshobson/agents/blob/main/docs/authoring.md) to write plugin content.
 
