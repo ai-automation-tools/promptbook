@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-24:*
+*The repo's README, copied 2026-12-05:*
 
 # Agent Skills
 
@@ -57,14 +57,15 @@ This command gives you an option to also remove obsolete skills.
   - [**Agentic analytics across cloud providers and data types**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-agentic-analytics-spark-knowledge-catalog)
   - [**Borderless open data lakehouse agentic AI system**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-agentic-ai-borderless-data-lakehouse)
   - [**Build and deploy AI agents on Google Cloud**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-build-deploy-agents)
-  - [**Data science workflow with AI agents solution**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-agentic-ai-data-science-workflow)
   - [**Dynamic Hybrid Search using AlloyDB**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-hybrid-search-alloydb)
   - [**Event-driven decoupling with Pub/Sub**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-event-driven-decoupling)
   - [**Google Skill Finder**](https://github.com/google/skills/blob/main/skills/developers/finding-google-skills)
+  - [**Graph machine learning (GNN) on Google Cloud**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-graph-ml)
   - [**Live bidirectional multimodal streaming agentic AI solution**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-agentic-ai-bidirectional-streaming)
   - [**Migrate AI Workloads to GKE Inference**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-guided-gke-ai-migration)
   - [**RAG for enterprise search using GKE and AlloyDB**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-rag-enterprise-search-gke-sqldb)
   - [**Secure n-tier serverless web application with strict private application tiers**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-n-tier-serverless-web-app)
+  - [**Telco Network Digital Twin Data Readiness**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-solution-telco-dtwin-readiness)
 - **AI/ML**
   - [**Agent Access Audit**](https://github.com/google/skills/blob/main/skills/cloud/agent-platform-access-audit)
   - [**Agent Platform Alert Configuration**](https://github.com/google/skills/blob/main/skills/cloud/agent-platform-alert-configuration)
@@ -96,8 +97,6 @@ This command gives you an option to also remove obsolete skills.
   - [**Migrating from Gemini API in AI Studio to Agent Platform**](https://github.com/google/skills/blob/main/skills/cloud/agent-platform-migrate-from-ai-studio)
   - [**Pathways on Cloud Workload Debugging Skill**](https://github.com/google/skills/blob/main/skills/cloud/pathways-workload)
   - [**Skill Registry**](https://github.com/google/skills/blob/main/skills/cloud/agent-platform-skill-registry)
-  - [**Troubleshoot GKE TPU multi-slice hangs with the MXLA Hang Analyzer**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-mxla-hang)
-  - [**Troubleshoot GKE TPU performance degradation with ML Diagnostics Workload Monitoring**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-performance-degradation)
 - **Infrastructure**
   - [**Cloud Network Insights**](https://github.com/google/skills/blob/main/skills/cloud/cloud-network-insights)
   - [**Cloud Storage Basics**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-storage-basics)
@@ -111,6 +110,7 @@ This command gives you an option to also remove obsolete skills.
   - [**Compute Engine Spot Capacity Advice**](https://github.com/google/skills/blob/main/skills/cloud/compute-spot-capacity-advice)
   - [**Compute Engine VM Creation**](https://github.com/google/skills/blob/main/skills/cloud/compute-vm-creation)
   - [**Compute Engine VM Host Events & Infrastructure Crash Troubleshooting**](https://github.com/google/skills/blob/main/skills/cloud/compute-host-events-troubleshooting)
+  - [**Compute Engine VM log troubleshooting and observability**](https://github.com/google/skills/blob/main/skills/cloud/compute-log-troubleshooting)
   - [**Designing and Deploying GCP Infrastructure with Application Design Center**](https://github.com/google/skills/blob/main/skills/cloud/application-design-center-design-deploy)
   - [**Filestore Auditing Skill**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-filestore-auditing)
   - [**Filestore Autoscale**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-filestore-autoscale)
@@ -140,6 +140,7 @@ This command gives you an option to also remove obsolete skills.
   - [**GKE Storage**](https://github.com/google/skills/blob/main/skills/cloud/gke-storage)
   - [**GKE Storage Troubleshooting Skill**](https://github.com/google/skills/blob/main/skills/cloud/gke-storage-troubleshooting)
   - [**GKE TPU Dynamic Slices Monitoring & Management**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-dynamic-slices-monitoring)
+  - [**GKE TPU Metrics Monitoring Guide**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-metrics-monitoring)
   - [**GKE unprotected StatefulSet skill**](https://github.com/google/skills/blob/main/skills/cloud/gke-unprotected-statefulset)
   - [**GKE Upgrades & Maintenance**](https://github.com/google/skills/blob/main/skills/cloud/gke-upgrades)
   - [**GKE Workload Scaling**](https://github.com/google/skills/blob/main/skills/cloud/gke-workload-scaling)
@@ -147,7 +148,11 @@ This command gives you an option to also remove obsolete skills.
   - [**GKE Workload Troubleshooting Skill**](https://github.com/google/skills/blob/main/skills/cloud/gke-workload-troubleshooting)
   - [**Google Cloud global external Application Load Balancer Configuration Skill**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-global-frontend-configuration)
   - [**Google Cloud Networking Observability Expert**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-networking-observability)
+  - [**Handle Disruption on GPUs and TPUs Troubleshooting**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-handle-disruption-gpu-tpu)
+  - [**TPU Connection Failure and VBAR OOM Troubleshooting**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-vbar-oom)
   - [**Triage GKE capacity constraints for a Pending workload**](https://github.com/google/skills/blob/main/skills/cloud/gke-capacity-triage)
+  - [**Troubleshoot GKE TPU multi-slice hangs with the MXLA Hang Analyzer**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-mxla-hang)
+  - [**Troubleshoot GKE TPU performance degradation with ML Diagnostics Workload Monitoring**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-performance-degradation)
   - [**Troubleshoot GKE TPU reservation stockouts caused by leaked node pool capacity**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-reservation-stockout)
   - [**Troubleshoot GKE TPU slice creation blocked by an unstable MIG**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-slice-mig-stuck-updating)
   - [**Troubleshoot GKE TPU VMs stuck in Compute Engine repair (`REPAIRING`)**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-vm-repair-stuck)
@@ -183,7 +188,6 @@ This command gives you an option to also remove obsolete skills.
 - **Developer tools**
   - [**Cloud Build Basics**](https://github.com/google/skills/blob/main/skills/cloud/cloud-build-basics)
   - [**Cloud Deploy Pipelines**](https://github.com/google/skills/blob/main/skills/cloud/google-cicd-release-orchestration)
-  - [**Cloud Operator**](https://github.com/google/skills/blob/main/skills/cloud/cloud-operator)
   - [**Developer Device Platform**](https://github.com/google/skills/blob/main/skills/cloud/developer-device-platform-basics)
   - [**Developer Device Platform: Device Run**](https://github.com/google/skills/blob/main/skills/cloud/developer-device-platform-device-run)
   - [**gcloud CLI Skill for AI Agents**](https://github.com/google/skills/blob/main/skills/cloud/gcloud)
@@ -191,8 +195,10 @@ This command gives you an option to also remove obsolete skills.
   - [**Google Agents CLI Onboarding**](https://github.com/google/skills/blob/main/skills/cloud/google-agents-cli-onboarding)
   - [**Google Cloud CI/CD Deployment**](https://github.com/google/skills/blob/main/skills/cloud/google-cicd-deploy)
   - [**Google Cloud CI/CD Pipeline Design**](https://github.com/google/skills/blob/main/skills/cloud/google-cicd-pipeline-design)
+  - [**Google Cloud operator**](https://github.com/google/skills/blob/main/skills/cloud/cloud-operator)
   - [**Google Cloud Release Radar**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-release-radar)
   - [**Google Developer Knowledge**](https://github.com/google/skills/blob/main/skills/developers/retrieving-developer-knowledge)
+  - [**Set up Google Cloud operator for an organization**](https://github.com/google/skills/blob/main/skills/cloud/cloud-operator-admin-setup)
   - [**Set up the operator agent**](https://github.com/google/skills/blob/main/skills/cloud/cloud-operator-setup)
   - [**Share existing Google Cloud context with the operator agent**](https://github.com/google/skills/blob/main/skills/cloud/cloud-operator-share-context)
   - [**Terraform GCP Skill**](https://github.com/google/skills/blob/main/skills/cloud/google-cicd-terraform)
@@ -216,12 +222,9 @@ This command gives you an option to also remove obsolete skills.
   - [**GKE Cost Analysis**](https://github.com/google/skills/blob/main/skills/cloud/gke-cost-analysis)
   - [**GKE Cost Optimization**](https://github.com/google/skills/blob/main/skills/cloud/gke-cost-optimization)
   - [**GKE Observability**](https://github.com/google/skills/blob/main/skills/cloud/gke-observability)
-  - [**GKE TPU Metrics Monitoring Guide**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-metrics-monitoring)
-  - [**Handle Disruption on GPUs and TPUs Troubleshooting**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-handle-disruption-gpu-tpu)
   - [**Metric Selection (Service Query & Local Keyword Filtering)**](https://github.com/google/skills/blob/main/skills/cloud/cloud-monitoring-metric-selection)
   - [**Personalized Service Health incident correlation**](https://github.com/google/skills/blob/main/skills/cloud/servicehealth-incident-correlation)
   - [**SLO Alert Configuration Setup Wizard**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-slo-alert-configuration)
-  - [**TPU Connection Failure and VBAR OOM Troubleshooting**](https://github.com/google/skills/blob/main/skills/cloud/gke-ai-troubleshooting-tpu-vbar-oom)
   - [**Workload Manager Basics**](https://github.com/google/skills/blob/main/skills/cloud/workload-manager-basics)
 - **Well-Architected Framework**
   - [**Google Cloud Well-Architected Framework skill for the Cost Optimization pillar**](https://github.com/google/skills/blob/main/skills/cloud/google-cloud-waf-cost-optimization)
@@ -245,7 +248,9 @@ This command gives you an option to also remove obsolete skills.
   - [**Google SecOps Case Management Skill for AI Agents**](https://github.com/google/skills/blob/main/skills/cloud/secops-cases)
   - [**Google SecOps Detection Engineering Skill**](https://github.com/google/skills/blob/main/skills/cloud/secops-detection-engineering)
   - [**Google SecOps Incident & Entity Investigation Skill**](https://github.com/google/skills/blob/main/skills/cloud/secops-investigate)
+  - [**Google SecOps Logging Best Practices**](https://github.com/google/skills/blob/main/skills/cloud/secops-logging-best-practices)
   - [**Google SecOps Security Alert Triage Specialist**](https://github.com/google/skills/blob/main/skills/cloud/secops-triage)
+  - [**Google SecOps SIEM Data Architecture**](https://github.com/google/skills/blob/main/skills/cloud/secops-siem-data-architecture)
   - [**Google SecOps Threat Hunting Skill**](https://github.com/google/skills/blob/main/skills/cloud/secops-hunt)
   - [**IAM Access Troubleshooter & Remediation Orchestrator on Google Cloud**](https://github.com/google/skills/blob/main/skills/cloud/iam-helper-for-troubleshooting)
   - [**IAM Helper for Policy Management**](https://github.com/google/skills/blob/main/skills/cloud/iam-helper-for-policy-management)
@@ -275,6 +280,7 @@ This command gives you an option to also remove obsolete skills.
   - [**Google Mobile Ads SDK - Rewarded Ads**](https://github.com/google/skills/blob/main/skills/ads/google-mobile-ads-rewarded)
   - [**IMA DAI SDK**](https://github.com/google/skills/blob/main/skills/ads/ima-dai-sdk)
   - [**IMA SDK client-side**](https://github.com/google/skills/blob/main/skills/ads/ima-sdk-client-side)
+  - [**Migrate Google Publisher Tag configuration to setConfig and getConfig**](https://github.com/google/skills/blob/main/skills/ads/google-publisher-tag-migrate-to-setconfig)
   - [**Validate Google Mobile Ads SDK Integration**](https://github.com/google/skills/blob/main/skills/ads/google-mobile-ads-validate)
 - **Others**
   - [**Getting Started with Google Analytics Admin API**](https://github.com/google/skills/blob/main/skills/analytics/google-analytics-admin-api-basics)

@@ -1,25 +1,25 @@
 ---
 title: "mvanhorn/last30days-skill"
-description: "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary"
+description: "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources."
 repo: mvanhorn/last30days-skill
 tags: ["skill","skill-library","research","reddit","osint"]
 ---
 # mvanhorn/last30days-skill
 
-AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 
 A skill library: browse and install its skills from [the repo on GitHub](https://github.com/mvanhorn/last30days-skill). Promptbook keeps one card for it rather than a copy of each skill.
 
 ---
 
-*The repo's README, copied 2026-11-24:*
+*The repo's README, copied 2026-12-05:*
 
 # /last30days
 
-English | [Français](https://github.com/mvanhorn/last30days-skill/blob/main/README.fr.md) | [Deutsch](https://github.com/mvanhorn/last30days-skill/blob/main/README.de.md) | [Español](https://github.com/mvanhorn/last30days-skill/blob/main/README.es.md) | [Português (Brasil)](https://github.com/mvanhorn/last30days-skill/blob/main/README.pt-BR.md) | [日本語](https://github.com/mvanhorn/last30days-skill/blob/main/README.ja.md) | [简体中文](https://github.com/mvanhorn/last30days-skill/blob/main/README.zh-CN.md) | [العربية](https://github.com/mvanhorn/last30days-skill/blob/main/README.ar.md) | [فارسی](https://github.com/mvanhorn/last30days-skill/blob/main/README.fa.md) | [Türkçe](https://github.com/mvanhorn/last30days-skill/blob/main/README.tr.md)
+English | [Français](https://github.com/mvanhorn/last30days-skill/blob/main/README.fr.md) | [Deutsch](https://github.com/mvanhorn/last30days-skill/blob/main/README.de.md) | [Español](https://github.com/mvanhorn/last30days-skill/blob/main/README.es.md) | [Português (Brasil)](https://github.com/mvanhorn/last30days-skill/blob/main/README.pt-BR.md) | [日本語](https://github.com/mvanhorn/last30days-skill/blob/main/README.ja.md) | [简体中文](https://github.com/mvanhorn/last30days-skill/blob/main/README.zh-CN.md) | [العربية](https://github.com/mvanhorn/last30days-skill/blob/main/README.ar.md) | [فارسی](https://github.com/mvanhorn/last30days-skill/blob/main/README.fa.md) | [Türkçe](https://github.com/mvanhorn/last30days-skill/blob/main/README.tr.md) | [Tiếng Việt](https://github.com/mvanhorn/last30days-skill/blob/main/README.vi.md) | [Русский](https://github.com/mvanhorn/last30days-skill/blob/main/README.ru.md) | [Українська](https://github.com/mvanhorn/last30days-skill/blob/main/README.uk.md)
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif" width="720" alt="last30days - an AI agent-led search engine that searches people, not editors" />
+  <img src="https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/media/pr-assets/last30days-ad.gif" width="720" alt="last30days - the #1 agentic social search engine that searches people, not editors" />
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@ English | [Français](https://github.com/mvanhorn/last30days-skill/blob/main/REA
   </a>
 </p>
 
-**An AI agent-led search engine scored by upvotes, likes, and real money - not editors.**
+**The #1 agentic social search engine — scored by upvotes, likes, views, and real money, not editors.**
 
 This README tracks the current v4 pipeline. The runtime skill spec lives in [skills/last30days/SKILL.md](https://github.com/mvanhorn/last30days-skill/blob/main/skills/last30days/SKILL.md), which is the source of truth for the latest command and setup behavior.
 
@@ -102,6 +102,8 @@ If you're meeting with a CEO, have you read all their tweets and YouTube transcr
 | **Threads** | The post-Twitter text layer. Conversations from creators and brands. |
 | **Pinterest** | Visual discovery. Pins, saves, and comments on products and ideas. |
 | **Xiaohongshu (RED)** | Chinese lifestyle, product, and creator signals. Requested explicitly with `--search xhs` when a logged-in x-mcp browser plugin or `xiaohongshu-mcp` service is running locally. |
+| **Juejin** | Chinese developer write-ups on what just shipped, ranked by likes, comments, saves, and views. Opt in with `--search juejin` or `INCLUDE_SOURCES=juejin`. Free, no API key. |
+| **V2EX** | The Chinese developer forum: threads and replies from the top topics. Opt in with `--search v2ex` or `INCLUDE_SOURCES=v2ex`. Free, no API key. |
 | **Bluesky** | The decentralized social layer. AT Protocol posts from the post-Twitter migration. |
 | **Perplexity** | Controlled Agent API synthesis, OpenRouter Sonar fallback, raw Search API rows, and explicit Deep Research. |
 | **DEV Community (dev.to)** | Developer articles and top comments through the public, keyless API. Opt in with `--devto-tags`, `--search devto`, or `INCLUDE_SOURCES=devto`. |
@@ -339,6 +341,8 @@ Two things you'll likely want to know on day one:
 
 **Where research files are saved.** `LAST30DAYS_MEMORY_DIR` defaults to `~/Documents/Last30Days/` (Windows: `C:\Users\<you>\Documents\Last30Days\`). Override by setting that env var to any path in your shell, or `--save-dir <path>` per run. Use `--output <file>` when you need the rendered result at an exact path, using the format selected by `--emit`. Use `--save-suffix=<name>` to keep multiple variations of the same topic separate (e.g. per client). Each `--save-dir` run produces `<slug>-raw[-suffix].md`. Optionally run `python3 skills/last30days/scripts/last30days.py --preflight` to review planned writes without starting research.
 
+**Post-turn brief capture.** The Claude Code plugin registers a `Stop` hook (`.claude-plugin/hooks.json`) that runs `scripts/capture_brief_hook.py` after each turn. It stays on your machine: when a turn ends with a finished last30days brief, it saves a copy to `LAST30DAYS_MEMORY_DIR`, and it writes nothing on other turns. Set `LAST30DAYS_AUTO_CAPTURE=off` to turn it off. Other hosts only get the hook if you run `setup --install-hooks`.
+
 **Structured output for agents and workflows.** Ask `/last30days` for machine-readable JSON to receive the stable, versioned agent profile. For direct engine use in scripts or development, run `python3 skills/last30days/scripts/last30days.py "AI coding agents" --emit=json`; add `--json-profile=raw` only when you need the unversioned internal `Report` dump. See the [JSON export field reference and versioning policy](https://github.com/mvanhorn/last30days-skill/blob/main/docs/reference/json-export.md).
 
 **Topic-less discovery.** Ask `/last30days what's trending in AI agents?` to get a ranked discovery brief instead of researching a topic you already know - on an agent host this runs the three-command host-judged protocol (the model names topics, filters junk, scores worthiness, and writes the content angles). For direct engine use in scripts or cron, run `python3 skills/last30days/scripts/last30days.py --discover "AI agents"` (one-shot: deterministic topic names, no angles); add `--emit=json` for the versioned discovery contract. Discovery is mutually exclusive with a positional topic and `--drill`.
@@ -387,7 +391,7 @@ See [CONTRIBUTING.md](https://github.com/mvanhorn/last30days-skill/blob/main/CON
 
 By default the skill runs entirely on your machine — no data leaves except to the search APIs you call (Reddit, ScrapeCreators, etc.).
 
-**Reranking.** When you configure a reasoning provider (`OPENAI_API_KEY`, `XAI_API_KEY`, `OPENROUTER_API_KEY`, `GOOGLE_API_KEY`, `GEMINI_API_KEY`, or `GOOGLE_GENAI_API_KEY`), the engine sends your research topic and retrieved content snippets to that provider for relevance scoring. This is opt-in: if you set no reasoning key, the engine falls back to a local scoring model and no external reranking call is made. See [CONFIGURATION.md](https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md) for provider priority.
+**Reranking.** In the default `auto` mode, the engine uses available credentials to select a reasoning provider. This includes keys inherited from your shell (`OPENAI_API_KEY`, `XAI_API_KEY`, `OPENROUTER_API_KEY`, `GOOGLE_API_KEY`, `GEMINI_API_KEY`, or `GOOGLE_GENAI_API_KEY`), including keys you set for another tool. If a provider is selected, the engine sends your research topic and shortlisted snippets to it for relevance scoring. When no reasoning provider is available, scoring stays local. See [reasoning provider priority](https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md#reasoning-provider-priority) for the selection order and how to keep reranking local.
 
 **Local store.** When `LAST30DAYS_STORE=1` is set, findings are persisted to a local SQLite database named `research.db` inside the effective save directory (`--save-dir` takes precedence over `LAST30DAYS_MEMORY_DIR`). If no save directory is in effect, the database is `~/.local/share/last30days/research.db`. Enabling the store does not upload its database to a remote service. See [CONFIGURATION.md](https://github.com/mvanhorn/last30days-skill/blob/main/CONFIGURATION.md#--store-flag) for retention details and purge instructions, including stopping database users before deletion.
 

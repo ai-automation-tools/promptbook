@@ -7,7 +7,7 @@ server:
   license: "Apache-2.0"
   maintainer: "Supabase (official)"
   transport: "HTTP (remote)"
-  checked: 2026-10-21
+  checked: 2026-12-05
 ---
 
 # Supabase MCP server
@@ -55,4 +55,4 @@ Scope it to one project with `project_ref` and start with `read_only=true`. Neve
 | **Auth** | OAuth sign-in to your Supabase account |
 | **Needs** | A Supabase account |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-05. The Monthly Upkeep re-checks every card._

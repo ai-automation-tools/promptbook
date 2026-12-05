@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 # LangChain Skills
 
@@ -144,6 +144,14 @@ during authentication. The guide also covers self-hosted instances and profile
 selection. The CLI is optional when you only need the documentation MCP or work
 through the SDK.
 
+With LangSmith CLI v0.6.0 or later, `langsmith setup` can install the skills
+for Claude Code, Cursor, and Codex: it installs this plugin in Claude Code and
+copies the skills into `~/.cursor/skills/` and `~/.codex/skills/`. It also
+registers the hosted LangSmith MCP server, which this plugin does not. Run
+`langsmith setup --dry-run` to preview the changes, or pass `--no-mcp` to
+install only the skills. See
+[Set up coding agents](https://docs.langchain.com/langsmith/langsmith-cli#set-up-coding-agents).
+
 The user's coding-agent or workspace policy may disable MCP servers. In that
 case, use official web documentation, installed package source and types, and
 CLI help to verify implementation details.
@@ -153,9 +161,15 @@ CLI help to verify implementation details.
 Earlier versions of this repository shipped many smaller skills, such as
 `langchain-fundamentals` and `langgraph-persistence`, and
 [`langsmith-skills`](https://github.com/langchain-ai/langsmith-skills) shipped
-the LangSmith ones. The plugin's four skills replace all of them. Remove the old
-skills before installing the plugin, so the agent doesn't see two overlapping
-sets of guidance.
+the LangSmith ones. The plugin's skills replace all of them; `managed-deep-agents`
+is now `langchain-managed-deep-agents`. Remove the old skills before installing
+the plugin, so the agent doesn't see two overlapping sets of guidance.
+
+Old names in this repository still install with
+`npx skills add langchain-ai/langchain-skills --skill <old-name>`, so existing
+docs and scripts keep working. Each installs a short redirect from
+`skills/.legacy/` that points the agent to its replacement. `--skill '*'` and
+the plugin skip these redirects.
 
 1. **Installed with `npx skills`:** remove every retired skill. Names that
    aren't installed are skipped. Run it once with `--global`, and once without
@@ -185,7 +199,12 @@ sets of guidance.
 3. **Installed the `langsmith-skills` Claude Code plugin:** run
    `claude plugin marketplace remove langsmith-skills`, which also uninstalls
    its plugin.
-4. **Installed this plugin before version 0.2.0:** nothing to remove. Run
+4. **Installed through `langsmith setup`:** update the CLI to v0.6.0 or later
+   (`langsmith self-update`) and run `langsmith setup` again. It replaces the
+   skills it installed from `langsmith-skills`: in Claude Code it removes the
+   old plugin, and in Cursor and Codex it removes the old skill folders it
+   installed.
+5. **Installed this plugin before version 0.2.0:** nothing to remove. Run
    `claude plugin update langchain-skills@langchain-skills` and turn on
    [auto-update](#updates).
 
@@ -294,3 +313,38 @@ local installs), or from anywhere (for global installs).
 For the current inventory, browse the [skills directory](https://github.com/langchain-ai/langchain-skills/blob/main/skills/) or list the
 skills in your agent. Remove superseded skill folders from older installations
 so the agent does not keep loading outdated guidance.
+
+### Coming from langsmith-skills
+
+The LangSmith skills from
+[langsmith-skills](https://github.com/langchain-ai/langsmith-skills) now live
+here. Uninstall the `langsmith-skills` plugin, or remove its skill folders,
+after installing this one:
+
+| langsmith-skills | langchain-skills |
+|------|-------------|
+| `langsmith-trace` | `langchain-agent-tracing` |
+| `langsmith-online-eval-engineering` | `langchain-agent-monitoring` |
+| `langsmith-dataset`, `langsmith-evaluator`, `langsmith-graph-evaluator`, `langsmith-experiment-diagnosis` | `langchain-agent-experiments` |
+| `langsmith-custom-apps` | Removed as a skill; `langchain-agent-experiments` covers when to use Custom Apps for datasets and experiment review |
+
+## Development
+
+### Checking skill CLI commands
+
+Skills should only reference commands that exist in the released LangSmith
+CLI. `scripts/check_cli_commands.py` extracts every `langsmith ...` command from
+`skills/` (shell code blocks and inline code) and checks the command path and
+each flag against `langsmith <command> --help`. Unknown commands, aliases such
+as `langsmith trace` (use `traces`), and flags that `--help` does not list fail
+the check. `--api-key` is the one allowed hidden flag. Positional arguments are
+not checked.
+
+```bash
+uv run --no-project scripts/check_cli_commands.py            # all of skills/
+uv run --no-project scripts/check_cli_commands.py path/to/SKILL.md
+```
+
+It uses the `langsmith` on your `PATH` (override with `LANGSMITH_BIN`). The
+`skills-cli-check` workflow runs it against the latest CLI release on every pull
+request and weekly.

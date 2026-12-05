@@ -7,7 +7,7 @@ server:
   license: "MIT"
   maintainer: "Upstash (official)"
   transport: "HTTP (remote)"
-  checked: 2026-10-21
+  checked: 2026-12-05
 ---
 
 # Context7 MCP server
@@ -57,4 +57,4 @@ claude mcp add --transport http context7 https://mcp.context7.com/mcp --header "
 | **Auth** | API key in an `Authorization: Bearer` header |
 | **Needs** | A Context7 API key |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-05. The Monthly Upkeep re-checks every card._
