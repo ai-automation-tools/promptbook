@@ -4,6 +4,10 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-05 — Code diagram refresh
+
+- `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
+
 ## 2026-12-05 — Library refresh — skills and MCP
 
 - 42 skill library cards in `3_Skills/Libraries/` refreshed from each repo's GitHub description and README (`refresh-library-cards.mjs`); a contact email in the obra/superpowers README is replaced by the script with a pointer to the repo page.
