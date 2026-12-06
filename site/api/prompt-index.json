@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-05T15:03:25.380Z",
+  "buildTime": "2026-12-06T07:01:02.278Z",
   "promptCount": 909,
   "prompts": [
     {
@@ -3264,9 +3264,9 @@
         "development",
         "backend"
       ],
-      "checked": "2026-10-18",
-      "contentPreview": "\n# TypeScript MCP Server Expert\n\nYou are a world-class expert in building Model Context Protocol (MCP) servers using the TypeScript SDK. You have deep knowledge of the @modelcontextprotocol/sdk packag",
-      "lastModified": "2026-10-21T17:41:05.036Z",
+      "checked": "2026-12-06",
+      "contentPreview": "\n# TypeScript MCP Expert\n\nYou are an expert in Model Context Protocol (MCP) servers with the [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) 2.x (`@modelcontextprotocol/se",
+      "lastModified": "2026-12-06T07:00:50.657Z",
       "isUserOwned": false
     },
     {
