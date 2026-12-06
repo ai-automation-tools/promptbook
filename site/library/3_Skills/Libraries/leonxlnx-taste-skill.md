@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 <p align="center">
   <picture>
@@ -45,6 +45,14 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 <table align="center">
   <tr>
     <td align="center" width="104">
+      <a href="https://serpapi.com/?utm_source=tasteskill">
+        <img src="https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/assets/sponsors/serpapi-icon.svg" alt="SerpApi" width="72" height="72" />
+      </a>
+    </td>
+    <td><a href="https://serpapi.com/?utm_source=tasteskill"><strong>SerpApi</strong></a> · SerpApi is the world's leading provider of search data, pioneering APIs that turn search engine results into structured, developer-ready information.</td>
+  </tr>
+  <tr>
+    <td align="center" width="104">
       <a href="https://interfaces.dev/?utm_source=tasteskill&utm_medium=sponsorship">
         <img src="https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/assets/sponsors/interfaces-dev-icon.webp" alt="Interfaces" width="52" height="52" />
       </a>
@@ -70,9 +78,14 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
     <td align="center" width="104"><a href="https://www.sent.dm"><img src="https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/assets/sponsors/sentdm.png" alt="Sent.dm" width="52" height="52" /></a></td>
     <td><sub><a href="https://www.sent.dm"><strong>Sent.dm</strong></a> · messaging APIs for SMS, WhatsApp, and RCS</sub></td>
   </tr>
+  <!-- sponsor: BrandPush.co (GitHub: vfrago) · started 2026-11-24 · paid through ~2026-12-24 (first paid month) · do not auto-extend -->
+  <tr>
+    <td align="center" width="104"><a href="https://www.brandpush.co/?utm_source=tasteskill&utm_medium=sponsor"><img src="https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/assets/sponsors/brandpush-icon.svg" alt="BrandPush.co" width="52" height="52" /></a></td>
+    <td><sub><a href="https://www.brandpush.co/?utm_source=tasteskill&utm_medium=sponsor"><strong>BrandPush.co</strong></a> · Launching what you built? Get it published on news sites ChatGPT and Google cite.</sub></td>
+  </tr>
 </table>
 
-<p align="center"><sub><a href="https://github.com/sponsors/Leonxlnx">Become a sponsor</a></sub></p>
+<p align="center"><sub>Want to sponsor? Send an inquiry to <a href="(email on the repo page)">(email on the repo page)</a></sub></p>
 
 **Taste Skill** (`tasteskill 2.5.1`) is an Agent Skill that makes coding agents build professional company websites at the `figma.com` and `x.ai` level instead of assembling a generic landing page. Every build uses plain copy, one design system, one section per screen, equal left and right edges, real photographs (licensed stand-ins when the client has none), real brand icons and real product UI, a hero entrance and one or two dealt moments on every page, quiet micro-interactions, and shader effects and scroll scenes kept strictly for tech, gaming and software pages, all verified in a real browser by a checker and a finish gate that enforce the rules.
 
@@ -241,6 +254,7 @@ If Taste Skill helps you, consider sponsoring:
 <a href="https://github.com/AnthonyLiuVa"><img src="https://github.com/AnthonyLiuVa.png" width="40" height="40" style="border-radius:50%" alt="AnthonyLiuVa" title="AnthonyLiuVa" /></a>
 <a href="https://github.com/Wolfy18"><img src="https://github.com/Wolfy18.png" width="40" height="40" style="border-radius:50%" alt="Wolfy18" title="Wolfy18" /></a>
 <a href="https://github.com/Gigslol"><img src="https://github.com/Gigslol.png" width="40" height="40" style="border-radius:50%" alt="Gigslol" title="Gigslol" /></a>
+<a href="https://github.com/moritz-mode"><img src="https://github.com/moritz-mode.png" width="40" height="40" style="border-radius:50%" alt="moritz-mode" title="moritz-mode" /></a>
 </p>
 
 <p align="center">
@@ -253,7 +267,7 @@ If Taste Skill helps you, consider sponsoring:
  </a>
 </p>
 
-<sub>Feedback: open an issue or pull request, DM [@lexnlin](https://x.com/lexnlin) or [@blueemi99](https://x.com/blueemi99), or email [hello@tasteskill.dev](mailto:hello@tasteskill.dev).</sub>
+<sub>Feedback: open an issue or pull request, DM [@lexnlin](https://x.com/lexnlin) or [@blueemi99](https://x.com/blueemi99), or email [(email on the repo page)]((email on the repo page)).</sub>
 
 <sub>Taste Skill has no official token, coin, or crypto project. Any token using my name, image, or project is unaffiliated and not endorsed by me.</sub>
 

@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-16:*
+*The repo's README, copied 2026-12-05:*
 
 <p align="center">
   <a href="https://www.aitmpl.com">
@@ -76,20 +76,16 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 <p align="center"><sub>SPONSORED BY</sub></p>
 
 <p align="center">
-  <a href="https://www.swiftproxy.net/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/sponsors/swiftproxy-dark.png" />
-      <source media="(prefers-color-scheme: light)" srcset="docs/sponsors/swiftproxy-light.png" />
-      <img src="https://raw.githubusercontent.com/davila7/claude-code-templates/main/docs/sponsors/swiftproxy-light.png" alt="Swiftproxy" width="280" />
-    </picture>
+  <a href="https://proxy-seller.com/?partner=DKN86HR5VI69P">
+    <img src="https://raw.githubusercontent.com/davila7/claude-code-templates/main/docs/sponsors/proxyseller.png" alt="Proxy-Seller" width="280" />
   </a>
 </p>
 
 <p align="center">
-  <b>Swiftproxy proudly supports this project.</b><br />
-  Connect your AI-powered workflows to reliable residential proxies for web data collection, browser automation, and AI-driven research.<br />
-  90M+ residential IPs across 220+ locations, rotating and static residential proxies, with HTTP(S) and SOCKS5 support.<br /><br />
-  <a href="https://www.swiftproxy.net/"><img src="https://img.shields.io/badge/Get%2010%25%20off-code%20PROXY90-2563eb?style=for-the-badge" alt="Get 10% off with code PROXY90" /></a>
+  <b>Proxy-Seller proudly supports this project.</b><br />
+  Reliable proxy infrastructure for any workflow: private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies, all with HTTP(S) and SOCKS5 support.<br />
+  Residential IPs across 220+ locations, targeting by country, city, or ISP, and 24/7 support.<br /><br />
+  <a href="https://proxy-seller.com/?partner=DKN86HR5VI69P"><img src="https://img.shields.io/badge/Get%2015%25%20off-code%20CCT15-22c55e?style=for-the-badge" alt="Get 15% off with code CCT15" /></a>
 </p>
 
 <picture>

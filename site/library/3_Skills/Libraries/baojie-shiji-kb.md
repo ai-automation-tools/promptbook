@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-10-27:*
+*The repo's README, copied 2026-12-05:*
 
 # 史记知识库 - 让两千年的文字活过来
 
@@ -522,6 +522,10 @@ python generate_all_chapters.py
 - Email: (email on the repo page)
 - 微信: baojiexigua
 - GitHub: @baojie
+
+**加入交流群、沟通分享或合作**：扫下面的二维码加微信，联系这位。
+
+<img width="200" alt="微信二维码：加入交流群、沟通分享或合作" src="https://raw.githubusercontent.com/baojie/shiji-kb/main/resources/community/wechat-contact-qr.jpg" />
 
 ### AI协作者
 

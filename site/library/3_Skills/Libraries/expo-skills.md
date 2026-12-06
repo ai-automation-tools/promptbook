@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-05:*
 
 <p align="center">
   <a href="https://docs.expo.dev/skills/" target="_blank">
@@ -76,6 +76,16 @@ codex plugin add expo@openai-curated
 ```
 
 You can also open `/plugins` in Codex and install `expo` from the OpenAI-curated marketplace.
+
+### Antigravity Plugin
+
+Install from this repository with the Antigravity CLI:
+
+```text
+agy plugin install https://github.com/expo/skills/tree/main/plugins/expo
+```
+
+To sign in to the Expo MCP Server, open `/plugin` in Antigravity, expand `expo` under **Installed**, and choose **Sign in**.
 
 ## Updating
 
@@ -154,10 +164,11 @@ Skills whose core purpose uses paid Expo Application Services (EAS).
 
 ### Experimental
 
-Skills for Expo APIs that are not finalized. Content may change or be retired; skills graduate to the groups above when the underlying API stabilizes. These ship in the separate `expo-experiments` plugin (install it alongside `expo`), or individually via the skills CLI.
+Skills for experimental workflows and Expo APIs that are still evolving. These ship in the separate `expo-experiments` plugin (install it alongside `expo`) and are also available individually via the skills CLI.
 
 | Skill | Use it for |
 | --- | --- |
+| `expo-mascot` | Create a customizable 2D mascot with a concept sheet, a Rive rig and idle loop, and swappable outfits. |
 | `expo-migrate-module` | Migrating a Swift Expo module from the Modules API 1.0 definition DSL to the 2.0 macro API. |
 
 ## Expo MCP Server
@@ -182,7 +193,7 @@ Expo documentation, Expo CLI, and EAS CLI are the source of truth. These skills 
 
 ## Feedback
 
-Every skill includes instructions to submit specific, actionable feedback with `npx --yes @expo/agent-cli@latest feedback`. The agent asks the user before it sends a report.
+Every skill tells the agent to offer a report to Expo when the agent finds a problem in a skill or an Expo tool. The agent asks the user before it sends a report with the `feedback` command of `@expo/agent-cli`.
 
 ## License
 
