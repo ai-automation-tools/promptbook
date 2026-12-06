@@ -4,6 +4,9 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-04 — Library: new MCP servers
+
+- Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
 ## 2026-12-05 — Upstream resync: TypeScript MCP expert
 
 **Resynced (drift `behind`, 89% of upstream's lines missing)**
