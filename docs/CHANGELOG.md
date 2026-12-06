@@ -4,6 +4,9 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-05 — Code diagram refresh
+
+- `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
 ## 2026-12-05 — Upstream resync: TypeScript MCP expert
 
 **Resynced (drift `behind`, 89% of upstream's lines missing)**
