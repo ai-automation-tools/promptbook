@@ -15,7 +15,7 @@ fails CI on an item that names one of those collections.
 
 | Folder | Files | Source |
 |:---|---:|:---|
-| `Anthropic/` | 25 | Anthropic's [system-prompt release notes](https://platform.claude.com/docs/en/release-notes/system-prompts) (Claude 3 through Fable 5.2), the tool-use prompt template from its docs, and the computer-use demo's prompt from `anthropics/claude-quickstarts` |
+| `Anthropic/` | 29 | Anthropic's [system-prompt release notes](https://platform.claude.com/docs/en/release-notes/system-prompts) (Claude 3 through Fable 5.2), the tool-use prompt template from its docs, and the computer-use demo's prompt from `anthropics/claude-quickstarts` |
 | `OpenAI/` | 5 | `openai/codex`: the Codex CLI's prompt files for GPT-5 models |
 | `OpenCode/` | 5 | `anomalyco/opencode`: its per-model prompt files |
 | `Goose/` | 2 | `aaif-goose/goose`: main agent and subagent |

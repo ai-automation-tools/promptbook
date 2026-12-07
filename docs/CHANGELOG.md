@@ -7,6 +7,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## 2026-12-05 — Code diagram refresh
 
 - `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
+## 2026-12-06 — Library: new system prompts
+
+- Four Anthropic captures copied verbatim from the vendor's release-notes pages (`match: vendor`, `NOASSERTION`), each the newest entry on its page: Claude Fable 5.1 (2026-11-13), Claude Opus 5, Claude Sonnet 5 and Claude Fable 5 (2026-11-09). All in `5_System_Prompts/Anthropic/`.
+
+---
+
 ## 2026-12-04 — Library: new MCP servers
 
 - Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
