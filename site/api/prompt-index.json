@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-06T22:01:17.248Z",
+  "buildTime": "2026-12-07T22:21:49.145Z",
   "promptCount": 915,
   "prompts": [
     {
@@ -4069,9 +4069,9 @@
         "agents",
         "workflow"
       ],
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "contentPreview": "\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## FIRST: Restore Project State\n\n**Before continuing**, resolve the plan this task owns:\n\n1. U",
-      "lastModified": "2026-12-02T19:48:03.358Z",
+      "lastModified": "2026-12-07T22:21:09.702Z",
       "isUserOwned": false
     },
     {
