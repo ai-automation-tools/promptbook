@@ -4,6 +4,19 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-04 — Library: new MCP servers
+
+- Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
+## 2026-12-05 — Upstream resync: TypeScript MCP expert
+
+**Resynced (drift `behind`, 89% of upstream's lines missing)**
+- `2_Agents/Development/Backend/typescript-mcp-expert.md` ← `github/awesome-copilot` `agents/typescript-mcp-expert.agent.md` @ `43a1165` (MIT, unchanged). Upstream rewrote the agent for MCP TypeScript SDK 2.x on 2026-11-28 (`@modelcontextprotocol/server`, `serveStdio`, `createMcpHandler`, zod 4, spec revision 2026-07-28, deprecated sampling/roots/logging). The local copy was the old exact copy, so nothing local was lost; title, tags and category kept.
+- Not taken: `3_Skills/Design/archify` (relicensed upstream, waiting on the open question in `docs/OPEN-QUESTIONS.md`).
+
+_Touched: `site/library/2_Agents/Development/Backend/typescript-mcp-expert.md`, `site/api/prompt-index.json`_
+
+---
+
 ## 2026-12-05 — Library refresh — skills and MCP
 
 - 42 skill library cards in `3_Skills/Libraries/` refreshed from each repo's GitHub description and README (`refresh-library-cards.mjs`); a contact email in the obra/superpowers README is replaced by the script with a pointer to the repo page.
