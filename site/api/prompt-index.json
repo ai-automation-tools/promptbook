@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-06T07:01:02.278Z",
-  "promptCount": 909,
+  "buildTime": "2026-12-06T17:41:07.807Z",
+  "promptCount": 911,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -3266,7 +3266,7 @@
       ],
       "checked": "2026-12-06",
       "contentPreview": "\n# TypeScript MCP Expert\n\nYou are an expert in Model Context Protocol (MCP) servers with the [MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk) 2.x (`@modelcontextprotocol/se",
-      "lastModified": "2026-12-06T07:00:50.657Z",
+      "lastModified": "2026-12-06T17:40:44.291Z",
       "isUserOwned": false
     },
     {
@@ -15037,6 +15037,24 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Apps_and_Services/auth0.md",
+      "title": "🔌 Auth0",
+      "section": "6_MCP_Servers",
+      "category": "Apps_and_Services",
+      "subcategory": "auth0",
+      "tags": [
+        "mcp-server",
+        "apps-and-services",
+        "auth",
+        "identity",
+        "official"
+      ],
+      "checked": "2026-12-04",
+      "contentPreview": "\n# Auth0 MCP server\n\nManage Auth0 applications, APIs, Actions and logs from an agent, with read-only and per-tool controls.\n\n## Install\n\n**Claude Code**\n\n```bash\nnpx @auth0/auth0-mcp-server init --cli",
+      "lastModified": "2026-12-06T17:40:43.387Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Apps_and_Services/blender.md",
       "title": "🔌 Blender",
       "section": "6_MCP_Servers",
@@ -15108,6 +15126,25 @@
       "checked": "2026-11-12",
       "contentPreview": "\n# Hugging Face MCP server\n\nConnect an agent to the Hugging Face Hub: search models, datasets and papers, and call Gradio Spaces as tools.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add hf-mcp-s",
       "lastModified": "2026-11-18T16:31:37.405Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Apps_and_Services/mapbox.md",
+      "title": "🔌 Mapbox",
+      "section": "6_MCP_Servers",
+      "category": "Apps_and_Services",
+      "subcategory": "mapbox",
+      "tags": [
+        "mcp-server",
+        "apps-and-services",
+        "maps",
+        "geospatial",
+        "routing",
+        "official"
+      ],
+      "checked": "2026-12-04",
+      "contentPreview": "\n# Mapbox MCP server\n\nGive an agent geocoding, place search, routing, isochrones and live map rendering from Mapbox.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add --transport http mapbox-mcp-pr",
+      "lastModified": "2026-12-06T17:40:43.387Z",
       "isUserOwned": false
     },
     {
