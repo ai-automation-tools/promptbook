@@ -7,6 +7,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## 2026-12-05 — Code diagram refresh
 
 - `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
+## 2026-12-07 — Library: new prompts
+
+- Four more motion-design film prompts from `Vincentwei1021/mg-styles-15` (MIT), reformatted without the usage section (`match: similar`), all in `4_Prompts/MG_Styles_15/General/`: line art, isometric 2.5D, 3D render CGI and liquid motion. The folder now holds 9 of the repo's 15.
+
+---
+
 ## 2026-12-06 — Library: new system prompts
 
 - Four Anthropic captures copied verbatim from the vendor's release-notes pages (`match: vendor`, `NOASSERTION`), each the newest entry on its page: Claude Fable 5.1 (2026-11-13), Claude Opus 5, Claude Sonnet 5 and Claude Fable 5 (2026-11-09). All in `5_System_Prompts/Anthropic/`.
