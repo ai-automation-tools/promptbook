@@ -2,11 +2,11 @@
 
 Agent skills, in two forms (since 2026-10-27):
 
-- **Library cards** in `Libraries/`, one per repo that publishes many skills (69). Each card
+- **Library cards** in `Libraries/`, one per repo that publishes many skills (70). Each card
   links its repo and carries the repo's README; you install the skills from GitHub.
   `site/scripts/refresh-library-cards.mjs --write` keeps them current.
 - **Single skills**, a folder per skill under a category, holding `SKILL.md` and its support
-  files (27). Each `SKILL.md` has an `upstream:` block naming the repo, path and SPDX
+  files (29). Each `SKILL.md` has an `upstream:` block naming the repo, path and SPDX
   `license:` it was copied under, and the licence text sits beside it as `LICENSE`
   (`scripts/vendor-skill-licenses.mjs`). `scripts/upstream.test.mjs` fails CI otherwise.
 
@@ -14,9 +14,9 @@ Agent skills, in two forms (since 2026-10-27):
 
 | Category | Skills |
 |:--|--:|
-| Development | 11 |
+| Development | 12 |
 | Content | 4 |
-| Design | 3 |
+| Design | 4 |
 | Data | 3 |
 | AI_ML | 2 |
 | Business | 2 |

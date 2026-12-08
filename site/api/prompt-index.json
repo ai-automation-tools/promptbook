@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-07T22:01:49.451Z",
-  "promptCount": 919,
+  "buildTime": "2026-12-08T22:05:44.250Z",
+  "promptCount": 922,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -4009,6 +4009,24 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Design/stack-diagram/SKILL.md",
+      "title": "stack-diagram",
+      "section": "3_Skills",
+      "category": "Design",
+      "subcategory": "stack-diagram",
+      "tags": [
+        "skill",
+        "design",
+        "diagrams",
+        "architecture",
+        "svg"
+      ],
+      "checked": "2026-12-08",
+      "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
+      "lastModified": "2026-12-08T22:05:12.827Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Development/API/api-patterns/SKILL.md",
       "title": "🔌 api-patterns",
       "section": "3_Skills",
@@ -4054,6 +4072,24 @@
       "checked": "2026-08-26",
       "contentPreview": "\n# Neon Serverless Postgres\n\nNeon is a serverless Postgres platform that separates compute and storage to offer autoscaling, branching, instant restore, and scale-to-zero. It's fully compatible with P",
       "lastModified": "2026-10-27T17:31:06.221Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Development/Engineering/fast-anything/SKILL.md",
+      "title": "fast-anything",
+      "section": "3_Skills",
+      "category": "Development",
+      "subcategory": "Engineering",
+      "tags": [
+        "skill",
+        "development",
+        "rust",
+        "performance",
+        "profiling"
+      ],
+      "checked": "2026-12-08",
+      "contentPreview": "\n# fast-anything\n\nThe `fast-anything` CLI measures, records, builds, checks and swaps. You write the Rust.\n(The same steps are MCP tools: `fast_scan`, `fast_port`, `fast_verify`, `fast_enable`, `fast_",
+      "lastModified": "2026-12-08T22:05:13.402Z",
       "isUserOwned": false
     },
     {
@@ -4350,6 +4386,23 @@
       ],
       "contentPreview": "# anthropics/skills\n\nPublic repository for Agent Skills\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/anthropics/skills). Promptbook keeps one card for i",
       "lastModified": "2026-11-18T16:27:00.302Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/artemnovitckii-claude-animation-skills.md",
+      "title": "artemnovitckii/claude-animation-skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "artemnovitckii-claude-animation-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "animation",
+        "video",
+        "motion-graphics"
+      ],
+      "contentPreview": "# artemnovitckii/claude-animation-skills\n\nEleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Da",
+      "lastModified": "2026-12-08T22:03:38.739Z",
       "isUserOwned": false
     },
     {
