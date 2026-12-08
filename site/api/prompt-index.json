@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-06T22:01:17.248Z",
-  "promptCount": 915,
+  "buildTime": "2026-12-07T22:01:49.451Z",
+  "promptCount": 919,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -13672,6 +13672,25 @@
       "isUserOwned": false
     },
     {
+      "id": "4_Prompts/MG_Styles_15/General/3d-render-cgi-film.md",
+      "title": "🎬 3D Render CGI Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "3d",
+        "cgi"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# 3D Render CGI Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this sty",
+      "lastModified": "2026-12-07T22:01:09.227Z",
+      "isUserOwned": false
+    },
+    {
       "id": "4_Prompts/MG_Styles_15/General/cyberpunk-hud-fui-film.md",
       "title": "🛰️ Cyberpunk HUD (FUI) Film",
       "section": "4_Prompts",
@@ -13726,6 +13745,63 @@
       "checked": "2026-11-30",
       "contentPreview": "\n# Geometric Bauhaus Motion Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form ",
       "lastModified": "2026-11-30T22:01:59.455Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/isometric-2-5d-film.md",
+      "title": "🧊 Isometric 2.5D Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "isometric",
+        "2-5d"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# Isometric 2.5D Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this st",
+      "lastModified": "2026-12-07T22:01:09.227Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/line-art-one-line-film.md",
+      "title": "〰️ Line Art One-Line Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "line-art",
+        "animation"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# Line Art One-Line Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this",
+      "lastModified": "2026-12-07T22:01:09.227Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/liquid-motion-film.md",
+      "title": "💧 Liquid Motion Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "liquid",
+        "fluid"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# Liquid Motion Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this sty",
+      "lastModified": "2026-12-07T22:01:09.227Z",
       "isUserOwned": false
     },
     {
