@@ -361,7 +361,7 @@
       <article class="card"><span class="n">1</span><h3>Markdown in Git</h3><p>The Public Library is markdown files in <code>library/</code>, so every change is a reviewed commit.</p></article>
       <article class="card"><span class="n">2</span><h3>Index at build time</h3><p><code>npm run build:index</code> walks the library into <code>api/prompt-index.json</code>. CI fails a PR if the committed index is stale.</p></article>
       <article class="card"><span class="n">3</span><h3>One API</h3><p><code>api/index.ts</code> is imported by <code>server.ts</code> when you run it locally and runs as a Vercel function for the demo. There is no second copy.</p></article>
-      <article class="card"><span class="n">4</span><h3>React front end</h3><p>React 19, TypeScript, Vite 6 and Tailwind v4. Listings load metadata only; a prompt's body is fetched when you open it.</p></article>
+      <article class="card"><span class="n">4</span><h3>React front end</h3><p>React 19, TypeScript 7, Vite 8 and Tailwind v4. Listings load metadata only; a prompt's body is fetched when you open it.</p></article>
     </div>
     <!-- The HTML is a copy scripts/build-diagram.mjs writes from docs/diagrams/ (the source); never edit it here. -->
     <figure class="diagram" id="diagram"><iframe id="diagram-frame" src="diagram/library-data-flow.html" loading="lazy" onload="syncDiagramTheme()" title="Promptbook data flow, interactive: library markdown is indexed at build time into prompt-index.json, which the public library API serves to the React app with previews and full bodies on demand; My Library prompts and skill packs added to it are markdown files in a local folder"></iframe>
