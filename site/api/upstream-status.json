@@ -1,5 +1,5 @@
 {
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "items": {
     "2_Agents/AI_ML/AI_Engineering_SMEs/ai-engineer.md": {
       "verdict": "current",
@@ -548,11 +548,11 @@
       "extra": 0
     },
     "2_Agents/Development/Backend/typescript-mcp-expert.md": {
-      "verdict": "behind",
+      "verdict": "current",
       "repo": "github/awesome-copilot",
       "path": "agents/typescript-mcp-expert.agent.md",
       "branch": "main",
-      "extra": 0.89
+      "extra": 0
     },
     "2_Agents/Development/Backend/typescript-pro.md": {
       "verdict": "current",
@@ -663,6 +663,13 @@
       "verdict": "current",
       "repo": "wshobson/agents",
       "path": "plugins/cloud-infrastructure/agents/kubernetes-architect.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/DevOps/monorepo-architect.md": {
+      "verdict": "current",
+      "repo": "wshobson/agents",
+      "path": "plugins/developer-essentials/agents/monorepo-architect.md",
       "branch": "main",
       "extra": 0
     },
@@ -806,10 +813,31 @@
       "branch": "main",
       "extra": 0
     },
+    "2_Agents/Quality/threat-modeling-expert.md": {
+      "verdict": "current",
+      "repo": "wshobson/agents",
+      "path": "plugins/security-scanning/agents/threat-modeling-expert.md",
+      "branch": "main",
+      "extra": 0
+    },
     "2_Agents/Quality/type-design-analyzer.md": {
       "verdict": "current",
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/pr-review-toolkit/agents/type-design-analyzer.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/Research/market-research-analyst.md": {
+      "verdict": "current",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/agents-research/agents/market-research-analyst.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/Research/technical-researcher.md": {
+      "verdict": "current",
+      "repo": "davepoon/buildwithclaude",
+      "path": "plugins/agents-research/agents/technical-researcher.md",
       "branch": "main",
       "extra": 0
     },
@@ -895,7 +923,7 @@
       "repo": "tt-a1i/archify",
       "path": "archify/SKILL.md",
       "branch": "main",
-      "extra": 0.17
+      "extra": 0.2
     },
     "3_Skills/Design/diagram-design/SKILL.md": {
       "verdict": "drifted",
