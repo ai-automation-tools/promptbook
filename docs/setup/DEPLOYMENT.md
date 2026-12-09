@@ -3,7 +3,7 @@
 The demo at [promptbook-demo.ai-automation-tools.dev](https://promptbook-demo.ai-automation-tools.dev)
 is a read-only browser for the Public Library. It runs the same `site/` app as a local
 clone, on Vercel, with every write turned off. To keep your own prompts, clone the repo and
-run it locally ([Setup Guide](SETUP.md)).
+run it locally ([Setup Guide](https://promptbook.ai-automation-tools.dev/docs/setup.html)).
 
 The project homepage, [promptbook.ai-automation-tools.dev](https://promptbook.ai-automation-tools.dev),
 is a separate static site in `homepage/` served by GitHub Pages. Nothing here changes it.
@@ -76,7 +76,7 @@ You can deploy your own copy the same way (import the repo on Vercel, Root Direc
 
 If you host it anywhere else and expose it beyond `localhost`, remember there are no
 accounts: anyone who can reach it can edit My Library. Either set `READ_ONLY=true` (in the
-environment of both the build and the server; see the note in [SETUP.md](SETUP.md#exposing-it-beyond-localhost))
+environment of both the build and the server; see the note in [Setup](https://promptbook.ai-automation-tools.dev/docs/setup.html#exposing-it-beyond-localhost))
 or put your own authentication in front of it.
 
 ---

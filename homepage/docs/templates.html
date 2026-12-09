@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Templates · Promptbook docs</title>
+  <meta name="description" content="The starter template for each content type, the required fields, and which one to pick." />
+  <link rel="canonical" href="https://promptbook.ai-automation-tools.dev/docs/templates.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ai-automation-tools" />
+  <meta property="og:title" content="Templates · Promptbook docs" />
+  <meta property="og:description" content="The starter template for each content type, the required fields, and which one to pick." />
+  <meta property="og:url" content="https://promptbook.ai-automation-tools.dev/docs/templates.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#060606" />
+  <script>
+    // Pre-paint theme, shared with the homepage. Default must equal THEME_DEFAULT in docs.js.
+    (function () {
+      var t = 'dark';
+      try { var s = localStorage.getItem('my-prompt-library.theme'); if (s === 'light' || s === 'dark') t = s; } catch (e) {}
+      document.documentElement.classList.add(t);
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#fafafa');
+    })();
+  </script>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="src-bar">
+  <p class="src-note"><strong>Open source</strong> &middot; Apache 2.0 &middot; React and Express, run locally; a read-only demo is on Vercel.</p>
+  <a class="src-link" href="https://github.com/ai-automation-tools/promptbook" target="_blank" rel="noopener">
+    <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    View source
+  </a>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="../" aria-label="Promptbook homepage">
+    <img src="../favicon.svg" alt="" width="24" height="24" />
+    Promptbook
+  </a>
+  <nav class="nav" aria-label="Site">
+    <a href="../">Overview</a><a href="./" aria-current="true">Docs</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+  </nav>
+  <div class="topbar-right">
+    <div class="search" id="search">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search the docs</span>
+        <input type="search" id="searchInput" placeholder="Search the docs" autocomplete="off" aria-controls="searchResults" aria-describedby="searchStatus" />
+        <kbd>Ctrl K</kbd>
+      </label>
+      <div class="search-results" id="searchResults" role="region" aria-label="Search results" hidden>
+        <p class="search-status" id="searchStatus" role="status"></p>
+        <ul></ul>
+      </div>
+    </div>
+    <div class="theme-sw" id="themeSw" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+      <button type="button" data-theme="dark" aria-pressed="true" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open the docs menu" aria-expanded="false" aria-controls="docsNav">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="docs">
+  <nav class="docs-nav" id="docsNav" aria-label="Docs">
+    <div class="nav-site">
+      <a href="../">Overview</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+    </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g0">Get started</p>
+        <ul aria-labelledby="nav-g0">
+          <li><a href="./" data-page>Introduction</a></li>
+          <li><a href="setup.html" data-page>Setup</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g1">Use it</p>
+        <ul aria-labelledby="nav-g1">
+          <li><a href="mcp-server.html" data-page>MCP server</a></li>
+          <li><a href="api.html" data-page>API reference</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g2">Add content</p>
+        <ul aria-labelledby="nav-g2">
+          <li><a href="contributing.html" data-page>Contributing</a></li>
+          <li><a href="templates.html" data-page aria-current="page">Templates</a></li>
+          <li><a href="skill-packs.html" data-page>Skill Packs</a></li>
+          <li><a href="skill-pack-quick-start.html" data-page>Skill Pack quick start</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g3">Project</p>
+        <ul aria-labelledby="nav-g3">
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ARCHITECTURE.md" class="ext">Architecture<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/MCP-SERVER.md" class="ext">MCP server design<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ROADMAP.md" class="ext">Roadmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md" class="ext">Changelog<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main class="article" id="main">
+    <p class="crumb">Add content</p>
+    <h1>Templates</h1>
+    <p class="lede">The starter template for each content type, the required fields, and which one to pick.</p>
+    <div class="prose">
+<p>This directory contains standardized templates for each type of content in the Promptbook project. Use these templates as a guide when creating new prompts, agents, skills, or system instructions.</p>
+<h2 id="available-templates" tabindex="-1">Available Templates</h2>
+<h3 id="1-prompt-library-template" tabindex="-1">1. Prompt Library Template</h3>
+<p><strong>File:</strong> <code>prompt-library-template.md</code><br><strong>Use for:</strong> General-purpose prompts for AI assistants</p>
+<p>This template is for traditional prompt engineering - creating reusable prompts that users can copy and paste into AI tools like ChatGPT, Claude, Gemini, etc.</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Required frontmatter: title (with icon), tags, category, subcategory</li>
+<li>A prompt copied from a public collection adds an <code>upstream:</code> block (<code>match</code>, <code>repo</code>,
+<code>checked</code>), which the card shows as the repo link at the top</li>
+<li>Purpose, instructions, output format sections</li>
+<li>Optional examples and tips</li>
+<li>Support for &quot;featured&quot; tag</li>
+</ul>
+<p><strong>Example Subcategories:</strong> one folder per source collection, then the collection&#39;s own grouping</p>
+<ul>
+<li>4_Prompts/Fabric/Summarize</li>
+<li>4_Prompts/&lt;Another_Collection&gt;/&lt;Its_Category&gt;</li>
+</ul>
+<p>(The hand-written categories, <code>Business/</code>, <code>Engineering/</code> and the rest, were archived on 2026-10-26: a
+prompt without a public repo behind it no longer goes in the library.)</p>
+<h3 id="2-agent-guides-template" tabindex="-1">2. Agent Guides Template</h3>
+<p><strong>File:</strong> <code>agent-guides-template.md</code><br><strong>Use for:</strong> Documentation and guides for AI agent platforms and tools</p>
+<p>This template documents how to configure and use AI coding assistants and agents (Claude Code, Codex, Cursor, etc.).</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Required frontmatter: title (with icon), tags, category, subcategory, and <code>repo:</code> naming
+the GitHub repo of the tool the guide documents (the link at the top of the card)</li>
+<li>Agent configuration settings (model, temperature, tools)</li>
+<li>Complete system prompt</li>
+<li>Workflow and procedures</li>
+<li>Example interactions</li>
+<li>Troubleshooting section</li>
+</ul>
+<p><strong>Example Subcategories:</strong></p>
+<ul>
+<li>1_Guides/Claude_Code/</li>
+<li>1_Guides/Codex/</li>
+<li>1_Guides/Cursor/</li>
+</ul>
+<h3 id="3-agents-template" tabindex="-1">3. Agents Template</h3>
+<p><strong>File:</strong> <code>agents-template.md</code><br><strong>Use for:</strong> Installable subagent definitions (the Claude Code <code>.claude/agents/</code> shape)</p>
+<p>This template defines a subagent: frontmatter with <code>name:</code> and <code>description:</code> (plus <code>tools:</code> and <code>model:</code>), then its system prompt. Since 2026-10-21 <code>2_Agents</code> holds only these; a role-play or &quot;act as X&quot; prompt without <code>name:</code> belongs in <code>4_Prompts</code>.</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Required frontmatter: title (with icon), tags, category, subcategory</li>
+<li>Additional metadata: name, description, tools, model</li>
+<li>Multiple example use cases with context/user/assistant/commentary</li>
+<li>Communication protocols (JSON examples)</li>
+<li>Phase-based workflows</li>
+<li>Progress tracking formats</li>
+<li>Integration points with other agents</li>
+</ul>
+<p><strong>Example Categories:</strong></p>
+<ul>
+<li>2_Agents/Git/</li>
+<li>2_Agents/DevOps/</li>
+<li>2_Agents/Security/</li>
+</ul>
+<h3 id="4-system-prompts-template" tabindex="-1">4. System Prompts Template</h3>
+<p><strong>File:</strong> <code>system-prompts-template.md</code><br><strong>Use for:</strong> A real system prompt, copied verbatim from a source you can link</p>
+<p><code>5_System_Prompts</code> archives the prompts AI products actually run. Nothing here is written or
+reconstructed: the body is the source&#39;s text, unchanged.</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Required frontmatter: title (with icon), tags, category, subcategory</li>
+<li>An <code>upstream:</code> block naming the GitHub repo, path and commit it was copied from, or
+<code>match: vendor</code> + <code>url</code> for a prompt the vendor publishes only on its own page</li>
+<li>CI (<code>scripts/upstream.test.mjs</code>) fails on a file with neither</li>
+</ul>
+<p><strong>Example Subcategories:</strong></p>
+<ul>
+<li>5_System_Prompts/Anthropic/</li>
+<li>5_System_Prompts/OpenAI/</li>
+<li>5_System_Prompts/Mistral/</li>
+</ul>
+<h3 id="5-skills-template" tabindex="-1">5. Skills Template</h3>
+<p><strong>File:</strong> <code>skills-template.md</code><br><strong>Use for:</strong> Reusable agent skills and tool integrations</p>
+<p>This template defines specific skills that agents can use - usually involving external tools, CLIs, APIs, or specific workflows. Similar to OpenClaw skills or Claude Code slash commands.</p>
+<p><strong>Key Features:</strong></p>
+<ul>
+<li>Required frontmatter: title (with icon), tags, category, subcategory</li>
+<li>Additional metadata: name, description</li>
+<li>Prerequisites and setup instructions</li>
+<li>Usage examples with actual commands</li>
+<li>Configuration options</li>
+<li>Common workflows</li>
+<li>Troubleshooting section</li>
+<li>Hooks configuration (if applicable)</li>
+</ul>
+<p><strong>Example Categories:</strong></p>
+<ul>
+<li>3_Skills/Git/</li>
+<li>3_Skills/Docker/</li>
+<li>3_Skills/Cloud/</li>
+</ul>
+<h2 id="required-metadata-fields" tabindex="-1">Required Metadata Fields</h2>
+<p><strong>All templates MUST include these 4 frontmatter fields:</strong></p>
+<ol>
+<li><p><strong><code>title</code></strong> - Human-readable name with emoji icon (quoted string)</p>
+<ul>
+<li>Example: <code>&quot;Email Marketing Campaign&quot;</code></li>
+<li>Icon is required and should match content type</li>
+</ul>
+</li>
+<li><p><strong><code>tags</code></strong> - Array of keywords for filtering and search</p>
+<ul>
+<li>Example: <code>[&quot;email&quot;, &quot;marketing&quot;, &quot;campaign&quot;]</code></li>
+<li>3-6 tags recommended</li>
+</ul>
+</li>
+<li><p><strong><code>category</code></strong> - Top-level category (quoted string)</p>
+<ul>
+<li>Example: <code>&quot;4_Prompts&quot;</code>, <code>&quot;2_Agents&quot;</code>, <code>&quot;3_Skills&quot;</code></li>
+<li>Must match folder structure</li>
+</ul>
+</li>
+<li><p><strong><code>subcategory</code></strong> - Second-level category (quoted string)</p>
+<ul>
+<li>Example: <code>&quot;Marketing&quot;</code>, <code>&quot;Git&quot;</code>, <code>&quot;Claude_Code&quot;</code></li>
+<li>Must match subfolder structure</li>
+</ul>
+</li>
+</ol>
+<p><strong>Additional optional metadata:</strong></p>
+<ul>
+<li><strong>Agents:</strong> <code>name</code>, <code>description</code>, <code>tools</code>, <code>model</code></li>
+<li><strong>Skills:</strong> <code>name</code>, <code>description</code>, <code>metadata</code>, <code>hooks</code></li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>yaml</span><button type="button" class="copy" aria-label="Copy yaml code">Copy</button></div><pre tabindex="0"><code>---
+title: &quot;Email Marketing Campaign&quot;
+tags: [&quot;email&quot;, &quot;marketing&quot;, &quot;campaign&quot;]
+category: &quot;Business&quot;
+subcategory: &quot;Marketing&quot;
+---
+</code></pre></div>
+<h2 id="template-selection-guide" tabindex="-1">Template Selection Guide</h2>
+<p><strong>Choose the right template based on:</strong></p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>If you&#39;re creating...</th>
+<th>Use this template</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A reusable prompt for ChatGPT/Claude</td>
+<td>Prompt Library Template</td>
+</tr>
+<tr>
+<td>Configuration docs for Claude Code</td>
+<td>Agent Guides Template</td>
+</tr>
+<tr>
+<td>A complete autonomous agent persona</td>
+<td>Agents Template</td>
+</tr>
+<tr>
+<td>Full system instructions for an AI platform</td>
+<td>System Prompts Template</td>
+</tr>
+<tr>
+<td>A tool skill or CLI integration</td>
+<td>Skills Template</td>
+</tr>
+</tbody></table></div>
+<h2 id="quick-start" tabindex="-1">Quick Start</h2>
+<h3 id="for-adding-a-new-prompt" tabindex="-1">For Adding a New Prompt</h3>
+<ol>
+<li><p><strong>Copy the appropriate template:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>cp docs/templates/prompt-library-template.md site/library/4_Prompts/[Category]/[Subcategory]/your-prompt-name.md
+</code></pre></div>
+</li>
+<li><p><strong>Update the frontmatter:</strong></p>
+<ul>
+<li>Replace <code>[Your Prompt Title]</code> with actual title</li>
+<li>Add 3-6 relevant tags</li>
+<li>Set category and subcategory to match folder structure</li>
+</ul>
+</li>
+<li><p><strong>Fill in the content:</strong></p>
+<ul>
+<li>Write clear purpose and instructions</li>
+<li>Add examples if helpful</li>
+<li>Replace all <code>[placeholder]</code> text</li>
+</ul>
+</li>
+<li><p><strong>Name the file correctly:</strong></p>
+<ul>
+<li>Use lowercase with hyphens: <code>your-prompt-name.md</code></li>
+<li>Should match the content topic</li>
+</ul>
+</li>
+<li><p><strong>Test and validate:</strong></p>
+<ul>
+<li>Check YAML frontmatter is valid</li>
+<li>Verify file is in correct directory</li>
+<li>Test the prompt with an AI assistant</li>
+</ul>
+</li>
+</ol>
+<h3 id="for-adding-a-new-guide" tabindex="-1">For Adding a New Guide</h3>
+<ol>
+<li><p><strong>Copy the agent guides template:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>cp docs/templates/agent-guides-template.md site/library/1_Guides/[Platform]/guide-name.md
+</code></pre></div>
+</li>
+<li><p><strong>Update the content:</strong></p>
+<ul>
+<li>Set title and tags</li>
+<li>Document the platform/tool</li>
+<li>Add examples and references</li>
+</ul>
+</li>
+</ol>
+<h3 id="for-adding-a-new-agent" tabindex="-1">For Adding a New Agent</h3>
+<ol>
+<li><p><strong>Copy the agents template:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>cp docs/templates/agents-template.md site/library/2_Agents/[Category]/agent-name.md
+</code></pre></div>
+</li>
+<li><p><strong>Update the frontmatter:</strong></p>
+<ul>
+<li>Set <code>name</code> (lowercase with hyphens)</li>
+<li>Write comprehensive <code>description</code> with multiple examples</li>
+<li>List required <code>tools</code></li>
+<li>Specify <code>model</code></li>
+</ul>
+</li>
+<li><p><strong>Define the agent:</strong></p>
+<ul>
+<li>Core responsibilities and workflow</li>
+<li>Communication protocols</li>
+<li>Integration points</li>
+<li>Best practices</li>
+</ul>
+</li>
+</ol>
+<h3 id="for-adding-a-new-skill" tabindex="-1">For Adding a New Skill</h3>
+<ol>
+<li><p><strong>Create skill directory:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>mkdir -p site/library/3_Skills/[Category]/[skill-name]
+cp docs/templates/skills-template.md site/library/3_Skills/[Category]/[skill-name]/SKILL.md
+</code></pre></div>
+</li>
+<li><p><strong>Update the frontmatter:</strong></p>
+<ul>
+<li>Set skill name (lowercase with hyphens)</li>
+<li>Write one-sentence description with use cases</li>
+<li>Add metadata fields</li>
+<li>Configure hooks if needed</li>
+</ul>
+</li>
+<li><p><strong>Document the skill:</strong></p>
+<ul>
+<li>Prerequisites and setup</li>
+<li>Usage examples with real commands</li>
+<li>Configuration options</li>
+<li>Troubleshooting</li>
+</ul>
+</li>
+</ol>
+<h2 id="icon-reference" tabindex="-1">Icon Reference</h2>
+<p>Use these emojis at the start of titles based on content type:</p>
+<ul>
+<li><strong>Prompt Library</strong> - General prompts</li>
+<li><strong>Agent Guides</strong> - Documentation and guides</li>
+<li><strong>Agents</strong> - Full agent definitions</li>
+<li><strong>System Prompts</strong> - LLM system instructions</li>
+<li><strong>Skills</strong> - Tool skills and integrations</li>
+<li><strong>Security</strong> - Security-related content</li>
+<li><strong>DevOps</strong> - CI/CD, deployment, infrastructure</li>
+<li><strong>Business</strong> - Business-related prompts</li>
+<li><strong>Design</strong> - UI/UX, creative content</li>
+<li><strong>Analytics</strong> - Data analysis, reporting</li>
+</ul>
+<h2 id="validation-checklist" tabindex="-1">Validation Checklist</h2>
+<p>Before committing new content, verify:</p>
+<ul>
+<li><input disabled="" type="checkbox"> Used the correct template for content type</li>
+<li><input disabled="" type="checkbox"> YAML frontmatter is valid (no syntax errors)</li>
+<li><input disabled="" type="checkbox"> All <code>[placeholders]</code> replaced with actual content</li>
+<li><input disabled="" type="checkbox"> File name is lowercase with hyphens</li>
+<li><input disabled="" type="checkbox"> File is in correct directory matching category/subcategory</li>
+<li><input disabled="" type="checkbox"> Title includes appropriate emoji icon</li>
+<li><input disabled="" type="checkbox"> Tags are relevant (3-6 recommended)</li>
+<li><input disabled="" type="checkbox"> Examples are concrete and actionable</li>
+<li><input disabled="" type="checkbox"> No sensitive information included</li>
+<li><input disabled="" type="checkbox"> Markdown formatting is correct</li>
+<li><input disabled="" type="checkbox"> Links work (if any)</li>
+</ul>
+<h2 id="directory-structure" tabindex="-1">Directory Structure</h2>
+<p>Templates follow these directory patterns:</p>
+<div class="code"><div class="code-bar"><span>text</span><button type="button" class="copy" aria-label="Copy text code">Copy</button></div><pre tabindex="0"><code>library/
+├── 4_Prompts/              # General AI prompts
+│   ├── [Category]/
+│   │   └── [Subcategory]/
+│   │       └── prompt-name.md
+│
+├── 1_Guides/                # Agent configuration docs
+│   └── [Agent_Platform]/
+│       └── guide-name.md
+│
+├── 2_Agents/                      # Full agent definitions
+│   └── [Category]/
+│       └── agent-name.md
+│
+├── 5_System_Prompts/              # LLM system instructions
+│   └── [Platform]/
+│       └── system-name.md
+│
+└── 3_Skills/                      # Reusable agent skills
+    └── [Category]/
+        └── [skill-name]/
+            └── SKILL.md
+</code></pre></div>
+<h2 id="examples-in-the-wild" tabindex="-1">Examples in the Wild</h2>
+<p>Browse these existing prompts to see templates in action:</p>
+<p><strong>Prompt Library:</strong></p>
+<ul>
+<li><code>site/library/4_Prompts/Anthropic_Quickstarts/Autonomous_Coding/coding-agent.md</code></li>
+</ul>
+<p><strong>Agent Guides:</strong></p>
+<ul>
+<li><code>site/library/1_Guides/Claude_Code/flags-reference.md</code></li>
+</ul>
+<p><strong>Agents:</strong></p>
+<ul>
+<li><code>site/library/2_Agents/Development/git-workflow-manager.md</code></li>
+</ul>
+<p><strong>System Prompts:</strong></p>
+<ul>
+<li><code>site/library/5_System_Prompts/Anthropic/anthropic-claude-api-tool-use.md</code></li>
+</ul>
+<p><strong>Skills:</strong></p>
+<ul>
+<li><code>site/library/3_Skills/AI_ML/find-skills/SKILL.md</code></li>
+</ul>
+<h2 id="need-help" tabindex="-1">Need Help?</h2>
+<p>Check an existing item of the same type in the library, read <a href="contributing.html">Contributing</a> for the metadata rules, or open an issue with the <code>documentation</code> label.</p>
+    </div>
+    <nav class="pager" aria-label="Previous and next page"><a class="prev" href="contributing.html"><span>Previous</span>Contributing</a><a class="next" href="skill-packs.html"><span>Next</span>Skill Packs</a></nav>
+    <p class="page-foot">Something wrong or missing on this page? <a href="https://github.com/ai-automation-tools/promptbook/issues">Open an issue</a>.</p>
+  </main>
+
+  <aside class="toc" aria-labelledby="tocLabel">
+    <p class="nav-label" id="tocLabel">On this page</p>
+    <ul>
+          <li><a href="#available-templates">Available Templates</a></li>
+          <li class="sub"><a href="#1-prompt-library-template">1. Prompt Library Template</a></li>
+          <li class="sub"><a href="#2-agent-guides-template">2. Agent Guides Template</a></li>
+          <li class="sub"><a href="#3-agents-template">3. Agents Template</a></li>
+          <li class="sub"><a href="#4-system-prompts-template">4. System Prompts Template</a></li>
+          <li class="sub"><a href="#5-skills-template">5. Skills Template</a></li>
+          <li><a href="#required-metadata-fields">Required Metadata Fields</a></li>
+          <li><a href="#template-selection-guide">Template Selection Guide</a></li>
+          <li><a href="#quick-start">Quick Start</a></li>
+          <li class="sub"><a href="#for-adding-a-new-prompt">For Adding a New Prompt</a></li>
+          <li class="sub"><a href="#for-adding-a-new-guide">For Adding a New Guide</a></li>
+          <li class="sub"><a href="#for-adding-a-new-agent">For Adding a New Agent</a></li>
+          <li class="sub"><a href="#for-adding-a-new-skill">For Adding a New Skill</a></li>
+          <li><a href="#icon-reference">Icon Reference</a></li>
+          <li><a href="#validation-checklist">Validation Checklist</a></li>
+          <li><a href="#directory-structure">Directory Structure</a></li>
+          <li><a href="#examples-in-the-wild">Examples in the Wild</a></li>
+          <li><a href="#need-help">Need Help?</a></li>
+    </ul>
+    <a class="to-top" href="#main">Back to top</a>
+  </aside>
+</div>
+
+<footer>
+  <div class="row">
+    <span class="mono">promptbook.ai-automation-tools.dev</span>
+    <div class="right">
+      <a href="https://ai-automation-tools.dev">More tools</a>
+      <a href="https://ai-automation-tools.dev/cookies.html">Cookies</a>
+      <a href="#" data-ail-consent="manage">Cookie settings</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://ai-automation-tools.dev/consent.js" defer></script>
+</body>
+</html>

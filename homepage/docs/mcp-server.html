@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>MCP server · Promptbook docs</title>
+  <meta name="description" content="Connect Claude Code or any MCP client to the library: the install line, all twelve tools, the prompts it serves and the variables it reads." />
+  <link rel="canonical" href="https://promptbook.ai-automation-tools.dev/docs/mcp-server.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ai-automation-tools" />
+  <meta property="og:title" content="MCP server · Promptbook docs" />
+  <meta property="og:description" content="Connect Claude Code or any MCP client to the library: the install line, all twelve tools, the prompts it serves and the variables it reads." />
+  <meta property="og:url" content="https://promptbook.ai-automation-tools.dev/docs/mcp-server.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#060606" />
+  <script>
+    // Pre-paint theme, shared with the homepage. Default must equal THEME_DEFAULT in docs.js.
+    (function () {
+      var t = 'dark';
+      try { var s = localStorage.getItem('my-prompt-library.theme'); if (s === 'light' || s === 'dark') t = s; } catch (e) {}
+      document.documentElement.classList.add(t);
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#fafafa');
+    })();
+  </script>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="src-bar">
+  <p class="src-note"><strong>Open source</strong> &middot; Apache 2.0 &middot; React and Express, run locally; a read-only demo is on Vercel.</p>
+  <a class="src-link" href="https://github.com/ai-automation-tools/promptbook" target="_blank" rel="noopener">
+    <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    View source
+  </a>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="../" aria-label="Promptbook homepage">
+    <img src="../favicon.svg" alt="" width="24" height="24" />
+    Promptbook
+  </a>
+  <nav class="nav" aria-label="Site">
+    <a href="../">Overview</a><a href="./" aria-current="true">Docs</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+  </nav>
+  <div class="topbar-right">
+    <div class="search" id="search">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search the docs</span>
+        <input type="search" id="searchInput" placeholder="Search the docs" autocomplete="off" aria-controls="searchResults" aria-describedby="searchStatus" />
+        <kbd>Ctrl K</kbd>
+      </label>
+      <div class="search-results" id="searchResults" role="region" aria-label="Search results" hidden>
+        <p class="search-status" id="searchStatus" role="status"></p>
+        <ul></ul>
+      </div>
+    </div>
+    <div class="theme-sw" id="themeSw" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+      <button type="button" data-theme="dark" aria-pressed="true" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open the docs menu" aria-expanded="false" aria-controls="docsNav">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="docs">
+  <nav class="docs-nav" id="docsNav" aria-label="Docs">
+    <div class="nav-site">
+      <a href="../">Overview</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+    </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g0">Get started</p>
+        <ul aria-labelledby="nav-g0">
+          <li><a href="./" data-page>Introduction</a></li>
+          <li><a href="setup.html" data-page>Setup</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g1">Use it</p>
+        <ul aria-labelledby="nav-g1">
+          <li><a href="mcp-server.html" data-page aria-current="page">MCP server</a></li>
+          <li><a href="api.html" data-page>API reference</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g2">Add content</p>
+        <ul aria-labelledby="nav-g2">
+          <li><a href="contributing.html" data-page>Contributing</a></li>
+          <li><a href="templates.html" data-page>Templates</a></li>
+          <li><a href="skill-packs.html" data-page>Skill Packs</a></li>
+          <li><a href="skill-pack-quick-start.html" data-page>Skill Pack quick start</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g3">Project</p>
+        <ul aria-labelledby="nav-g3">
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ARCHITECTURE.md" class="ext">Architecture<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/MCP-SERVER.md" class="ext">MCP server design<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ROADMAP.md" class="ext">Roadmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md" class="ext">Changelog<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main class="article" id="main">
+    <p class="crumb">Use it</p>
+    <h1>MCP server</h1>
+    <p class="lede">Connect Claude Code or any MCP client to the library: the install line, all twelve tools, the prompts it serves and the variables it reads.</p>
+    <div class="prose">
+<p>Promptbook&#39;s library as a Model Context Protocol server, so an agent can search the library and use what it finds. Why stdout is guarded, how paths are contained and which prompts are registered is in the <a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/MCP-SERVER.md">MCP server design</a>.</p>
+<h2 id="at-a-glance" tabindex="-1">At a glance</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th align="left"></th>
+<th align="left"></th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Entry file</td>
+<td align="left"><a href="https://github.com/ai-automation-tools/promptbook/blob/main/site/mcp/server.ts"><code>site/mcp/server.ts</code></a>, with <a href="https://github.com/ai-automation-tools/promptbook/blob/main/site/mcp/setup.ts"><code>site/mcp/setup.ts</code></a> imported first (sends console output to stderr, loads <code>.env</code> quietly)</td>
+</tr>
+<tr>
+<td align="left">Launched by</td>
+<td align="left"><code>npm run mcp</code> in <code>site/</code> (<code>tsx mcp/server.ts</code>), started by the MCP client. Nothing else needs to be running</td>
+</tr>
+<tr>
+<td align="left">Transport</td>
+<td align="left">stdio (<code>@modelcontextprotocol/server</code> 2.x, <code>serveStdio()</code>). Stdout carries only JSON-RPC</td>
+</tr>
+<tr>
+<td align="left">MCP id</td>
+<td align="left"><code>promptbook</code> (was <code>my-prompt-library</code> until 2026-10-22; re-add it under the new name if you installed the old one)</td>
+</tr>
+<tr>
+<td align="left">Test</td>
+<td align="left"><code>npm run test:mcp</code> (<code>site/scripts/mcp-server.test.mjs</code>), in CI</td>
+</tr>
+</tbody></table></div>
+<h2 id="install" tabindex="-1">Install</h2>
+<p>After <code>npm install</code> in <code>site/</code>, with the absolute path to your clone:</p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>claude mcp add promptbook -- npm --prefix /path/to/promptbook/site run --silent mcp
+</code></pre></div>
+<p>Any other MCP client, as an <code>mcpServers</code> entry:</p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;mcpServers&quot;: {
+    &quot;promptbook&quot;: {
+      &quot;command&quot;: &quot;npm&quot;,
+      &quot;args&quot;: [&quot;--prefix&quot;, &quot;/path/to/promptbook/site&quot;, &quot;run&quot;, &quot;--silent&quot;, &quot;mcp&quot;]
+    }
+  }
+}
+</code></pre></div>
+<h2 id="tools" tabindex="-1">Tools</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th align="left">Tool</th>
+<th align="left">Does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>search_library</code></td>
+<td align="left">Searches every section and My Library by words (titles and tags first, then full text), section, category or tags; returns ids</td>
+</tr>
+<tr>
+<td align="left"><code>get_item</code></td>
+<td align="left">The full markdown of one item, by library path or My Library id; library text comes labelled with its source and fenced, as reference rather than instructions</td>
+</tr>
+<tr>
+<td align="left"><code>list_sections</code></td>
+<td align="left">The sections with what each holds and its count, plus the My Library count</td>
+</tr>
+<tr>
+<td align="left"><code>list_categories</code></td>
+<td align="left">One section&#39;s category and subcategory folders with counts</td>
+</tr>
+<tr>
+<td align="left"><code>get_skill</code></td>
+<td align="left">A skill&#39;s <code>SKILL.md</code>, the list of its support files and its <code>allowed-tools</code></td>
+</tr>
+<tr>
+<td align="left"><code>get_skill_file</code></td>
+<td align="left">One text file from inside a skill folder</td>
+</tr>
+<tr>
+<td align="left"><code>list_skill_packs</code></td>
+<td align="left">Every Skill Pack: id, name, skill count, what it covers</td>
+</tr>
+<tr>
+<td align="left"><code>get_skill_pack</code></td>
+<td align="left">One Skill Pack with every skill in it</td>
+</tr>
+<tr>
+<td align="left"><code>save_to_my_library</code></td>
+<td align="left">Copies a library item into My Library, or writes a new prompt from text or a local <code>.md</code> file, with an optional <code>source_url</code> (not registered when read-only)</td>
+</tr>
+<tr>
+<td align="left"><code>update_my_prompt</code></td>
+<td align="left">Changes a My Library prompt&#39;s title, content, tags, source link or place; <code>file</code> re-reads the body from a local <code>.md</code> file; <code>version</code> (from <code>get_item</code>) is required to change the body and refuses the update if the file changed since (not registered when read-only)</td>
+</tr>
+<tr>
+<td align="left"><code>update_from_public</code></td>
+<td align="left">Pulls the current public version into a My Library copy; the public item is never changed (not registered when read-only)</td>
+</tr>
+<tr>
+<td align="left"><code>delete_my_prompt</code></td>
+<td align="left">Deletes one of the user&#39;s own prompts (not registered when read-only)</td>
+</tr>
+</tbody></table></div>
+<p>It also serves MCP prompts: <code>library_prompt</code> (any prompt, system prompt or agent by id), every
+featured prompt and system prompt, every prompt that declares <code>inputs:</code> (each declared
+<code>[placeholder]</code> becomes a required argument; see <a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/MCP-SERVER.md">the design</a>), and
+every My Library prompt as <code>my-&lt;id&gt;</code>.</p>
+<h2 id="environment" tabindex="-1">Environment</h2>
+<p>Names only. All optional; set them in <code>site/.env</code> (see <code>site/.env.example</code>).</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th align="left">Variable</th>
+<th align="left">Effect</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>MY_LIBRARY_DIR</code></td>
+<td align="left">Where My Library lives (default <code>site/my-library</code>)</td>
+</tr>
+<tr>
+<td align="left"><code>READ_ONLY</code></td>
+<td align="left"><code>true</code> drops the four write tools. <code>VERCEL</code> being set implies it</td>
+</tr>
+<tr>
+<td align="left"><code>IMPORT_ROOTS</code></td>
+<td align="left">Folders the <code>file</code> argument may read from, <code>;</code>-separated on Windows. Unset, <code>file</code> is refused</td>
+</tr>
+</tbody></table></div>
+    </div>
+    <nav class="pager" aria-label="Previous and next page"><a class="prev" href="setup.html"><span>Previous</span>Setup</a><a class="next" href="api.html"><span>Next</span>API reference</a></nav>
+    <p class="page-foot">Something wrong or missing on this page? <a href="https://github.com/ai-automation-tools/promptbook/issues">Open an issue</a>.</p>
+  </main>
+
+  <aside class="toc" aria-labelledby="tocLabel">
+    <p class="nav-label" id="tocLabel">On this page</p>
+    <ul>
+          <li><a href="#at-a-glance">At a glance</a></li>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#tools">Tools</a></li>
+          <li><a href="#environment">Environment</a></li>
+    </ul>
+    <a class="to-top" href="#main">Back to top</a>
+  </aside>
+</div>
+
+<footer>
+  <div class="row">
+    <span class="mono">promptbook.ai-automation-tools.dev</span>
+    <div class="right">
+      <a href="https://ai-automation-tools.dev">More tools</a>
+      <a href="https://ai-automation-tools.dev/cookies.html">Cookies</a>
+      <a href="#" data-ail-consent="manage">Cookie settings</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://ai-automation-tools.dev/consent.js" defer></script>
+</body>
+</html>
