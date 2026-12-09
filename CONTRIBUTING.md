@@ -1,13 +1,13 @@
 # Contributing
 
 The full guide, with the content templates and formatting rules, is at
-[docs/CONTRIBUTING.md](docs/CONTRIBUTING.md). This page is the short version.
+[Contributing](https://promptbook.ai-automation-tools.dev/docs/contributing.html) on the docs site. This page is the short version.
 
 ## Content (prompts, agents, skills, system prompts)
 
 1. Pick the section: `site/library/1_Guides`, `2_Agents`, `3_Skills`, `4_Prompts` or
    `5_System_Prompts`. Lowercase, case-unique paths only.
-2. Start from a template in [docs/templates/](docs/templates/). Every file needs frontmatter
+2. Start from a template in `docs/templates/` ([which one](https://promptbook.ai-automation-tools.dev/docs/templates.html)). Every file needs frontmatter
    with at least `title`, `category` and `tags`.
 3. If you are vendoring someone else's skill, keep its LICENSE file next to `SKILL.md` and
    add an `upstream:` block (see any existing skill for the shape). Do not add personal

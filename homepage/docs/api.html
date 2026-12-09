@@ -1,0 +1,861 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>API reference · Promptbook docs</title>
+  <meta name="description" content="The REST endpoints the app uses: listing, search, items, My Library, import and export, favorites and Skill Packs." />
+  <link rel="canonical" href="https://promptbook.ai-automation-tools.dev/docs/api.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ai-automation-tools" />
+  <meta property="og:title" content="API reference · Promptbook docs" />
+  <meta property="og:description" content="The REST endpoints the app uses: listing, search, items, My Library, import and export, favorites and Skill Packs." />
+  <meta property="og:url" content="https://promptbook.ai-automation-tools.dev/docs/api.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#060606" />
+  <script>
+    // Pre-paint theme, shared with the homepage. Default must equal THEME_DEFAULT in docs.js.
+    (function () {
+      var t = 'dark';
+      try { var s = localStorage.getItem('my-prompt-library.theme'); if (s === 'light' || s === 'dark') t = s; } catch (e) {}
+      document.documentElement.classList.add(t);
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#fafafa');
+    })();
+  </script>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="src-bar">
+  <p class="src-note"><strong>Open source</strong> &middot; Apache 2.0 &middot; React and Express, run locally; a read-only demo is on Vercel.</p>
+  <a class="src-link" href="https://github.com/ai-automation-tools/promptbook" target="_blank" rel="noopener">
+    <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    View source
+  </a>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="../" aria-label="Promptbook homepage">
+    <img src="../favicon.svg" alt="" width="24" height="24" />
+    Promptbook
+  </a>
+  <nav class="nav" aria-label="Site">
+    <a href="../">Overview</a><a href="./" aria-current="true">Docs</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+  </nav>
+  <div class="topbar-right">
+    <div class="search" id="search">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search the docs</span>
+        <input type="search" id="searchInput" placeholder="Search the docs" autocomplete="off" aria-controls="searchResults" aria-describedby="searchStatus" />
+        <kbd>Ctrl K</kbd>
+      </label>
+      <div class="search-results" id="searchResults" role="region" aria-label="Search results" hidden>
+        <p class="search-status" id="searchStatus" role="status"></p>
+        <ul></ul>
+      </div>
+    </div>
+    <div class="theme-sw" id="themeSw" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+      <button type="button" data-theme="dark" aria-pressed="true" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open the docs menu" aria-expanded="false" aria-controls="docsNav">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="docs">
+  <nav class="docs-nav" id="docsNav" aria-label="Docs">
+    <div class="nav-site">
+      <a href="../">Overview</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+    </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g0">Get started</p>
+        <ul aria-labelledby="nav-g0">
+          <li><a href="./" data-page>Introduction</a></li>
+          <li><a href="setup.html" data-page>Setup</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g1">Use it</p>
+        <ul aria-labelledby="nav-g1">
+          <li><a href="mcp-server.html" data-page>MCP server</a></li>
+          <li><a href="api.html" data-page aria-current="page">API reference</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g2">Add content</p>
+        <ul aria-labelledby="nav-g2">
+          <li><a href="contributing.html" data-page>Contributing</a></li>
+          <li><a href="templates.html" data-page>Templates</a></li>
+          <li><a href="skill-packs.html" data-page>Skill Packs</a></li>
+          <li><a href="skill-pack-quick-start.html" data-page>Skill Pack quick start</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g3">Project</p>
+        <ul aria-labelledby="nav-g3">
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ARCHITECTURE.md" class="ext">Architecture<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/MCP-SERVER.md" class="ext">MCP server design<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ROADMAP.md" class="ext">Roadmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md" class="ext">Changelog<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main class="article" id="main">
+    <p class="crumb">Use it</p>
+    <h1>API reference</h1>
+    <p class="lede">The REST endpoints the app uses: listing, search, items, My Library, import and export, favorites and Skill Packs.</p>
+    <div class="prose">
+<h2 id="base-url" tabindex="-1">Base URL</h2>
+<div class="code"><div class="code-bar"><span>text</span><button type="button" class="copy" aria-label="Copy text code">Copy</button></div><pre tabindex="0"><code>http://localhost:3010/api
+</code></pre></div>
+<p>Hosted demo (read-only): <code>https://promptbook-demo.ai-automation-tools.dev/api</code></p>
+<p>The handlers live in <code>site/api/index.ts</code> (prompts, previews, skill downloads, My Library export and import) and
+<code>site/api/skill-packs.ts</code> (skill packs). Locally <code>server.ts</code> mounts both on one Express app;
+on Vercel <code>site/vercel.json</code> routes <code>/api/skill-packs/*</code> to the second function and every
+other <code>/api/*</code> path to the first.</p>
+<h2 id="access-and-read-only-mode" tabindex="-1">Access and read-only mode</h2>
+<p>There are no accounts, sessions or API keys. Every endpoint is open to whoever can reach the
+server, which by default is only this machine (the server binds to <code>127.0.0.1</code>).</p>
+<p>Two checks run before every route, locally:</p>
+<ul>
+<li><strong>Host:</strong> a request whose <code>Host</code> is not <code>localhost</code>, <code>*.localhost</code>, an IP address or a name
+in <code>ALLOWED_HOSTS</code> gets <code>403 { &quot;error&quot;: &quot;Unknown Host refused. Add it to ALLOWED_HOSTS if it is yours.&quot; }</code>.
+This is what stops DNS rebinding. Skipped on Vercel.</li>
+<li><strong>Origin:</strong> a write (<code>POST</code>, <code>PUT</code>, <code>DELETE</code>, <code>PATCH</code>) whose <code>Origin</code> is another site, or
+<code>null</code>, gets <code>403 { &quot;error&quot;: &quot;Cross-site request refused&quot; }</code>. Requests with no <code>Origin</code>
+(curl, scripts) pass.</li>
+</ul>
+<p><strong>Read-only mode</strong> is on when <code>READ_ONLY=true</code>, and always on Vercel (which sets <code>VERCEL</code>).
+It serves the Public Library only: the My Library list and <code>?library=my</code> packs are empty, and
+a My Library id on <code>GET /api/prompts/:id</code> is refused like any other non-library path. Every
+route that writes to My Library returns:</p>
+<div class="code"><div class="code-bar"><span>text</span><button type="button" class="copy" aria-label="Copy text code">Copy</button></div><pre tabindex="0"><code>403 Forbidden
+{ &quot;error&quot;: &quot;This copy of the library is read-only. Clone the repo to keep your own prompts.&quot; }
+</code></pre></div>
+<p>The write routes are <code>POST /api/prompts</code>, <code>PUT /api/prompts/:id</code>, <code>DELETE /api/prompts/:id</code>,
+<code>POST /api/prompts/:path/copy-to-my-prompts</code>, <code>POST /api/prompts/:id/pull-upstream</code>, <code>POST /api/my-library/import</code>,
+<code>POST /api/my-library/favorites</code>, <code>DELETE /api/my-library/favorites/:id</code>,
+<code>POST /api/skill-packs/:packId/add-to-library</code> and <code>DELETE /api/skill-packs/:packId/remove-from-library</code>.
+<code>GET /api/my-library/export</code> and <code>GET /api/my-library/favorites</code> are refused the same way, since they hand out My Library. All other reads keep working.</p>
+<h2 id="two-kinds-of-id" tabindex="-1">Two kinds of id</h2>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th align="left">Library</th>
+<th align="left">Id looks like</th>
+<th align="left">Where it lives</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left">Public</td>
+<td align="left"><code>4_Prompts/Fabric/Summarize/summarize.md</code> (path under <code>site/library/</code>, forward slashes)</td>
+<td align="left"><code>site/library/</code></td>
+</tr>
+<tr>
+<td align="left">My Library</td>
+<td align="left"><code>market-research-plan-3fa9c1</code> (bare file name, no <code>.md</code>, no <code>/</code>)</td>
+<td align="left"><code>MY_LIBRARY_DIR</code>, default <code>site/my-library/</code></td>
+</tr>
+</tbody></table></div>
+<p><code>GET /api/prompts/:id</code> uses the slash to tell them apart. My Library ids match
+<code>^[a-z0-9-]+$</code>; anything else is never looked up as a file. When an id goes in a URL path,
+encode it with <code>encodeURIComponent</code> so the slashes in public ids survive.</p>
+<h2 id="prompt-endpoints" tabindex="-1">Prompt Endpoints</h2>
+<h3 id="get-apiprompts" tabindex="-1">GET /api/prompts</h3>
+<p>List prompts.</p>
+<p><strong>Query Parameters:</strong></p>
+<ul>
+<li><code>library</code>: <code>public</code> (default behaviour) or <code>my</code></li>
+<li><code>lightweight</code> (optional): <code>true</code> or <code>false</code> (default: <code>false</code>)</li>
+</ul>
+<p><strong>Public Library (<code>?library=public</code>):</strong></p>
+<ul>
+<li>Every prompt under <code>site/library/</code>, from the prebuilt index when it can be used</li>
+<li><code>isUserOwned: false</code></li>
+<li><code>README.md</code> files, the <code>Legacy/</code> section, non-<code>SKILL.md</code> files under <code>3_Skills/</code> and files
+over 500 KB are left out</li>
+</ul>
+<p><strong>My Library (<code>?library=my</code>):</strong></p>
+<ul>
+<li>Every <code>.md</code> file in the My Library folder, newest <code>updated</code> first</li>
+<li><code>isUserOwned: true</code></li>
+<li>Returns <code>[]</code> when the folder does not exist yet, and always in read-only mode, whatever
+the folder holds</li>
+</ul>
+<p><strong>Lightweight Mode (<code>?lightweight=true</code>):</strong></p>
+<ul>
+<li>Public library: <code>content</code> is an empty string. No body text of any kind, not even a
+preview. For all 3,088 public prompts this was <strong>117.6 KB gzipped</strong>, against 338 KB when
+each entry carried a 200-character preview (measured 2026-09-08; it scales roughly with
+prompt count).</li>
+<li>My Library: <code>content</code> is the first 200 characters, inline, since it is one person&#39;s
+prompts rather than the whole library.</li>
+<li>Use <code>POST /api/prompts/previews</code> for public card blurbs and <code>GET /api/prompts/:id</code> for the
+full body. Never treat a lightweight <code>content</code> as the real prompt.</li>
+</ul>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>[
+  {
+    &quot;id&quot;: &quot;2_Agents/Developer/General/devops-engineer.md&quot;,
+    &quot;title&quot;: &quot;DevOps Engineer&quot;,
+    &quot;section&quot;: &quot;2_Agents&quot;,
+    &quot;category&quot;: &quot;Developer&quot;,
+    &quot;subcategory&quot;: &quot;General&quot;,
+    &quot;tags&quot;: [&quot;featured&quot;, &quot;devops&quot;],
+    &quot;content&quot;: &quot;&quot;,
+    &quot;lastModified&quot;: &quot;2026-03-25T10:15:00.000Z&quot;,
+    &quot;isUserOwned&quot;: false
+  }
+]
+</code></pre></div>
+<p>If the library cannot be read the response is <code>200</code> with <code>[]</code>; the error goes to the server
+log.</p>
+<p><strong>Examples:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl &quot;http://localhost:3010/api/prompts?library=public&amp;lightweight=true&quot;
+curl &quot;http://localhost:3010/api/prompts?library=my&quot;
+</code></pre></div>
+<h3 id="post-apipromptspreviews" tabindex="-1">POST /api/prompts/previews</h3>
+<p>Card blurbs for a batch of public library ids. This fills in the excerpt under a card title,
+since the lightweight listing ships none.</p>
+<p><strong>Request:</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;ids&quot;: [&quot;1_Guides/API_Providers/anthropic_api_guide.md&quot;, &quot;4_Prompts/Fabric/Summarize/summarize.md&quot;] }
+</code></pre></div>
+<p><strong>Response (200 OK):</strong> a map of id → first 200 characters of the body.</p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;1_Guides/API_Providers/anthropic-api-guide.md&quot;: &quot;\n# Anthropic API Guide\n\n## Overview\n...&quot;
+}
+</code></pre></div>
+<p><strong>Behavior:</strong></p>
+<ul>
+<li>Served from a Map built once out of <code>api/prompt-index.json</code>; ids the index does not have
+fall back to reading the file.</li>
+<li><strong>Capped at 200 ids per request.</strong> Extra ids are dropped, not rejected. The client
+(<code>src/hooks/usePromptPreviews.ts</code>) chunks to match.</li>
+<li>Ids that do not resolve are <strong>omitted from the response</strong> rather than failing the batch.
+Non-<code>.md</code> ids and anything that escapes <code>library/</code> (checked with <code>resolveInside</code>) resolve
+to nothing.</li>
+<li>Public library files only. My Library&#39;s listing carries its previews inline.</li>
+</ul>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: body is not <code>{ ids: [...] }</code></li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -X POST http://localhost:3010/api/prompts/previews \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#39;{&quot;ids&quot;:[&quot;1_Guides/API_Providers/anthropic-api-guide.md&quot;]}&#39;
+</code></pre></div>
+<h3 id="get-apisearch" tabindex="-1">GET /api/search</h3>
+<p>Full-text recall for the ⌘K palette: ids of items whose body contains every word of the query
+(words of three letters or more, at most eight), up to 20, in library order.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th align="left">Query</th>
+<th align="left">Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>q</code></td>
+<td align="left">The words. Fewer than three letters each returns <code>[]</code>.</td>
+</tr>
+<tr>
+<td align="left"><code>library</code></td>
+<td align="left"><code>public</code> (default) or <code>my</code>. Under <code>READ_ONLY</code>, <code>my</code> returns <code>[]</code>.</td>
+</tr>
+</tbody></table></div>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl &quot;http://localhost:3010/api/search?q=retrieval%20augmented&quot;
+</code></pre></div>
+<p>Public bodies are read once per process and kept in memory (~10 MB), like the index.</p>
+<h3 id="get-apipromptsid" tabindex="-1">GET /api/prompts/:id</h3>
+<p>One prompt with its full content.</p>
+<p><strong>Path Parameters:</strong></p>
+<ul>
+<li><code>id</code>: a public library path or a My Library id (see <a href="#two-kinds-of-id">Two kinds of id</a>),
+URL-encoded</li>
+</ul>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;id&quot;: &quot;2_Agents/Developer/General/devops-engineer.md&quot;,
+  &quot;title&quot;: &quot;DevOps Engineer&quot;,
+  &quot;section&quot;: &quot;2_Agents&quot;,
+  &quot;category&quot;: &quot;Developer&quot;,
+  &quot;subcategory&quot;: &quot;General&quot;,
+  &quot;tags&quot;: [&quot;featured&quot;, &quot;devops&quot;, &quot;infrastructure&quot;],
+  &quot;content&quot;: &quot;Full markdown content...&quot;,
+  &quot;lastModified&quot;: &quot;2026-03-25T10:15:00.000Z&quot;,
+  &quot;isUserOwned&quot;: false
+}
+</code></pre></div>
+<p>For a public prompt, <code>section</code>, <code>category</code> and <code>subcategory</code> come from the path and <code>title</code>
+from frontmatter, the first <code>#</code> heading, or the file name. For a My Library prompt they come
+from the file&#39;s frontmatter and <code>isUserOwned</code> is <code>true</code>.</p>
+<p>A My Library prompt also carries <code>version</code>, the value a <code>PUT</code> sends back to detect a
+conflicting edit. Both carry <code>extra</code>: the file&#39;s frontmatter beyond the fields above (a skill&#39;s <code>name</code>,
+<code>description</code>, <code>license</code>, <code>allowed-tools</code>…; never <code>upstream</code>). The Download button writes it
+back into the <code>.md</code>, so a downloaded skill still loads.</p>
+<p>A My Library prompt also carries <code>upstream</code>: <code>null</code> when it has no Public Library source, or
+<code>{ &quot;source&quot;: &quot;&lt;public id&gt;&quot;, &quot;updateAvailable&quot;: bool, &quot;localEdits&quot;: bool }</code>. <code>updateAvailable</code>
+means the public content changed since the copy was saved; <code>localEdits</code> means the copy was
+edited since. A copy saved before 2026-10-22 has no recorded source and is matched by section,
+category, subcategory and title; with no saved hash to compare, any difference counts as both.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: the path escapes <code>library/</code></li>
+<li><code>404 Not Found</code>: prompt not found</li>
+<li><code>500 Internal Server Error</code>: failed to read the prompt</li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl http://localhost:3010/api/prompts/2_Agents%2FDeveloper%2FGeneral%2Fdevops-engineer.md
+curl http://localhost:3010/api/prompts/market-research-plan-3fa9c1
+</code></pre></div>
+<h3 id="post-apiprompts" tabindex="-1">POST /api/prompts</h3>
+<p>Create a prompt in My Library. Writes one new <code>.md</code> file. <strong>Write route: <code>403</code> in read-only
+mode.</strong></p>
+<p><strong>Request:</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;title&quot;: &quot;My Custom Prompt&quot;,
+  &quot;section&quot;: &quot;4_Prompts&quot;,
+  &quot;category&quot;: &quot;Business&quot;,
+  &quot;subcategory&quot;: &quot;Marketing&quot;,
+  &quot;tags&quot;: [&quot;custom&quot;, &quot;marketing&quot;],
+  &quot;sourceUrl&quot;: &quot;https://github.com/owner/repo&quot;,
+  &quot;content&quot;: &quot;Full prompt content in markdown...&quot;
+}
+</code></pre></div>
+<p><code>subcategory</code>, <code>tags</code> and <code>sourceUrl</code> are optional. <code>sourceUrl</code> is where the item stems from;
+it is stored as <code>source_url</code> in the file&#39;s frontmatter and comes back as <code>sourceUrl</code> on the
+prompt, which the item page shows as a link. On <code>PUT</code>, <code>&quot;&quot;</code> or <code>null</code> clears it.</p>
+<p><strong>Field rules</strong> (the same for <code>PUT</code>, and for the MCP write tools, because the My Library store
+checks them):</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th align="left">Field</th>
+<th align="left">Rule</th>
+</tr>
+</thead>
+<tbody><tr>
+<td align="left"><code>title</code>, <code>category</code></td>
+<td align="left">Text, not blank. Title up to 300 characters, category up to 100</td>
+</tr>
+<tr>
+<td align="left"><code>section</code></td>
+<td align="left">One of <code>1_Guides</code>, <code>2_Agents</code>, <code>3_Skills</code>, <code>4_Prompts</code>, <code>5_System_Prompts</code>, <code>6_MCP_Servers</code></td>
+</tr>
+<tr>
+<td align="left"><code>subcategory</code></td>
+<td align="left">Text up to 100 characters, or <code>null</code></td>
+</tr>
+<tr>
+<td align="left"><code>tags</code></td>
+<td align="left">A list of up to 50 non-blank strings, each up to 100 characters</td>
+</tr>
+<tr>
+<td align="left"><code>sourceUrl</code></td>
+<td align="left">An <code>http(s)</code> URL up to 2,000 characters, or <code>null</code></td>
+</tr>
+<tr>
+<td align="left"><code>content</code></td>
+<td align="left">Text, not blank, up to 500 KB</td>
+</tr>
+</tbody></table></div>
+<p>A refused write changes no file.</p>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;id&quot;: &quot;my-custom-prompt-a41f0e&quot;,
+  &quot;title&quot;: &quot;My Custom Prompt&quot;,
+  &quot;section&quot;: &quot;4_Prompts&quot;,
+  &quot;category&quot;: &quot;Business&quot;,
+  &quot;subcategory&quot;: &quot;Marketing&quot;,
+  &quot;tags&quot;: [&quot;custom&quot;, &quot;marketing&quot;],
+  &quot;content&quot;: &quot;Full prompt content in markdown...&quot;,
+  &quot;lastModified&quot;: &quot;2026-10-21T10:27:36.000Z&quot;,
+  &quot;isUserOwned&quot;: true,
+  &quot;message&quot;: &quot;Prompt created successfully&quot;
+}
+</code></pre></div>
+<p>The id is the slugged title (up to 60 characters) plus 6 random hex characters. It is also
+the file name, and it does not change when the prompt is renamed later.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: a field is missing or breaks a rule above; <code>error</code> names it, e.g.
+<code>{ &quot;error&quot;: &quot;category must be text&quot; }</code></li>
+<li><code>403 Forbidden</code>: read-only mode</li>
+<li><code>500 Internal Server Error</code>: the file could not be written</li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -X POST http://localhost:3010/api/prompts \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#39;{
+    &quot;title&quot;: &quot;My Prompt&quot;,
+    &quot;section&quot;: &quot;4_Prompts&quot;,
+    &quot;category&quot;: &quot;Business&quot;,
+    &quot;content&quot;: &quot;# My Prompt\n\nContent here...&quot;
+  }&#39;
+</code></pre></div>
+<h3 id="put-apipromptsid" tabindex="-1">PUT /api/prompts/:id</h3>
+<p>Update a My Library prompt in place. <strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<p><strong>URL Parameters:</strong></p>
+<ul>
+<li><code>id</code>: My Library id (e.g. <code>my-custom-prompt-a41f0e</code>)</li>
+</ul>
+<p><strong>Request:</strong> any of <code>title</code>, <code>section</code>, <code>category</code>, <code>subcategory</code>, <code>tags</code>, <code>content</code>. Fields
+left out keep their current value; send <code>&quot;subcategory&quot;: null</code> to clear it. A field that is
+sent must pass the field rules above: an empty <code>content</code> or <code>title</code> is refused with <code>400</code>,
+not ignored.</p>
+<p>Send <code>version</code> (from <code>GET /api/prompts/:id</code>, a hash of the file on disk) to make the update
+conditional: if the file changed since, from another tab, the MCP server or a text editor,
+the update is refused with <code>409</code> and nothing is written. Leave it out for an unconditional
+update. The file is replaced atomically (temp file, then rename), so a crash mid-write
+leaves the old one whole.</p>
+<p><strong>Response (200 OK):</strong> the updated prompt, same shape as <code>POST /api/prompts</code>, with
+<code>&quot;message&quot;: &quot;Prompt updated successfully&quot;</code>.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: a field breaks a rule above</li>
+<li><code>403 Forbidden</code>: read-only mode</li>
+<li><code>404 Not Found</code>: no My Library file with that id</li>
+<li><code>409 Conflict</code>: <code>version</code> is stale. The body carries <code>current</code>, the prompt as it is now
+(with its new <code>version</code>); the app reloads its editor with it</li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -X PUT http://localhost:3010/api/prompts/my-custom-prompt-a41f0e \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#39;{ &quot;title&quot;: &quot;New Title&quot;, &quot;content&quot;: &quot;New content...&quot; }&#39;
+</code></pre></div>
+<h3 id="delete-apipromptsid" tabindex="-1">DELETE /api/prompts/:id</h3>
+<p>Delete a My Library prompt (removes its file). <strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;message&quot;: &quot;Prompt deleted successfully&quot; }
+</code></pre></div>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>403 Forbidden</code>: read-only mode</li>
+<li><code>404 Not Found</code>: no My Library file with that id</li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -X DELETE http://localhost:3010/api/prompts/my-custom-prompt-a41f0e
+</code></pre></div>
+<h3 id="post-apipromptspathcopy-to-my-prompts" tabindex="-1">POST /api/prompts/:path/copy-to-my-prompts</h3>
+<p>Copy a public prompt into My Library as a new file. <code>title</code> (or a skill&#39;s <code>name</code>) and <code>tags</code>
+carry over, section, category and subcategory come from the path, and the rest of the library
+file&#39;s frontmatter (a skill&#39;s <code>name</code>, <code>description</code> and the like) is kept, minus provenance.
+The copy also gets <code>forked_from</code> (the public id) and <code>forked_hash</code> (a hash of the public content
+as copied), which <code>upstream</code> and <code>pull-upstream</code> compare against. <strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<p><strong>URL Parameters:</strong></p>
+<ul>
+<li><code>path</code>: public prompt path, e.g. <code>4_Prompts/Fabric/Summarize/summarize.md</code></li>
+</ul>
+<p><strong>Request:</strong> no body.</p>
+<p><strong>Response (200 OK):</strong> the new My Library prompt, same shape as <code>POST /api/prompts</code>, with
+<code>&quot;message&quot;: &quot;Prompt copied to My Library&quot;</code>.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: the path escapes <code>library/</code></li>
+<li><code>403 Forbidden</code>: read-only mode</li>
+<li><code>404 Not Found</code>: source prompt not found</li>
+<li><code>409 Conflict</code>: My Library already has a prompt with the same title (case-insensitive) in
+the same section, category and subcategory</li>
+<li><code>500 Internal Server Error</code>: copy failed</li>
+</ul>
+<p><strong>Example:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -X POST &quot;http://localhost:3010/api/prompts/4_Prompts%2FBusiness%2FMarketing%2Fmarket-research.md/copy-to-my-prompts&quot;
+</code></pre></div>
+<h3 id="post-apipromptsidpull-upstream" tabindex="-1">POST /api/prompts/:id/pull-upstream</h3>
+<p>Replace a My Library copy&#39;s content with the current version of the public prompt it came
+from, and reset its <code>forked_hash</code>. Edits made to the copy are overwritten; the site asks first
+when <code>upstream.localEdits</code> is true. The public file is only read. <strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<p><strong>Request:</strong> no body.</p>
+<p><strong>Response (200 OK):</strong> the updated My Library prompt with <code>upstream</code>, and
+<code>&quot;message&quot;: &quot;Updated from the Public Library&quot;</code>.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>403 Forbidden</code>: read-only mode</li>
+<li><code>404 Not Found</code>: no such My Library prompt, or it has no Public Library source</li>
+<li><code>500 Internal Server Error</code>: update failed</li>
+</ul>
+<h3 id="get-apimy-libraryexport" tabindex="-1">GET /api/my-library/export</h3>
+<p>Download every My Library file as one ZIP, <code>my-library-&lt;yyyy-mm-dd&gt;.zip</code>: each <code>&lt;id&gt;.md</code> at the
+top level, byte for byte as it is on disk, so frontmatter the store does not manage (a skill&#39;s
+<code>name</code>, <code>license</code>, <code>upstream:</code>…) comes along, plus <code>favorites.json</code> when anything is starred.
+<strong><code>403</code> in read-only mode.</strong></p>
+<h3 id="post-apimy-libraryimport" tabindex="-1">POST /api/my-library/import</h3>
+<p>Import a ZIP into My Library. The body is the ZIP itself (<code>Content-Type: application/zip</code>,
+50 MB at most). <strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<p><strong>Query:</strong></p>
+<ul>
+<li>none: a preview. Nothing is written.</li>
+<li><code>apply=true</code>: write the new files. Files that would replace a different one already here are
+skipped (yours are kept)...</li>
+<li><code>apply=true&amp;overwrite=&lt;token&gt;</code>: ...unless <code>overwrite</code> is the <code>token</code> a preview returned. If any
+of those files changed since that preview, the token no longer matches and nothing is written.</li>
+</ul>
+<p>A file imports when its entry is <code>&lt;id&gt;.md</code> at the top of the ZIP (<code>id</code> matching
+<code>^[a-z0-9-]+$</code>), it is UTF-8, its frontmatter parses, and its fields pass the same checks as
+<code>POST /api/prompts</code>. It is written exactly as it is in the ZIP. A top-level <code>favorites.json</code>
+(a JSON list of ids) is not a file to import: applying adds its stars that are not starred here
+yet, for items that exist once the files are written, and never removes one.</p>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;added&quot;: [{ &quot;id&quot;: &quot;release-notes-writer-1a2b3c&quot;, &quot;title&quot;: &quot;Release notes writer&quot; }],
+  &quot;unchanged&quot;: [{ &quot;id&quot;: &quot;…&quot;, &quot;title&quot;: &quot;…&quot; }],
+  &quot;conflicts&quot;: [{ &quot;id&quot;: &quot;code-review-checklist-db5ecc&quot;, &quot;title&quot;: &quot;Code review checklist&quot;, &quot;currentTitle&quot;: &quot;Code review checklist (edited)&quot; }],
+  &quot;skipped&quot;: [{ &quot;name&quot;: &quot;notes/readme.txt&quot;, &quot;reason&quot;: &quot;not a My Library file (expected &lt;id&gt;.md at the top of the zip)&quot; }],
+  &quot;favorites&quot;: 2,
+  &quot;token&quot;: &quot;&lt;preview token&gt;&quot;
+}
+</code></pre></div>
+<p><code>favorites</code> counts the new stars. With <code>apply=true</code> it also carries <code>written</code> (how many files),
+<code>starred</code> (how many stars were added) and <code>message</code>.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: not a ZIP, or the whole archive is refused: an entry name that leaves the
+folder (<code>..</code>, an absolute or drive path, a backslash), an entry over 564 KB (or one that
+inflates past it, whatever size it claims), more than 5,000 entries, ZIP64, encryption, an
+unknown compression method, or a failed checksum. A refused archive writes nothing.</li>
+<li><code>403 Forbidden</code>: read-only mode, or a cross-site <code>Origin</code></li>
+<li><code>409 Conflict</code>: <code>overwrite</code> does not match the current plan; preview again</li>
+</ul>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -o my-library.zip http://localhost:3010/api/my-library/export
+curl -X POST --data-binary @my-library.zip -H &quot;Content-Type: application/zip&quot; http://localhost:3010/api/my-library/import
+</code></pre></div>
+<h3 id="get-apimy-libraryfavorites" tabindex="-1">GET /api/my-library/favorites</h3>
+<p>The starred My Library items and Skill Packs, in the order they were starred. They are kept in
+<code>favorites.json</code> in the My Library folder, so every browser and device that reaches this server
+sees the same list. <strong><code>403</code> in read-only mode.</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;favorites&quot;: [&quot;code-review-checklist-db5ecc&quot;, &quot;pack:developer-essentials-pack&quot;] }
+</code></pre></div>
+<p>A missing file is an empty list. A file that is not a JSON list reads as empty, and the two
+write routes below refuse to replace it (<code>500</code>) until it is fixed or deleted.</p>
+<h3 id="post-apimy-libraryfavorites" tabindex="-1">POST /api/my-library/favorites</h3>
+<p>Star ids. Body: <code>{ &quot;ids&quot;: [&quot;&lt;my-library-id&gt;&quot; | &quot;pack:&lt;pack-id&gt;&quot;, ...] }</code>, one for a star or a
+whole list (the app sends a browser&#39;s old localStorage list once). Ids already starred, and My
+Library ids with no file, are skipped. Returns <code>{ &quot;favorites&quot;: [...] }</code>, the whole list.
+<strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: <code>ids</code> is not a list, or an id does not match <code>^(pack:)?[a-z0-9-]{1,200}$</code></li>
+</ul>
+<h3 id="delete-apimy-libraryfavoritesid" tabindex="-1">DELETE /api/my-library/favorites/:id</h3>
+<p>Unstar one id (URL-encode <code>pack:</code> ids). Returns the whole list. Deleting a My Library item
+unstars it too. <strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<h3 id="get-apiskillsdownloadskillpath" tabindex="-1">GET /api/skills/download/:skillPath</h3>
+<p>Download one skill directory under <code>library/3_Skills/</code> as a ZIP.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: the path is outside <code>3_Skills/</code>, or is not a directory</li>
+<li><code>404 Not Found</code>: directory not found</li>
+<li><code>500 Internal Server Error</code>: archive failed</li>
+</ul>
+<h2 id="skill-pack-endpoints" tabindex="-1">Skill Pack Endpoints</h2>
+<p>Packs are JSON files under <code>site/library/3_Skills/packs/</code>. See
+<a href="skill-packs.html">Skill Packs</a> for the format.</p>
+<p>A pack counts as &quot;in My Library&quot; while at least one My Library prompt carries the tag
+<code>skill-pack:&lt;packId&gt;</code>. There is no separate install record: adding a pack tags every skill it
+copies, and removing it deletes those files.</p>
+<h3 id="get-apiskill-packslibrarypublicmy" tabindex="-1">GET /api/skill-packs?library=public|my</h3>
+<p>List packs as summaries (<code>id</code>, <code>name</code>, <code>description</code>, <code>icon</code>, <code>version</code>, <code>tags</code>,
+<code>category</code>, <code>skillCount</code>, <code>author</code>, <code>created_at</code>, <code>updated_at</code>).</p>
+<ul>
+<li><code>public</code> (default): every pack</li>
+<li><code>my</code>: only packs with at least one My Library prompt tagged <code>skill-pack:&lt;packId&gt;</code>. Always empty
+in read-only mode.</li>
+</ul>
+<h3 id="get-apiskill-packspackid" tabindex="-1">GET /api/skill-packs/:packId</h3>
+<p>The full pack, with each skill&#39;s frontmatter resolved into <code>metadata</code>. Skills whose file
+cannot be read are left out.</p>
+<p><strong>Errors:</strong> <code>404 Not Found</code> if the pack does not exist.</p>
+<h3 id="post-apiskill-packspackidadd-to-library" tabindex="-1">POST /api/skill-packs/:packId/add-to-library</h3>
+<p>Copy every skill in the pack into My Library, in section <code>3_Skills</code>, tagged
+<code>skill-pack:&lt;packId&gt;</code>. All or nothing: if any skill fails to read or save, the skills this
+request already wrote are deleted and it returns <code>500</code>, so a retry starts clean. Skills
+already in My Library are skipped, so a retry never duplicates. <strong>Write route: <code>403</code> in
+read-only mode.</strong></p>
+<p><strong>Body:</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;confirm&quot;: true }
+</code></pre></div>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;message&quot;: &quot;Added 4 skills from Developer Essentials Pack (1 skipped)&quot;, &quot;added&quot;: 4, &quot;skipped&quot;: 1, &quot;packId&quot;: &quot;developer-essentials-pack&quot; }
+</code></pre></div>
+<p>A skill is skipped when My Library already has a prompt with the same title, section and
+category, so adding a pack twice does not duplicate it.</p>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: <code>confirm</code> is not <code>true</code></li>
+<li><code>403 Forbidden</code>: read-only mode</li>
+<li><code>404 Not Found</code>: pack not found</li>
+</ul>
+<h3 id="delete-apiskill-packspackidremove-from-library" tabindex="-1">DELETE /api/skill-packs/:packId/remove-from-library</h3>
+<p>Delete every My Library prompt in section <code>3_Skills</code> tagged <code>skill-pack:&lt;packId&gt;</code>.
+<strong>Write route: <code>403</code> in read-only mode.</strong></p>
+<p><strong>Body:</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;confirm&quot;: true }
+</code></pre></div>
+<p><strong>Response (200 OK):</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;message&quot;: &quot;Removed 4 skills from My Library&quot;, &quot;removed&quot;: 4, &quot;packId&quot;: &quot;developer-essentials-pack&quot; }
+</code></pre></div>
+<p><strong>Errors:</strong></p>
+<ul>
+<li><code>400 Bad Request</code>: <code>confirm</code> is not <code>true</code></li>
+<li><code>403 Forbidden</code>: read-only mode</li>
+</ul>
+<h3 id="get-apiskill-packspackiddownload" tabindex="-1">GET /api/skill-packs/:packId/download</h3>
+<p>Download the pack as a ZIP.</p>
+<p><strong>Errors:</strong> <code>404 Not Found</code> if the pack does not exist.</p>
+<h2 id="response-formats" tabindex="-1">Response Formats</h2>
+<p>Success responses are <code>200 OK</code> with the resource as the body (an array for listings, an
+object otherwise). Errors carry an <code>error</code> field:</p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{ &quot;error&quot;: &quot;Description of what went wrong&quot; }
+</code></pre></div>
+<p><strong>Status codes in use:</strong></p>
+<ul>
+<li><code>200 OK</code>: success</li>
+<li><code>400 Bad Request</code>: invalid input or path</li>
+<li><code>403 Forbidden</code>: write attempted in read-only mode</li>
+<li><code>404 Not Found</code>: resource doesn&#39;t exist</li>
+<li><code>409 Conflict</code>: the prompt is already in My Library</li>
+<li><code>500 Internal Server Error</code>: server error</li>
+</ul>
+<p>There is no CORS configuration (same-origin only), no rate limiting and no server-side
+pagination.</p>
+<h2 id="data-model" tabindex="-1">Data Model</h2>
+<h4 id="prompt" tabindex="-1">Prompt</h4>
+<div class="code"><div class="code-bar"><span>typescript</span><button type="button" class="copy" aria-label="Copy typescript code">Copy</button></div><pre tabindex="0"><code>{
+  id: string;              // public: path under library/; My Library: file name without .md
+  title: string;
+  section: string;         // 1_Guides | 2_Agents | 3_Skills | 4_Prompts | 5_System_Prompts
+  category: string;
+  subcategory: string | null;
+  tags: string[];
+  content: string;         // full markdown, or a preview/empty string in lightweight mode
+  lastModified: string;    // ISO 8601; My Library uses the frontmatter `updated` value
+  isUserOwned: boolean;    // true for My Library, false for public
+}
+</code></pre></div>
+<h4 id="my-library-file" tabindex="-1">My Library file</h4>
+<div class="code"><div class="code-bar"><span>markdown</span><button type="button" class="copy" aria-label="Copy markdown code">Copy</button></div><pre tabindex="0"><code>---
+title: My Custom Prompt
+section: 4_Prompts
+category: Business
+subcategory: Marketing
+tags:
+  - custom
+created: &#39;2026-10-21T10:27:36.000Z&#39;
+updated: &#39;2026-10-21T10:27:36.000Z&#39;
+---
+Full prompt content in markdown...
+</code></pre></div>
+<p>See <a href="setup.html#my-library-on-disk">Setup</a> for the defaults applied to
+hand-edited files.</p>
+<h2 id="testing" tabindex="-1">Testing</h2>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>npm run test:routes      # the route table, and that no auth router is mounted
+npm run test:my-library  # the file store, against a temp folder
+npm run test:read-only   # read-only mode hides My Library
+npm run test:prompt-content  # the UI&#39;s full-prompt fetch fails closed
+npm run test:markdown-file   # the Download button&#39;s .md round-trips
+npm run test:preview         # badge rows do not become the card blurb
+npm run test:mcp             # the MCP server shares these readers and the store
+npm run test:safe-path       # ../ escapes and links out of library/ are refused
+npm run test:browser         # after npm run build: the built app in Chrome
+</code></pre></div>
+<p><strong>Quick cURL round trip</strong> (local, not read-only):</p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code># Create
+curl -X POST http://localhost:3010/api/prompts \
+  -H &quot;Content-Type: application/json&quot; \
+  -d &#39;{&quot;title&quot;:&quot;Test Prompt&quot;,&quot;section&quot;:&quot;4_Prompts&quot;,&quot;category&quot;:&quot;Business&quot;,&quot;content&quot;:&quot;Test content&quot;}&#39;
+
+# List
+curl &quot;http://localhost:3010/api/prompts?library=my&quot;
+
+# The file is in site/my-library/test-prompt-&lt;hex&gt;.md
+</code></pre></div>
+<h2 id="performance-optimizations" tabindex="-1">Performance Optimizations</h2>
+<h4 id="prebuilt-index" tabindex="-1">Prebuilt Index</h4>
+<p>The API uses a prebuilt static index for faster cold starts on Vercel.</p>
+<p><strong>Build Process:</strong></p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>npm run build:index
+</code></pre></div>
+<p><strong>Index Location:</strong> <code>api/prompt-index.json</code></p>
+<p><strong>Index Structure:</strong></p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;version&quot;: 1,
+  &quot;buildTime&quot;: &quot;2026-03-25T18:00:00.000Z&quot;,
+  &quot;promptCount&quot;: 1151,
+  &quot;prompts&quot;: [
+    {
+      &quot;id&quot;: &quot;4_Prompts/path/to/prompt.md&quot;,
+      &quot;title&quot;: &quot;Prompt Title&quot;,
+      &quot;section&quot;: &quot;2_Agents&quot;,
+      &quot;category&quot;: &quot;Developer&quot;,
+      &quot;subcategory&quot;: &quot;General&quot;,
+      &quot;tags&quot;: [&quot;featured&quot;, &quot;tag1&quot;],
+      &quot;contentPreview&quot;: &quot;First 200 chars...&quot;,
+      &quot;lastModified&quot;: &quot;2026-03-25T10:15:00.000Z&quot;,
+      &quot;isUserOwned&quot;: false
+    }
+  ]
+}
+</code></pre></div>
+<p><strong>Timestamps:</strong> <code>lastModified</code> is the file&#39;s mtime <em>when that entry last changed</em>. A rebuild
+reuses the previous index&#39;s value for any entry whose metadata is unchanged and whose file has no
+uncommitted edits (<code>git diff HEAD</code>), and keeps <code>buildTime</code> too if nothing changed at all — so
+rebuilding an untouched library, including on a fresh checkout or on Vercel, reproduces the
+committed file byte for byte. CI relies on that.</p>
+<p><strong>Performance Impact:</strong></p>
+<ul>
+<li><strong>Cold start time:</strong> 2-5s → &lt;100ms (50x faster)</li>
+<li><strong>Payload size:</strong> 13MB → 700KB for lightweight mode</li>
+<li><strong>Memory usage:</strong> Reduced by ~90%</li>
+</ul>
+<h4 id="caching" tabindex="-1">Caching</h4>
+<ul>
+<li>5-minute in-memory cache for public listings, lightweight and full, kept as the bytes sent with
+their ETag, so a repeat request costs no parsing, stringifying or hashing; <code>If-None-Match</code> gets a <code>304</code></li>
+<li>A library edit can take up to five minutes to show in a listing</li>
+<li>Resets on server restart (or a new Vercel instance)</li>
+<li>The My Library listing is never cached; it reads the folder on every request, so
+hand-edits show up on the next load</li>
+</ul>
+<h4 id="lightweight-mode" tabindex="-1">Lightweight Mode</h4>
+<p><strong>Recommended Pattern:</strong></p>
+<div class="code"><div class="code-bar"><span>javascript</span><button type="button" class="copy" aria-label="Copy javascript code">Copy</button></div><pre tabindex="0"><code>// 1. Load the list with lightweight mode — metadata only, no body text
+const list = await fetch(&#39;/api/prompts?library=public&amp;lightweight=true&#39;);
+
+// 2. Blurbs for the cards actually on screen (~50), batched
+const previews = await fetch(&#39;/api/prompts/previews&#39;, {
+  method: &#39;POST&#39;,
+  headers: { &#39;Content-Type&#39;: &#39;application/json&#39; },
+  body: JSON.stringify({ ids: visiblePrompts.map(p =&gt; p.id) }),
+});
+
+// 3. Full content on demand — opening, copying, downloading or editing a prompt
+const full = await fetch(`/api/prompts/${encodeURIComponent(promptId)}`);
+</code></pre></div>
+<h4 id="file-size-limits" tabindex="-1">File Size Limits</h4>
+<ul>
+<li>Files &gt;500KB are excluded from the index and the listing</li>
+<li>Prevents bulk collections from slowing down the API</li>
+<li>Skipped files are logged during build</li>
+</ul>
+<p><strong>Affected Files:</strong></p>
+<ul>
+<li><code>act-as-an-expert.md</code> (3.3MB) - excluded</li>
+<li><code>promptsdotchat-opensource.md</code> (2.5MB) - excluded</li>
+</ul>
+<h4 id="pagination" tabindex="-1">Pagination</h4>
+<ul>
+<li>50 prompts per page (<code>ITEMS_PER_PAGE</code> in <code>src/hooks/usePromptFilters.ts</code>)</li>
+<li>Client-side pagination; the full listing is loaded once and filtered in the browser</li>
+<li>Consider server-side pagination for &gt;5000 prompts</li>
+</ul>
+<h2 id="changelog" tabindex="-1">Changelog</h2>
+<h4 id="v220-november-2026" tabindex="-1">v2.2.0 (November 2026)</h4>
+<ul>
+<li><strong>New Endpoints:</strong> <code>GET</code> and <code>POST /api/my-library/favorites</code>, <code>DELETE /api/my-library/favorites/:id</code> (favorites move from each browser&#39;s localStorage to <code>favorites.json</code> in My Library); export and import carry the file</li>
+</ul>
+<h4 id="v210-october-2026" tabindex="-1">v2.1.0 (October 2026)</h4>
+<ul>
+<li><strong>New Endpoints:</strong> <code>GET /api/my-library/export</code> and <code>POST /api/my-library/import</code> (preview, then apply; conflicts replaced only with the preview&#39;s token)</li>
+</ul>
+<h4 id="v200-october-2026" tabindex="-1">v2.0.0 (October 2026)</h4>
+<ul>
+<li><strong>Removed:</strong> all <code>/api/auth/*</code> endpoints, cookie sessions and rate limiting</li>
+<li>My Library is a folder of markdown files; its ids are file names, not database ids</li>
+<li>Write routes return <code>403</code> in read-only mode (<code>READ_ONLY=true</code>, or on Vercel)</li>
+<li>Skill-pack &quot;installed&quot; state is derived from <code>skill-pack:&lt;packId&gt;</code> tags</li>
+</ul>
+<h4 id="v130-september-2026" tabindex="-1">v1.3.0 (September 2026)</h4>
+<ul>
+<li><strong>New Endpoint:</strong> <code>POST /api/prompts/previews</code> — batched card blurbs, 200 ids max</li>
+<li><strong>Payload:</strong> lightweight public listings no longer carry body text at all
+(338 KB → 117.6 KB gzipped)</li>
+<li>A lightweight <code>content</code> is no longer a usable prompt body under any mode — copy,
+download and edit all go to <code>GET /api/prompts/:id</code></li>
+</ul>
+<h4 id="v120-april-2026" tabindex="-1">v1.2.0 (April 2026)</h4>
+<ul>
+<li>Added skill pack library-mode endpoint behavior (<code>public</code> vs <code>my</code>)</li>
+<li>Added skill pack install/remove APIs with explicit confirmation</li>
+<li>Improved search ranking to prioritize prompt title matches first</li>
+</ul>
+<h4 id="v110-march-2026" tabindex="-1">v1.1.0 (March 2026)</h4>
+<ul>
+<li><strong>Performance:</strong> Added prebuilt index for 50x faster cold starts</li>
+<li><strong>New Endpoint:</strong> <code>GET /api/prompts/:id</code> for individual prompt fetching</li>
+<li><strong>Lightweight Mode:</strong> Added <code>?lightweight=true</code> parameter (95% payload reduction)</li>
+<li><strong>Caching:</strong> 5-minute in-memory cache for public library</li>
+<li><strong>File Filtering:</strong> Automatic exclusion of files &gt;500KB</li>
+<li><strong>Pagination:</strong> Frontend pagination at 50 items per page</li>
+</ul>
+<h4 id="v100" tabindex="-1">v1.0.0</h4>
+<ul>
+<li>Initial release</li>
+<li>Prompt CRUD operations</li>
+<li>Public/My Library separation</li>
+<li>Copy prompts from public to personal library</li>
+</ul>
+    </div>
+    <nav class="pager" aria-label="Previous and next page"><a class="prev" href="mcp-server.html"><span>Previous</span>MCP server</a><a class="next" href="contributing.html"><span>Next</span>Contributing</a></nav>
+    <p class="page-foot">Something wrong or missing on this page? <a href="https://github.com/ai-automation-tools/promptbook/issues">Open an issue</a>.</p>
+  </main>
+
+  <aside class="toc" aria-labelledby="tocLabel">
+    <p class="nav-label" id="tocLabel">On this page</p>
+    <ul>
+          <li><a href="#base-url">Base URL</a></li>
+          <li><a href="#access-and-read-only-mode">Access and read-only mode</a></li>
+          <li><a href="#two-kinds-of-id">Two kinds of id</a></li>
+          <li><a href="#prompt-endpoints">Prompt Endpoints</a></li>
+          <li class="sub"><a href="#get-apiprompts">GET /api/prompts</a></li>
+          <li class="sub"><a href="#post-apipromptspreviews">POST /api/prompts/previews</a></li>
+          <li class="sub"><a href="#get-apisearch">GET /api/search</a></li>
+          <li class="sub"><a href="#get-apipromptsid">GET /api/prompts/:id</a></li>
+          <li class="sub"><a href="#post-apiprompts">POST /api/prompts</a></li>
+          <li class="sub"><a href="#put-apipromptsid">PUT /api/prompts/:id</a></li>
+          <li class="sub"><a href="#delete-apipromptsid">DELETE /api/prompts/:id</a></li>
+          <li class="sub"><a href="#post-apipromptspathcopy-to-my-prompts">POST /api/prompts/:path/copy-to-my-prompts</a></li>
+          <li class="sub"><a href="#post-apipromptsidpull-upstream">POST /api/prompts/:id/pull-upstream</a></li>
+          <li class="sub"><a href="#get-apimy-libraryexport">GET /api/my-library/export</a></li>
+          <li class="sub"><a href="#post-apimy-libraryimport">POST /api/my-library/import</a></li>
+          <li class="sub"><a href="#get-apimy-libraryfavorites">GET /api/my-library/favorites</a></li>
+          <li class="sub"><a href="#post-apimy-libraryfavorites">POST /api/my-library/favorites</a></li>
+          <li class="sub"><a href="#delete-apimy-libraryfavoritesid">DELETE /api/my-library/favorites/:id</a></li>
+          <li class="sub"><a href="#get-apiskillsdownloadskillpath">GET /api/skills/download/:skillPath</a></li>
+          <li><a href="#skill-pack-endpoints">Skill Pack Endpoints</a></li>
+          <li class="sub"><a href="#get-apiskill-packslibrarypublicmy">GET /api/skill-packs?library=public|my</a></li>
+          <li class="sub"><a href="#get-apiskill-packspackid">GET /api/skill-packs/:packId</a></li>
+          <li class="sub"><a href="#post-apiskill-packspackidadd-to-library">POST /api/skill-packs/:packId/add-to-library</a></li>
+          <li class="sub"><a href="#delete-apiskill-packspackidremove-from-library">DELETE /api/skill-packs/:packId/remove-from-library</a></li>
+          <li class="sub"><a href="#get-apiskill-packspackiddownload">GET /api/skill-packs/:packId/download</a></li>
+          <li><a href="#response-formats">Response Formats</a></li>
+          <li><a href="#data-model">Data Model</a></li>
+          <li><a href="#testing">Testing</a></li>
+          <li><a href="#performance-optimizations">Performance Optimizations</a></li>
+          <li><a href="#changelog">Changelog</a></li>
+    </ul>
+    <a class="to-top" href="#main">Back to top</a>
+  </aside>
+</div>
+
+<footer>
+  <div class="row">
+    <span class="mono">promptbook.ai-automation-tools.dev</span>
+    <div class="right">
+      <a href="https://ai-automation-tools.dev">More tools</a>
+      <a href="https://ai-automation-tools.dev/cookies.html">Cookies</a>
+      <a href="#" data-ail-consent="manage">Cookie settings</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://ai-automation-tools.dev/consent.js" defer></script>
+</body>
+</html>

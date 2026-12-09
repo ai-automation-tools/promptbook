@@ -3,7 +3,7 @@
 <h1 align="center">📚 Documentation</h1>
 
 <p align="center">
-  <em>Setup, architecture, features and planning docs for Promptbook.</em>
+  <em>Architecture, features and planning docs for Promptbook. The user guides are on the <a href="https://promptbook.ai-automation-tools.dev/docs/">docs site</a>.</em>
 </p>
 
 <p align="center">
@@ -21,23 +21,25 @@ Public Library is also browsable read-only at
 
 ## 📚 Quick Links
 
-### Getting Started
-- **[Setup Guide](setup/SETUP.md)** — run it locally, configure My Library
+### User guides (on the docs site)
+
+The guides for using Promptbook live at **[promptbook.ai-automation-tools.dev/docs/](https://promptbook.ai-automation-tools.dev/docs/)**, not in this folder:
+
+- **[Setup](https://promptbook.ai-automation-tools.dev/docs/setup.html)** — run it locally, the optional settings, My Library on disk, Tailscale, troubleshooting
+- **[MCP server](https://promptbook.ai-automation-tools.dev/docs/mcp-server.html)** — install line, tools, prompts and the variables it reads
+- **[API reference](https://promptbook.ai-automation-tools.dev/docs/api.html)** — REST endpoints
+- **[Contributing](https://promptbook.ai-automation-tools.dev/docs/contributing.html)** — how to add content of any type
+- **[Templates](https://promptbook.ai-automation-tools.dev/docs/templates.html)** — which starter template to use, and its required fields
+- **[Skill Packs](https://promptbook.ai-automation-tools.dev/docs/skill-packs.html)** and the **[quick start](https://promptbook.ai-automation-tools.dev/docs/skill-pack-quick-start.html)** — create and manage skill pack collections
+
+### How it is built
 - **[Hosted Demo](setup/DEPLOYMENT.md)** — how the read-only demo is built on Vercel
 - **[Architecture](ARCHITECTURE.md)** — system design, repo layout, technology stack
 - **[Diagrams](diagrams/README.md)** — the library data-flow diagram the [homepage](https://promptbook.ai-automation-tools.dev/#diagram) shows: `library/` → build index → API → React app, plus My Library and skill packs. Interactive, every node linked to its code, and drift-checked in CI
-
-### Creating Content
-- **[Contributing Guide](CONTRIBUTING.md)** — how to add content of any type
-- **[Templates](templates/)** — starter templates for all six content types
-- **[Skill Packs](skill-packs/README.md)** — create and manage skill pack collections
-
-### Features
-- **[API Reference](features/API.md)** — REST endpoints
+- **[MCP Server design](features/MCP-SERVER.md)** — how it works and why: stdout rules, containment, prompts
 - **[Library Modes](features/LIBRARY-MODE-IMPLEMENTATION.md)** — Public vs My Library
 - **[Featured Prompts](features/FEATURED-PROMPTS.md)** — highlighting top prompts
-- **[MCP Server](mcp-server.md)** — the server on one page: entry file, transport, tools, install line
-- **[MCP Server design](features/MCP-SERVER.md)** — how it works and why: stdout rules, containment, prompts
+- **[Content templates](templates/)** — the starter files themselves, one per section
 
 ### Development
 - **[Debug Guide](development/DEBUG_UI.md)** — troubleshooting
@@ -46,17 +48,16 @@ Public Library is also browsable read-only at
 - **[Older changelog](changelog/2026-03-to-09.md)** — March to September 2026
 
 ### Section indexes
-- **[setup/](setup/README.md)** — local setup and the hosted demo
-- **[features/](features/README.md)** — API, library modes, featured prompts, MCP server design
+- **[setup/](setup/README.md)** — the hosted demo (local setup is on the docs site)
+- **[features/](features/README.md)** — library modes, featured prompts, MCP server design
 - **[development/](development/README.md)** — debugging, performance and the code map
-- **[skill-packs/](skill-packs/README.md)** — the Skill Packs guide and quick start
 
 ### Project policies (repo root)
 - **[LICENSE](../LICENSE)** — Apache 2.0 for the application code
 - **[NOTICE](../NOTICE)** — vendored library content keeps its own licenses
 - **[SECURITY.md](../SECURITY.md)** — how to report a vulnerability, what is in scope
 - **[CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md)**
-- **[CONTRIBUTING.md](../CONTRIBUTING.md)** — the short version; the full guide is [here](CONTRIBUTING.md)
+- **[CONTRIBUTING.md](../CONTRIBUTING.md)** — the short version; the full guide is [here](https://promptbook.ai-automation-tools.dev/docs/contributing.html)
 
 ### Planning & Status
 - **[Discovery ledger](DISCOVERY.md)** — GitHub repos found for the library, and what was decided about each
@@ -77,18 +78,14 @@ docs/
 ├── ROADMAP.md                    # What's next
 ├── CHANGELOG.md                  # Shipped work, newest first
 ├── ARCHITECTURE.md               # System design and repo layout
-├── CONTRIBUTING.md               # How to add content
 ├── DISCOVERY.md                  # Old repo-intake ledger (closed 2026-11-18; its reject rows still apply)
 ├── OPEN-QUESTIONS.md             # Decisions waiting on the owner
 ├── UPSTREAMS.md                  # App dependencies the upstream check watches
-├── mcp-server.md                 # The MCP server on one page
 │
 ├── setup/
-│   ├── SETUP.md                  # Local setup
 │   └── DEPLOYMENT.md             # The read-only hosted demo
 │
 ├── templates/                    # Content templates, one per section
-│   ├── README.md
 │   ├── prompt-library-template.md
 │   ├── agent-guides-template.md
 │   ├── agents-template.md
@@ -98,12 +95,9 @@ docs/
 │   └── TEMPLATE-SUMMARY.md
 │
 ├── skill-packs/
-│   ├── README.md                 # Complete guide
-│   ├── QUICK-START.md
-│   └── PACK-TEMPLATE.json
+│   └── PACK-TEMPLATE.json        # Starter pack manifest
 │
 ├── features/
-│   ├── API.md
 │   ├── LIBRARY-MODE-IMPLEMENTATION.md
 │   ├── FEATURED-PROMPTS.md
 │   └── MCP-SERVER.md             # The library as an MCP server
@@ -117,6 +111,9 @@ docs/
     └── 2026-03-to-09.md          # Older CHANGELOG entries
 ```
 
+> The user guides (setup, MCP server, API, contributing, templates, Skill Packs) moved to the
+> [docs site](https://promptbook.ai-automation-tools.dev/docs/) on 2026-12-08; the pages are their source now.
+>
 > Superseded planning docs (an older `docs/archive/`, `QUICK_REFERENCE.md`, `library-update-logs/`) were
 > removed on 2026-08-26. They remain in Git history; the entries worth keeping were folded
 > into [CHANGELOG.md](CHANGELOG.md). The repo-root `archive/` is different: it holds
@@ -127,13 +124,13 @@ docs/
 
 ## 🚀 Quick Start Paths
 
-**...run the app locally** → [Setup Guide](setup/SETUP.md), then `cd site && npm run dev`
+**...run the app locally** → [Setup Guide](https://promptbook.ai-automation-tools.dev/docs/setup.html), then `cd site && npm run dev`
 
 **...understand the hosted demo** → [Hosted Demo](setup/DEPLOYMENT.md) → [Architecture](ARCHITECTURE.md)
 
-**...add new content** → [Contributing Guide](CONTRIBUTING.md) → [Templates](templates/)
+**...add new content** → [Contributing Guide](https://promptbook.ai-automation-tools.dev/docs/contributing.html) → [Templates](https://promptbook.ai-automation-tools.dev/docs/templates.html)
 
-**...understand the codebase** → [Architecture](ARCHITECTURE.md) → [API Reference](features/API.md)
+**...understand the codebase** → [Architecture](ARCHITECTURE.md) → [API Reference](https://promptbook.ai-automation-tools.dev/docs/api.html)
 
 **...know what needs doing** → [Roadmap](ROADMAP.md)
 
@@ -154,7 +151,7 @@ docs/
 | 🔌 **[MCP Servers](templates/mcp-servers-template.md)** | Server cards with install lines | `6_MCP_Servers/` |
 | 🔧 **[Skills](templates/skills-template.md)** | Agent Skills (`SKILL.md`) | `3_Skills/` |
 
-See the [Templates README](templates/README.md) for the detailed usage guide.
+See the [Templates](https://promptbook.ai-automation-tools.dev/docs/templates.html) page for the detailed usage guide.
 
 Skills additionally have to satisfy the Agent Skills spec: `name` must be lowercase-hyphen
 and match the containing directory, and `description` is required. Run
@@ -221,7 +218,7 @@ and MCP card must name a source; `upstream.test.mjs` fails CI on one that doesn'
 only in its report; `upstream.test.mjs` fails if it ever lands in frontmatter.
 
 Optional settings (`MY_LIBRARY_DIR`, `HOST`, `READ_ONLY`) are listed in `site/.env.example`
-and the [Setup Guide](setup/SETUP.md#configuration-optional).
+and the [Setup Guide](https://promptbook.ai-automation-tools.dev/docs/setup.html#configuration-optional).
 
 ---
 
@@ -244,8 +241,8 @@ check and a link to what changed upstream since.
 
 ## 🤝 Contributing
 
-**Content:** pick a template from [templates/](templates/), follow
-[CONTRIBUTING.md](CONTRIBUTING.md), include the required metadata fields, and put the file
+**Content:** pick a template from [templates/](https://promptbook.ai-automation-tools.dev/docs/templates.html), follow
+[CONTRIBUTING.md](https://promptbook.ai-automation-tools.dev/docs/contributing.html), include the required metadata fields, and put the file
 in the right section directory. Then run `npm run build:index` from `site/` so the index
 reflects it.
 
@@ -263,7 +260,7 @@ utility-first), run `npm run lint` and `npm run build`, and open a PR describing
 
 ---
 
-**Last updated:** 2026-10-21
+**Last updated:** 2026-12-08
 
 <p align="center">
   <a href="../README.md">← Repository home</a> ·

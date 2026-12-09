@@ -4,6 +4,25 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-08 — User docs move to the docs site
+
+**Docs site** (roadmap: Docs site)
+- The user guides are now pages at [promptbook.ai-automation-tools.dev/docs/](https://promptbook.ai-automation-tools.dev/docs/), in `homepage/docs/` (the `docs-site` skill's layout: grouped sidebar, outline, search, copy buttons, the homepage's Light | Dark key and amber accent, self-hosted fonts in `homepage/fonts/`). Pages deploys them with the homepage; no workflow change.
+- Eight pages: Introduction, Setup, MCP server, API reference, Contributing, Templates, Skill Packs, Skill Pack quick start. The sidebar links out to the architecture, MCP server design, roadmap and changelog, which stay in `docs/`.
+- Deleted from the repo (the pages are their source now): `docs/setup/SETUP.md`, `docs/mcp-server.md`, `docs/features/API.md`, `docs/CONTRIBUTING.md`, `docs/templates/README.md`, `docs/skill-packs/README.md`, `docs/skill-packs/QUICK-START.md`. The template files and `PACK-TEMPLATE.json` stay.
+- Corrected on the way: Setup asks for Node.js 24 and lists `PORT`; the MCP page carries the `mcpServers` block; Skill Packs lists the three packs there are (2, 2 and 1 skills) and says read-only mode, not auth, refuses pack writes; the Templates page's example paths are real files.
+
+**Links**
+- Every link to a moved guide (README, root `CONTRIBUTING.md`, `AGENTS.md`, `docs/README.md` and the section indexes, `DEPLOYMENT.md`, `MCP-SERVER.md`, the code map) points at its page. The homepage nav and phone menu have **Docs**, the Resources grid leads with a Docs card and its Setup, API, MCP, Skill Packs and Contributing cards open the pages; the app's footer has a Docs link.
+- `AGENTS.md` has a *Docs site* section: when a change needs a page update, which page covers what, and the `Docs site:` line every PR carries. `scripts/homepage.test.mjs` now fails if a docs page's sidebar differs, a sidebar link has no page, or a page links a moved guide.
+
+_Touched: `homepage/docs/`, `homepage/fonts/`, `homepage/index.html`, `scripts/homepage.test.mjs`, `site/src/App.tsx`, `AGENTS.md`, `README.md`, `CONTRIBUTING.md`, `docs/` (index, section READMEs, architecture, code map, the seven moved guides)_
+
+---
+
+## 2026-12-05 — Code diagram refresh
+
+- `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
 ## 2026-12-08 — Library: new skills
 
 - `stack-diagram` (caru-ini/stack-diagram, MIT) in `3_Skills/Design/`: describe a tech stack, get an architecture diagram with real logos as HTML, PNG or TSX.
