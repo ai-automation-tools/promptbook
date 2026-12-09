@@ -23,6 +23,14 @@ _Touched: `homepage/docs/`, `homepage/fonts/`, `homepage/index.html`, `scripts/h
 ## 2026-12-05 — Code diagram refresh
 
 - `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
+## 2026-12-08 — Library: new skills
+
+- `stack-diagram` (caru-ini/stack-diagram, MIT) in `3_Skills/Design/`: describe a tech stack, get an architecture diagram with real logos as HTML, PNG or TSX.
+- `fast-anything` (EL4CTEO/fast-anything, Apache-2.0) in `3_Skills/Development/Engineering/`: profile a slow app, port its hot functions to Rust and prove the results match.
+- Library card `artemnovitckii/claude-animation-skills` (MIT): eleven skills that render reel animations without footage.
+
+---
+
 ## 2026-12-07 — Library: new prompts
 
 - Four more motion-design film prompts from `Vincentwei1021/mg-styles-15` (MIT), reformatted without the usage section (`match: similar`), all in `4_Prompts/MG_Styles_15/General/`: line art, isometric 2.5D, 3D render CGI and liquid motion. The folder now holds 9 of the repo's 15.
