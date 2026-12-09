@@ -1148,6 +1148,7 @@ export default function App() {
               <div className="right">
                 <a href="https://github.com/ai-automation-tools/promptbook" target="_blank" rel="noopener noreferrer">GitHub</a>
                 <a href="https://promptbook.ai-automation-tools.dev" target="_blank" rel="noopener noreferrer">Homepage</a>
+                <a href="https://promptbook.ai-automation-tools.dev/docs/" target="_blank" rel="noopener noreferrer">Docs</a>
                 <a href="https://ai-automation-tools.dev" target="_blank" rel="noopener noreferrer">ai-automation-tools.dev</a>
                 <a href="#" data-ail-consent="manage">Cookie settings</a>
               </div>
