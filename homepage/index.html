@@ -246,7 +246,7 @@
       Promptbook
     </a>
     <nav class="nav" aria-label="Sections">
-      <a href="#features">Features</a><a href="#inside">What's inside</a><a href="#how">How it works</a><a href="#start">Quick start</a><a href="#resources">Resources</a>
+      <a href="#features">Features</a><a href="#inside">What's inside</a><a href="#how">How it works</a><a href="#start">Quick start</a><a href="docs/">Docs</a><a href="#resources">Resources</a>
     </nav>
     <div class="topbar-right">
       <a class="org-link" href="https://ai-automation-tools.dev/">ai-automation-tools.dev</a>
@@ -260,7 +260,7 @@
     </div>
   </div>
   <nav class="mobile-nav" id="mobileNav" aria-label="Sections">
-    <a href="#features">Features</a><a href="#inside">What's inside</a><a href="#how">How it works</a><a href="#start">Quick start</a><a href="#resources">Resources</a><a href="https://ai-automation-tools.dev/">ai-automation-tools.dev</a>
+    <a href="#features">Features</a><a href="#inside">What's inside</a><a href="#how">How it works</a><a href="#start">Quick start</a><a href="docs/">Docs</a><a href="#resources">Resources</a><a href="https://ai-automation-tools.dev/">ai-automation-tools.dev</a>
   </nav>
 </header>
 
@@ -361,7 +361,7 @@
       <article class="card"><span class="n">1</span><h3>Markdown in Git</h3><p>The Public Library is markdown files in <code>library/</code>, so every change is a reviewed commit.</p></article>
       <article class="card"><span class="n">2</span><h3>Index at build time</h3><p><code>npm run build:index</code> walks the library into <code>api/prompt-index.json</code>. CI fails a PR if the committed index is stale.</p></article>
       <article class="card"><span class="n">3</span><h3>One API</h3><p><code>api/index.ts</code> is imported by <code>server.ts</code> when you run it locally and runs as a Vercel function for the demo. There is no second copy.</p></article>
-      <article class="card"><span class="n">4</span><h3>React front end</h3><p>React 19, TypeScript, Vite 6 and Tailwind v4. Listings load metadata only; a prompt's body is fetched when you open it.</p></article>
+      <article class="card"><span class="n">4</span><h3>React front end</h3><p>React 19, TypeScript 7, Vite 8 and Tailwind v4. Listings load metadata only; a prompt's body is fetched when you open it.</p></article>
     </div>
     <!-- The HTML is a copy scripts/build-diagram.mjs writes from docs/diagrams/ (the source); never edit it here. -->
     <figure class="diagram" id="diagram"><iframe id="diagram-frame" src="diagram/library-data-flow.html" loading="lazy" onload="syncDiagramTheme()" title="Promptbook data flow, interactive: library markdown is indexed at build time into prompt-index.json, which the public library API serves to the React app with previews and full bodies on demand; My Library prompts and skill packs added to it are markdown files in a local folder"></iframe>
@@ -410,18 +410,19 @@
   <section id="resources">
     <span class="eyebrow">Resources</span>
     <h2>Links</h2>
-    <p class="sub">The read-only demo, the source, and the documentation on the <code>main</code> branch.</p>
+    <p class="sub">The read-only demo, the docs, the source, and the project records on the <code>main</code> branch.</p>
     <div class="docs">
       <a class="doc primary" href="https://promptbook-demo.ai-automation-tools.dev/"><small>Demo</small><b>Browse the library</b><span>promptbook-demo.ai-automation-tools.dev</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook" target="_blank" rel="noopener"><small>Source</small><b>GitHub repository</b><span>ai-automation-tools/promptbook</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook#readme" target="_blank" rel="noopener"><small>Start</small><b>README</b><span>features, quick start, API</span></a>
-      <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/README.md" target="_blank" rel="noopener"><small>Docs</small><b>Documentation index</b><span>every guide in docs/</span></a>
-      <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/setup/SETUP.md" target="_blank" rel="noopener"><small>Setup</small><b>Setup guide</b><span>local development</span></a>
+      <a class="doc primary" href="docs/"><small>Docs</small><b>Documentation</b><span>setup, MCP server, API, adding content</span></a>
+      <a class="doc" href="docs/setup.html"><small>Setup</small><b>Setup guide</b><span>run it locally</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/setup/DEPLOYMENT.md" target="_blank" rel="noopener"><small>Deploy</small><b>Deployment guide</b><span>the read-only demo on Vercel</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener"><small>Design</small><b>Architecture</b><span>system design, repo layout</span></a>
-      <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/API.md" target="_blank" rel="noopener"><small>Reference</small><b>API reference</b><span>REST endpoints</span></a>
-      <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/skill-packs/README.md" target="_blank" rel="noopener"><small>Feature</small><b>Skill Packs</b><span>creating and managing packs</span></a>
-      <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CONTRIBUTING.md" target="_blank" rel="noopener"><small>Content</small><b>Contributing guide</b><span>how to add content</span></a>
+      <a class="doc" href="docs/api.html"><small>Reference</small><b>API reference</b><span>REST endpoints</span></a>
+      <a class="doc" href="docs/mcp-server.html"><small>Agents</small><b>MCP server</b><span>install line, tools, prompts</span></a>
+      <a class="doc" href="docs/skill-packs.html"><small>Feature</small><b>Skill Packs</b><span>creating and managing packs</span></a>
+      <a class="doc" href="docs/contributing.html"><small>Content</small><b>Contributing guide</b><span>how to add content</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/UPSTREAMS.md" target="_blank" rel="noopener"><small>Provenance</small><b>Upstreams</b><span>what the app depends on</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md" target="_blank" rel="noopener"><small>History</small><b>Changelog</b><span>shipped work, newest first</span></a>
       <a class="doc" href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ROADMAP.md" target="_blank" rel="noopener"><small>Plan</small><b>Roadmap</b><span>what's next</span></a>

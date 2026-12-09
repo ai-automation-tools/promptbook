@@ -44,9 +44,8 @@ Created **5 comprehensive templates** for the Promptbook project to guide agents
 - **Icon:** 🔌
 - **Use Case:** Install lines read from the server's own README, re-checked monthly by `scripts/check-mcp-servers.mjs`
 
-### 7. 📚 README
-- **Purpose:** Comprehensive guide for choosing and using templates
-- **Size:** 8.7 KB
+### 7. 📚 Usage guide
+- **Purpose:** Comprehensive guide for choosing and using templates, now the [Templates](https://promptbook.ai-automation-tools.dev/docs/templates.html) page on the docs site
 - **Content:** Template selection guide, quick start instructions, validation checklist, examples
 
 ## Template Features
@@ -80,7 +79,6 @@ Templates cover all 5 main content categories:
 
 ```
 docs/templates/
-├── README.md                              # Main guide (8.7 KB)
 ├── TEMPLATE-SUMMARY.md                    # This file
 ├── prompt-library-template.md             # 📌 Prompts (2.1 KB)
 ├── agent-guides-template.md               # 📋 Agent guides (4.3 KB)
@@ -88,6 +86,8 @@ docs/templates/
 ├── system-prompts-template.md             # 📝 System prompts (6.8 KB)
 └── skills-template.md                     # 🔧 Skills (7.6 KB)
 ```
+
+The usage guide is the [Templates](https://promptbook.ai-automation-tools.dev/docs/templates.html) page on the docs site.
 
 ## Template Metadata
 

@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-06T22:01:17.248Z",
-  "promptCount": 915,
+  "buildTime": "2026-12-09T01:47:18.045Z",
+  "promptCount": 922,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -4009,6 +4009,24 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Design/stack-diagram/SKILL.md",
+      "title": "stack-diagram",
+      "section": "3_Skills",
+      "category": "Design",
+      "subcategory": "stack-diagram",
+      "tags": [
+        "skill",
+        "design",
+        "diagrams",
+        "architecture",
+        "svg"
+      ],
+      "checked": "2026-12-08",
+      "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
+      "lastModified": "2026-12-09T01:46:43.032Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Development/API/api-patterns/SKILL.md",
       "title": "🔌 api-patterns",
       "section": "3_Skills",
@@ -4057,6 +4075,24 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Development/Engineering/fast-anything/SKILL.md",
+      "title": "fast-anything",
+      "section": "3_Skills",
+      "category": "Development",
+      "subcategory": "Engineering",
+      "tags": [
+        "skill",
+        "development",
+        "rust",
+        "performance",
+        "profiling"
+      ],
+      "checked": "2026-12-08",
+      "contentPreview": "\n# fast-anything\n\nThe `fast-anything` CLI measures, records, builds, checks and swaps. You write the Rust.\n(The same steps are MCP tools: `fast_scan`, `fast_port`, `fast_verify`, `fast_enable`, `fast_",
+      "lastModified": "2026-12-09T01:46:43.045Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Development/Engineering/planning-with-files/SKILL.md",
       "title": "planning-with-files",
       "section": "3_Skills",
@@ -4069,9 +4105,9 @@
         "agents",
         "workflow"
       ],
-      "checked": "2026-11-30",
+      "checked": "2026-12-07",
       "contentPreview": "\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## FIRST: Restore Project State\n\n**Before continuing**, resolve the plan this task owns:\n\n1. U",
-      "lastModified": "2026-12-02T19:48:03.358Z",
+      "lastModified": "2026-12-09T01:43:02.120Z",
       "isUserOwned": false
     },
     {
@@ -4350,6 +4386,23 @@
       ],
       "contentPreview": "# anthropics/skills\n\nPublic repository for Agent Skills\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/anthropics/skills). Promptbook keeps one card for i",
       "lastModified": "2026-11-18T16:27:00.302Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/artemnovitckii-claude-animation-skills.md",
+      "title": "artemnovitckii/claude-animation-skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "artemnovitckii-claude-animation-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "animation",
+        "video",
+        "motion-graphics"
+      ],
+      "contentPreview": "# artemnovitckii/claude-animation-skills\n\nEleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Da",
+      "lastModified": "2026-12-09T01:46:43.046Z",
       "isUserOwned": false
     },
     {
@@ -13672,6 +13725,25 @@
       "isUserOwned": false
     },
     {
+      "id": "4_Prompts/MG_Styles_15/General/3d-render-cgi-film.md",
+      "title": "🎬 3D Render CGI Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "3d",
+        "cgi"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# 3D Render CGI Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this sty",
+      "lastModified": "2026-12-09T01:46:43.047Z",
+      "isUserOwned": false
+    },
+    {
       "id": "4_Prompts/MG_Styles_15/General/cyberpunk-hud-fui-film.md",
       "title": "🛰️ Cyberpunk HUD (FUI) Film",
       "section": "4_Prompts",
@@ -13726,6 +13798,63 @@
       "checked": "2026-11-30",
       "contentPreview": "\n# Geometric Bauhaus Motion Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form ",
       "lastModified": "2026-11-30T22:01:59.455Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/isometric-2-5d-film.md",
+      "title": "🧊 Isometric 2.5D Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "isometric",
+        "2-5d"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# Isometric 2.5D Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this st",
+      "lastModified": "2026-12-09T01:46:43.048Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/line-art-one-line-film.md",
+      "title": "〰️ Line Art One-Line Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "line-art",
+        "animation"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# Line Art One-Line Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this",
+      "lastModified": "2026-12-09T01:46:43.048Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/liquid-motion-film.md",
+      "title": "💧 Liquid Motion Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "liquid",
+        "fluid"
+      ],
+      "checked": "2026-12-07",
+      "contentPreview": "\n# Liquid Motion Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this sty",
+      "lastModified": "2026-12-09T01:46:43.048Z",
       "isUserOwned": false
     },
     {

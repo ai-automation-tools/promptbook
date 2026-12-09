@@ -61,13 +61,13 @@ repository license.
 - rockbenben/ChatGPT-Shortcut: MIT License, Copyright (c) 2023 rockbenben
   106 in site/library/4_Prompts/
 - Vincentwei1021/mg-styles-15: MIT License, Copyright (c) 2026 Vincentwei1021
-  5 in site/library/4_Prompts/
+  9 in site/library/4_Prompts/
 - VoltAgent/awesome-claude-code-subagents: MIT License, Copyright (c) 2025 VoltAgent
   46 in site/library/2_Agents/
 - wshobson/agents: MIT License, Copyright (c) 2024 Seth Hobson
   15 in site/library/2_Agents/
 
-Skills: 27 from 27 repositories, each with its source's licence
+Skills: 29 from 29 repositories, each with its source's licence
 text beside its SKILL.md and named in its upstream: block.
 System prompts quoted from the vendor's own page: 28, licence NOASSERTION
 (no licence is claimed for them; each names the page it was retrieved from).
