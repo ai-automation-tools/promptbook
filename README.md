@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="docs/README.md"><strong>Explore the docs »</strong></a>
+  <a href="https://promptbook.ai-automation-tools.dev/docs/"><strong>Explore the docs »</strong></a>
 </p>
 
 <p align="center">
@@ -97,9 +97,9 @@ Copy `site/.env.example` to `site/.env` to change a default:
 | Variable | Default | What it does |
 |:---|:---|:---|
 | `MY_LIBRARY_DIR` | `my-library` | Where My Library is kept. Relative to `site/`, or absolute. |
-| `HOST` | `127.0.0.1` | Address to listen on. There are no accounts, so read [this](docs/setup/SETUP.md#exposing-it-beyond-localhost) before opening it up. |
+| `HOST` | `127.0.0.1` | Address to listen on. There are no accounts, so read [this](https://promptbook.ai-automation-tools.dev/docs/setup.html#exposing-it-beyond-localhost) before opening it up. |
 | `READ_ONLY` | `false` | `true` serves the Public Library only (My Library is neither listed nor served) and refuses every write. |
-| `ALLOWED_HOSTS` | (none) | Extra hostnames the server answers to, comma-separated, for a proxy such as `tailscale serve`. Any other name gets `403`, which blocks DNS rebinding. See [this](docs/setup/SETUP.md#over-tailscale). |
+| `ALLOWED_HOSTS` | (none) | Extra hostnames the server answers to, comma-separated, for a proxy such as `tailscale serve`. Any other name gets `403`, which blocks DNS rebinding. See [this](https://promptbook.ai-automation-tools.dev/docs/setup.html#over-tailscale). |
 | `FRAME_ANCESTORS` | (none) | Origins allowed to frame the app, comma-separated, such as a local Project Hub at `http://localhost:4273`. Unset, framing is refused. |
 
 ### Checks
@@ -168,33 +168,34 @@ Any other MCP client, as an `mcpServers` entry:
 It also offers MCP prompts: `library_prompt` takes any library id, and every featured prompt
 and every My Library prompt is listed by name, so clients show them as slash commands. It
 honours `MY_LIBRARY_DIR` and `READ_ONLY` from `site/.env`. Setup for each client:
-[docs/mcp-server.md](docs/mcp-server.md). How it works: [docs/features/MCP-SERVER.md](docs/features/MCP-SERVER.md).
+[MCP server](https://promptbook.ai-automation-tools.dev/docs/mcp-server.html). How it works: [docs/features/MCP-SERVER.md](docs/features/MCP-SERVER.md).
 
 ---
 
 ## Documentation
 
-📚 **[Complete Documentation](docs/)** - Full documentation index
+📚 **[Documentation](https://promptbook.ai-automation-tools.dev/docs/)** - the user guides, on the docs site. Project records (architecture, roadmap, changelog) are in [docs/](docs/README.md).
 
 ### Quick Links
 
 **Getting Started**
-- [Setup Guide](docs/setup/SETUP.md) - Run it locally, configure My Library
+- [Setup Guide](https://promptbook.ai-automation-tools.dev/docs/setup.html) - Run it locally, configure My Library
 - [Hosted Demo](docs/setup/DEPLOYMENT.md) - How the read-only demo is built on Vercel
 - [Architecture](docs/ARCHITECTURE.md) - System design
 - [Diagrams](docs/diagrams/README.md) - The library data flow shown on the [homepage](https://promptbook.ai-automation-tools.dev/#diagram), interactive and linked to the code
 
 **Creating Content**
-- [Contributing Guide](docs/CONTRIBUTING.md) - How to add content
-- [Templates](docs/templates/) - Starter templates for all content types
+- [Contributing Guide](https://promptbook.ai-automation-tools.dev/docs/contributing.html) - How to add content
+- [Templates](https://promptbook.ai-automation-tools.dev/docs/templates.html) - Starter templates for all content types
+- [Skill Packs](https://promptbook.ai-automation-tools.dev/docs/skill-packs.html) - Create and manage skill pack collections
 - [Roadmap](docs/ROADMAP.md) - What's next
 - [Changelog](docs/CHANGELOG.md) - Shipped work
 
 **Features**
-- [API Reference](docs/features/API.md) - REST API endpoints
+- [API Reference](https://promptbook.ai-automation-tools.dev/docs/api.html) - REST API endpoints
 - [Library Modes](docs/features/LIBRARY-MODE-IMPLEMENTATION.md) - Public vs My Library
 - [Featured Prompts](docs/features/FEATURED-PROMPTS.md) - Highlighting top prompts
-- [MCP Server Setup](docs/mcp-server.md) - Install the MCP server in Claude Code or any MCP client
+- [MCP Server Setup](https://promptbook.ai-automation-tools.dev/docs/mcp-server.html) - Install the MCP server in Claude Code or any MCP client
 - [MCP Server](docs/features/MCP-SERVER.md) - The library as an MCP server: tools, prompts, install and how it stays current
 
 **Development**
@@ -276,7 +277,7 @@ Review this diff for...
 ```
 
 Edit them by hand if you like; the app re-reads the folder on every load. Skill packs you add
-are ordinary files tagged `skill-pack:<packId>`. Details in the [Setup Guide](docs/setup/SETUP.md#my-library-on-disk).
+are ordinary files tagged `skill-pack:<packId>`. Details in the [Setup Guide](https://promptbook.ai-automation-tools.dev/docs/setup.html#my-library-on-disk).
 
 ---
 
@@ -303,7 +304,7 @@ are ordinary files tagged `skill-pack:<packId>`. Details in the [Setup Guide](do
 ### Skills
 - `GET /api/skills/download/:skillPath` - Download a skill directory as a ZIP
 
-Every route that writes returns `403` in read-only mode. See [docs/features/API.md](docs/features/API.md) for detailed documentation.
+Every route that writes returns `403` in read-only mode. See the [API reference](https://promptbook.ai-automation-tools.dev/docs/api.html) for detailed documentation.
 
 ---
 

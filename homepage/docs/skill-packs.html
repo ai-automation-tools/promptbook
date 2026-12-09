@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Skill Packs · Promptbook docs</title>
+  <meta name="description" content="Curated collections of related skills for specific domains and workflows." />
+  <link rel="canonical" href="https://promptbook.ai-automation-tools.dev/docs/skill-packs.html" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="ai-automation-tools" />
+  <meta property="og:title" content="Skill Packs · Promptbook docs" />
+  <meta property="og:description" content="Curated collections of related skills for specific domains and workflows." />
+  <meta property="og:url" content="https://promptbook.ai-automation-tools.dev/docs/skill-packs.html" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="theme-color" content="#060606" />
+  <script>
+    // Pre-paint theme, shared with the homepage. Default must equal THEME_DEFAULT in docs.js.
+    (function () {
+      var t = 'dark';
+      try { var s = localStorage.getItem('my-prompt-library.theme'); if (s === 'light' || s === 'dark') t = s; } catch (e) {}
+      document.documentElement.classList.add(t);
+      if (t === 'light') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#fafafa');
+    })();
+  </script>
+  <link rel="preload" href="../fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="docs.css">
+  <script src="docs.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="src-bar">
+  <p class="src-note"><strong>Open source</strong> &middot; Apache 2.0 &middot; React and Express, run locally; a read-only demo is on Vercel.</p>
+  <a class="src-link" href="https://github.com/ai-automation-tools/promptbook" target="_blank" rel="noopener">
+    <svg viewBox="0 0 16 16" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+    View source
+  </a>
+</div>
+
+<header class="topbar">
+  <a class="brand" href="../" aria-label="Promptbook homepage">
+    <img src="../favicon.svg" alt="" width="24" height="24" />
+    Promptbook
+  </a>
+  <nav class="nav" aria-label="Site">
+    <a href="../">Overview</a><a href="./" aria-current="true">Docs</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+  </nav>
+  <div class="topbar-right">
+    <div class="search" id="search">
+      <label class="search-field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="sr-only">Search the docs</span>
+        <input type="search" id="searchInput" placeholder="Search the docs" autocomplete="off" aria-controls="searchResults" aria-describedby="searchStatus" />
+        <kbd>Ctrl K</kbd>
+      </label>
+      <div class="search-results" id="searchResults" role="region" aria-label="Search results" hidden>
+        <p class="search-status" id="searchStatus" role="status"></p>
+        <ul></ul>
+      </div>
+    </div>
+    <div class="theme-sw" id="themeSw" role="group" aria-label="Theme">
+      <button type="button" data-theme="light" aria-pressed="false" aria-label="Light theme" title="Light theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg></button>
+      <button type="button" data-theme="dark" aria-pressed="true" aria-label="Dark theme" title="Dark theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg></button>
+    </div>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open the docs menu" aria-expanded="false" aria-controls="docsNav">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M2 4h12M2 8h12M2 12h12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div class="docs">
+  <nav class="docs-nav" id="docsNav" aria-label="Docs">
+    <div class="nav-site">
+      <a href="../">Overview</a><a href="https://promptbook-demo.ai-automation-tools.dev/">Demo</a><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md">Changelog</a>
+    </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g0">Get started</p>
+        <ul aria-labelledby="nav-g0">
+          <li><a href="./" data-page>Introduction</a></li>
+          <li><a href="setup.html" data-page>Setup</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g1">Use it</p>
+        <ul aria-labelledby="nav-g1">
+          <li><a href="mcp-server.html" data-page>MCP server</a></li>
+          <li><a href="api.html" data-page>API reference</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g2">Add content</p>
+        <ul aria-labelledby="nav-g2">
+          <li><a href="contributing.html" data-page>Contributing</a></li>
+          <li><a href="templates.html" data-page>Templates</a></li>
+          <li><a href="skill-packs.html" data-page aria-current="page">Skill Packs</a></li>
+          <li><a href="skill-pack-quick-start.html" data-page>Skill Pack quick start</a></li>
+        </ul>
+      </div>
+      <div class="nav-group">
+        <p class="nav-label" id="nav-g3">Project</p>
+        <ul aria-labelledby="nav-g3">
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ARCHITECTURE.md" class="ext">Architecture<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/features/MCP-SERVER.md" class="ext">MCP server design<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/ROADMAP.md" class="ext">Roadmap<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+          <li><a href="https://github.com/ai-automation-tools/promptbook/blob/main/docs/CHANGELOG.md" class="ext">Changelog<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></li>
+        </ul>
+      </div>
+  </nav>
+
+  <main class="article" id="main">
+    <p class="crumb">Add content</p>
+    <h1>Skill Packs</h1>
+    <p class="lede">Curated collections of related skills for specific domains and workflows.</p>
+    <div class="prose">
+<p>Complete guide to the Skill Packs feature. To build your first pack fast, start with the <a href="skill-pack-quick-start.html">Quick Start</a>.</p>
+<h2 id="overview" tabindex="-1">Overview</h2>
+<p>Skill Packs are pre-configured bundles of related skills designed for specific use cases. Users can browse packs, view included skills, add packs to <strong>My Library</strong>, remove packs from <strong>My Library</strong>, and download complete packages as ZIP files for offline use.</p>
+<p><strong>Current Packs:</strong></p>
+<ul>
+<li><a href="#developer-essentials-pack">Developer Essentials Pack</a> (2 skills)</li>
+<li><a href="#writing-documentation-pack">Writing &amp; Documentation Pack</a> (2 skills)</li>
+<li><a href="#prediction-markets-pack">Prediction Markets Pack</a> (1 skill)</li>
+</ul>
+<h2 id="architecture" tabindex="-1">Architecture</h2>
+<h4 id="frontend" tabindex="-1">Frontend</h4>
+<ul>
+<li><strong>Location:</strong> <code>src/components/SkillPacksView.tsx</code></li>
+<li><strong>Features:</strong><ul>
+<li>Grid view of all packs</li>
+<li>Detailed pack view with skill list</li>
+<li>Download ZIP functionality</li>
+<li>Loading states and error handling</li>
+<li>Dark mode support</li>
+</ul>
+</li>
+</ul>
+<h4 id="backend" tabindex="-1">Backend</h4>
+<p><strong>Local Development:</strong></p>
+<ul>
+<li><strong>Handler:</strong> <code>api/skill-packs.ts</code> — a Vercel function of its own (<code>vercel.json</code> routes
+<code>/api/skill-packs/*</code> to it). Dev mounts the same handler; there is no separate Express router.</li>
+<li>Used when running <code>npm run dev</code></li>
+</ul>
+<p><strong>Production (Vercel):</strong></p>
+<ul>
+<li><strong>Serverless Function:</strong> <code>api/skill-packs.ts</code></li>
+<li>Each deployment bundles Skills library via <code>includeFiles</code> in <code>vercel.json</code></li>
+</ul>
+<h4 id="api-endpoints" tabindex="-1">API Endpoints</h4>
+<p><strong>GET /api/skill-packs?library=public|my</strong></p>
+<ul>
+<li>Lists packs by library mode (summary)</li>
+<li><code>public</code>: all available packs</li>
+<li><code>my</code>: packs added to My Library (any My Library prompt tagged <code>skill-pack:&lt;packId&gt;</code>)</li>
+<li>Returns: Array of pack metadata</li>
+</ul>
+<p><strong>GET /api/skill-packs/:packId</strong></p>
+<ul>
+<li>Gets full pack details with resolved skill metadata</li>
+<li>Returns: Complete pack object with skills array</li>
+</ul>
+<p><strong>POST /api/skill-packs/:packId/add-to-library</strong></p>
+<ul>
+<li>Adds a pack to My Library (refused with <code>403</code> in read-only mode)</li>
+<li>Imports pack skills into user prompts with pack tag <code>skill-pack:&lt;packId&gt;</code></li>
+<li>Requires explicit confirmation payload: <code>{ &quot;confirm&quot;: true }</code></li>
+</ul>
+<p><strong>DELETE /api/skill-packs/:packId/remove-from-library</strong></p>
+<ul>
+<li>Removes a pack from My Library (refused with <code>403</code> in read-only mode)</li>
+<li>Deletes imported pack skills tagged with <code>skill-pack:&lt;packId&gt;</code></li>
+<li>Requires explicit confirmation payload: <code>{ &quot;confirm&quot;: true }</code></li>
+</ul>
+<p><strong>GET /api/skill-packs/:packId/download</strong></p>
+<ul>
+<li>Downloads pack as ZIP file</li>
+<li>Includes all skill files (SKILL.md, scripts/, references/, etc.)</li>
+<li>Returns: ZIP stream</li>
+</ul>
+<h2 id="pack-manifests" tabindex="-1">Pack Manifests</h2>
+<p>Packs are defined as JSON files in <code>library/3_Skills/packs/</code>.</p>
+<h4 id="location" tabindex="-1">Location</h4>
+<div class="code"><div class="code-bar"><span>text</span><button type="button" class="copy" aria-label="Copy text code">Copy</button></div><pre tabindex="0"><code>library/3_Skills/packs/
+├── development/developer-essentials-pack.json
+├── documentation/writing-documentation-pack.json
+└── finance/prediction-markets-pack.json
+</code></pre></div>
+<h4 id="manifest-format" tabindex="-1">Manifest Format</h4>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;name&quot;: &quot;Pack Name&quot;,
+  &quot;id&quot;: &quot;pack-id-lowercase&quot;,
+  &quot;description&quot;: &quot;What this pack provides...&quot;,
+  &quot;icon&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;author&quot;: &quot;promptbook&quot;,
+  &quot;tags&quot;: [&quot;tag1&quot;, &quot;tag2&quot;, &quot;tag3&quot;],
+  &quot;category&quot;: &quot;Category&quot;,
+  &quot;skills&quot;: [
+    {
+      &quot;path&quot;: &quot;library/3_Skills/Category/skill-name/SKILL.md&quot;,
+      &quot;name&quot;: &quot;Skill Name&quot;,
+      &quot;description&quot;: &quot;What this skill does&quot;
+    }
+  ],
+  &quot;prerequisites&quot;: {
+    &quot;required_tools&quot;: [&quot;tool1&quot;, &quot;tool2&quot;],
+    &quot;optional_tools&quot;: [&quot;tool3&quot;],
+    &quot;recommended_knowledge&quot;: [&quot;Knowledge area 1&quot;, &quot;Knowledge area 2&quot;]
+  },
+  &quot;installation_notes&quot;: &quot;Important setup information...&quot;,
+  &quot;use_cases&quot;: [
+    &quot;Use case 1&quot;,
+    &quot;Use case 2&quot;
+  ],
+  &quot;related_packs&quot;: [&quot;other-pack-id&quot;],
+  &quot;created_at&quot;: &quot;2026-03-28&quot;,
+  &quot;updated_at&quot;: &quot;2026-03-28&quot;
+}
+</code></pre></div>
+<h4 id="required-fields" tabindex="-1">Required Fields</h4>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table, scrolls sideways"><table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Type</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>name</code></td>
+<td>string</td>
+<td>Human-readable pack name</td>
+</tr>
+<tr>
+<td><code>id</code></td>
+<td>string</td>
+<td>Unique identifier (lowercase-with-hyphens)</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>string</td>
+<td>Brief description of pack purpose</td>
+</tr>
+<tr>
+<td><code>icon</code></td>
+<td>string</td>
+<td>Emoji icon for visual identity</td>
+</tr>
+<tr>
+<td><code>version</code></td>
+<td>string</td>
+<td>Semantic version (e.g., &quot;1.0.0&quot;)</td>
+</tr>
+<tr>
+<td><code>author</code></td>
+<td>string</td>
+<td>Pack creator</td>
+</tr>
+<tr>
+<td><code>tags</code></td>
+<td>array</td>
+<td>Keywords for filtering/search</td>
+</tr>
+<tr>
+<td><code>category</code></td>
+<td>string</td>
+<td>Primary category</td>
+</tr>
+<tr>
+<td><code>skills</code></td>
+<td>array</td>
+<td>List of included skills</td>
+</tr>
+<tr>
+<td><code>prerequisites</code></td>
+<td>object</td>
+<td>Required/optional tools and knowledge</td>
+</tr>
+<tr>
+<td><code>installation_notes</code></td>
+<td>string</td>
+<td>Setup instructions</td>
+</tr>
+<tr>
+<td><code>use_cases</code></td>
+<td>array</td>
+<td>Common applications</td>
+</tr>
+<tr>
+<td><code>related_packs</code></td>
+<td>array</td>
+<td>Related pack IDs</td>
+</tr>
+<tr>
+<td><code>created_at</code></td>
+<td>string</td>
+<td>Creation date (YYYY-MM-DD)</td>
+</tr>
+<tr>
+<td><code>updated_at</code></td>
+<td>string</td>
+<td>Last update date (YYYY-MM-DD)</td>
+</tr>
+</tbody></table></div>
+<h2 id="how-to-add-a-new-pack" tabindex="-1">How to Add a New Pack</h2>
+<h4 id="step-1-create-pack-manifest" tabindex="-1">Step 1: Create Pack Manifest</h4>
+<p>Create a new JSON file in <code>library/3_Skills/packs/</code>:</p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>cd library/3_Skills/packs
+touch my-new-pack.json
+</code></pre></div>
+<h4 id="step-2-define-pack-structure" tabindex="-1">Step 2: Define Pack Structure</h4>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;name&quot;: &quot;My New Pack&quot;,
+  &quot;id&quot;: &quot;my-new-pack&quot;,
+  &quot;description&quot;: &quot;A collection of skills for...&quot;,
+  &quot;icon&quot;: &quot;&quot;,
+  &quot;version&quot;: &quot;1.0.0&quot;,
+  &quot;author&quot;: &quot;promptbook&quot;,
+  &quot;tags&quot;: [&quot;tag1&quot;, &quot;tag2&quot;],
+  &quot;category&quot;: &quot;Development&quot;,
+  &quot;skills&quot;: [],
+  &quot;prerequisites&quot;: {
+    &quot;required_tools&quot;: [],
+    &quot;optional_tools&quot;: [],
+    &quot;recommended_knowledge&quot;: []
+  },
+  &quot;installation_notes&quot;: &quot;Setup instructions here...&quot;,
+  &quot;use_cases&quot;: [
+    &quot;Use case 1&quot;
+  ],
+  &quot;related_packs&quot;: [],
+  &quot;created_at&quot;: &quot;2026-03-28&quot;,
+  &quot;updated_at&quot;: &quot;2026-03-28&quot;
+}
+</code></pre></div>
+<h4 id="step-3-add-skills" tabindex="-1">Step 3: Add Skills</h4>
+<p>Find skills to include:</p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code># List all available skills
+find library/3_Skills -name &quot;SKILL.md&quot; -type f
+</code></pre></div>
+<p>Add each skill to the <code>skills</code> array:</p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;path&quot;: &quot;library/3_Skills/Development/Git/gh-address-comments/SKILL.md&quot;,
+  &quot;name&quot;: &quot;GitHub PR Comment Handler&quot;,
+  &quot;description&quot;: &quot;Address review comments on GitHub PRs&quot;
+}
+</code></pre></div>
+<p><strong>Important:</strong> Use relative paths from the repo root.</p>
+<h4 id="step-4-test-locally" tabindex="-1">Step 4: Test Locally</h4>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code># Start dev server
+npm run dev
+
+# Visit http://localhost:3010
+# Navigate to Skill Packs tab
+# Your new pack should appear
+</code></pre></div>
+<h4 id="step-5-commit-and-deploy" tabindex="-1">Step 5: Commit and Deploy</h4>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>git add library/3_Skills/packs/my-new-pack.json
+git commit -m &quot;Add My New Pack skill pack&quot;
+git push origin main
+</code></pre></div>
+<p>Vercel will automatically deploy your new pack.</p>
+<h2 id="how-to-modify-an-existing-pack" tabindex="-1">How to Modify an Existing Pack</h2>
+<h4 id="update-pack-metadata" tabindex="-1">Update Pack Metadata</h4>
+<p>Edit the JSON file directly:</p>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code># Open pack file
+nano library/3_Skills/packs/developer-essentials-pack.json
+</code></pre></div>
+<p>Common updates:</p>
+<ul>
+<li>Change description</li>
+<li>Update version number</li>
+<li>Add/remove tags</li>
+<li>Update installation notes</li>
+</ul>
+<h4 id="add-skills-to-pack" tabindex="-1">Add Skills to Pack</h4>
+<ol>
+<li>Find the skill path:</li>
+</ol>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>find library/3_Skills -name &quot;SKILL.md&quot; | grep &quot;skill-name&quot;
+</code></pre></div>
+<ol start="2">
+<li>Add to <code>skills</code> array:</li>
+</ol>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>{
+  &quot;path&quot;: &quot;library/3_Skills/Category/new-skill/SKILL.md&quot;,
+  &quot;name&quot;: &quot;New Skill Name&quot;,
+  &quot;description&quot;: &quot;What it does&quot;
+}
+</code></pre></div>
+<ol start="3">
+<li>Increment version:</li>
+</ol>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>&quot;version&quot;: &quot;1.1.0&quot;,
+&quot;updated_at&quot;: &quot;2026-03-28&quot;
+</code></pre></div>
+<h4 id="remove-skills-from-pack" tabindex="-1">Remove Skills from Pack</h4>
+<ol>
+<li>Remove skill entry from <code>skills</code> array</li>
+<li>Decrement <code>skillCount</code> is auto-calculated, so no manual update needed</li>
+<li>Update version and date</li>
+</ol>
+<h4 id="update-prerequisites" tabindex="-1">Update Prerequisites</h4>
+<p>Modify the <code>prerequisites</code> object:</p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>&quot;prerequisites&quot;: {
+  &quot;required_tools&quot;: [&quot;git&quot;, &quot;node&quot;, &quot;docker&quot;],
+  &quot;optional_tools&quot;: [&quot;kubernetes&quot;],
+  &quot;recommended_knowledge&quot;: [&quot;JavaScript&quot;, &quot;Linux basics&quot;]
+}
+</code></pre></div>
+<h2 id="pack-guidelines" tabindex="-1">Pack Guidelines</h2>
+<h4 id="choosing-skills" tabindex="-1">Choosing Skills</h4>
+<p><strong>Good Pack Criteria:</strong></p>
+<ul>
+<li>5-15 skills (not too few, not overwhelming)</li>
+<li>Clear, focused theme</li>
+<li>Skills work well together</li>
+<li>Cover a complete workflow or domain</li>
+<li>Useful for a specific audience</li>
+</ul>
+<p><strong>Bad Pack Criteria:</strong></p>
+<ul>
+<li>Too few skills (&lt; 5)</li>
+<li>Too many skills (&gt; 20)</li>
+<li>Unrelated/random skills</li>
+<li>Duplicate functionality</li>
+<li>Missing critical skills for workflow</li>
+</ul>
+<h4 id="naming-conventions" tabindex="-1">Naming Conventions</h4>
+<p><strong>Pack ID:</strong></p>
+<ul>
+<li>Lowercase with hyphens</li>
+<li>Descriptive and concise</li>
+<li>Example: <code>web-development-pack</code>, <code>data-science-essentials</code></li>
+</ul>
+<p><strong>Pack Name:</strong></p>
+<ul>
+<li>Title case</li>
+<li>Include &quot;Pack&quot; suffix</li>
+<li>Example: &quot;Web Development Pack&quot;, &quot;Data Science Essentials Pack&quot;</li>
+</ul>
+<h4 id="icons" tabindex="-1">Icons</h4>
+<p>Choose relevant emoji:</p>
+<ul>
+<li>Development/Programming</li>
+<li>Finance/Money</li>
+<li>Planning/Organization</li>
+<li>Design/Creative</li>
+<li>Security</li>
+<li>Cloud/Infrastructure</li>
+<li>Data/Analytics</li>
+<li>AI/ML</li>
+<li>Mobile</li>
+</ul>
+<h4 id="categories" tabindex="-1">Categories</h4>
+<p>Use existing top-level categories:</p>
+<ul>
+<li>Development</li>
+<li>Finance</li>
+<li>Productivity</li>
+<li>Engineering</li>
+<li>Business</li>
+<li>Security</li>
+<li>Science</li>
+<li>Documentation</li>
+</ul>
+<h2 id="testing-packs" tabindex="-1">Testing Packs</h2>
+<h4 id="local-testing" tabindex="-1">Local Testing</h4>
+<ol>
+<li><strong>Start dev server:</strong></li>
+</ol>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>npm run dev
+</code></pre></div>
+<ol start="2">
+<li><strong>Check pack appears:</strong></li>
+</ol>
+<ul>
+<li>Navigate to <a href="http://localhost:3010">http://localhost:3010</a></li>
+<li>Click &quot;Skill Packs&quot; tab</li>
+<li>Verify pack is listed</li>
+</ul>
+<ol start="3">
+<li><strong>Test pack details:</strong></li>
+</ol>
+<ul>
+<li>Click on your pack</li>
+<li>Verify all skills load</li>
+<li>Check prerequisites display</li>
+<li>Read installation notes</li>
+</ul>
+<ol start="4">
+<li><strong>Test download:</strong></li>
+</ol>
+<ul>
+<li>Click &quot;Download ZIP&quot;</li>
+<li>Extract ZIP file</li>
+<li>Verify all skill files included</li>
+</ul>
+<h4 id="pre-deploy-checklist" tabindex="-1">Pre-Deploy Checklist</h4>
+<ul>
+<li><input disabled="" type="checkbox"> Valid JSON (no syntax errors)</li>
+<li><input disabled="" type="checkbox"> All required fields present</li>
+<li><input disabled="" type="checkbox"> All skill paths are correct</li>
+<li><input disabled="" type="checkbox"> All referenced skills exist</li>
+<li><input disabled="" type="checkbox"> Version number updated</li>
+<li><input disabled="" type="checkbox"> Dates updated</li>
+<li><input disabled="" type="checkbox"> Prerequisites accurate</li>
+<li><input disabled="" type="checkbox"> Use cases clear and relevant</li>
+<li><input disabled="" type="checkbox"> Installation notes helpful</li>
+<li><input disabled="" type="checkbox"> Pack tested locally</li>
+</ul>
+<h2 id="troubleshooting" tabindex="-1">Troubleshooting</h2>
+<h4 id="pack-doesnt-appear" tabindex="-1">Pack Doesn&#39;t Appear</h4>
+<p><strong>Check:</strong></p>
+<ol>
+<li>JSON syntax is valid</li>
+<li>File is in <code>library/3_Skills/packs/</code> directory</li>
+<li>File ends with <code>.json</code></li>
+<li>File is committed to git</li>
+<li>Dev server restarted</li>
+</ol>
+<h4 id="skills-missing-in-zip" tabindex="-1">Skills Missing in ZIP</h4>
+<p><strong>Check:</strong></p>
+<ol>
+<li>Skill paths are correct (use <code>find</code> to verify)</li>
+<li>Skill directories exist</li>
+<li>SKILL.md files present</li>
+<li>Files committed to git</li>
+</ol>
+<h4 id="skills-show-errors" tabindex="-1">Skills Show Errors</h4>
+<p><strong>Check:</strong></p>
+<ol>
+<li>Skill paths match exactly (case-sensitive)</li>
+<li>SKILL.md files have valid frontmatter</li>
+<li>Skills aren&#39;t in excluded directories</li>
+</ol>
+<h2 id="api-usage" tabindex="-1">API Usage</h2>
+<h4 id="get-all-packs" tabindex="-1">Get All Packs</h4>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl https://promptbook-demo.ai-automation-tools.dev/api/skill-packs
+</code></pre></div>
+<p>Response:</p>
+<div class="code"><div class="code-bar"><span>json</span><button type="button" class="copy" aria-label="Copy json code">Copy</button></div><pre tabindex="0"><code>[
+  {
+    &quot;id&quot;: &quot;developer-essentials-pack&quot;,
+    &quot;name&quot;: &quot;Developer Essentials Pack&quot;,
+    &quot;description&quot;: &quot;Complete toolkit for modern full-stack development...&quot;,
+    &quot;icon&quot;: &quot;&quot;,
+    &quot;version&quot;: &quot;1.0.0&quot;,
+    &quot;skillCount&quot;: 10,
+    &quot;tags&quot;: [&quot;development&quot;, &quot;git&quot;, &quot;api&quot;],
+    &quot;category&quot;: &quot;Development&quot;
+  }
+]
+</code></pre></div>
+<h4 id="get-pack-details" tabindex="-1">Get Pack Details</h4>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl https://promptbook-demo.ai-automation-tools.dev/api/skill-packs/developer-essentials-pack
+</code></pre></div>
+<h4 id="download-pack" tabindex="-1">Download Pack</h4>
+<div class="code"><div class="code-bar"><span>bash</span><button type="button" class="copy" aria-label="Copy bash code">Copy</button></div><pre tabindex="0"><code>curl -O https://promptbook-demo.ai-automation-tools.dev/api/skill-packs/developer-essentials-pack/download
+</code></pre></div>
+<h2 id="existing-packs" tabindex="-1">Existing Packs</h2>
+<h4 id="developer-essentials-pack" tabindex="-1">Developer Essentials Pack</h4>
+<p><strong>ID:</strong> <code>developer-essentials-pack</code><br><strong>Skills:</strong> Frontend Design, Next.js Best Practices</p>
+<h4 id="writing-documentation-pack" tabindex="-1">Writing &amp; Documentation Pack</h4>
+<p><strong>ID:</strong> <code>writing-documentation-pack</code><br><strong>Skills:</strong> Humanizer, Obsidian Markdown</p>
+<h4 id="prediction-markets-pack" tabindex="-1">Prediction Markets Pack</h4>
+<p><strong>ID:</strong> <code>prediction-markets-pack</code><br><strong>Skills:</strong> Polymarket</p>
+<p>The manifests are in <code>site/library/3_Skills/packs/</code>; the <a href="https://promptbook-demo.ai-automation-tools.dev/">demo</a> shows each pack&#39;s skills.</p>
+    </div>
+    <nav class="pager" aria-label="Previous and next page"><a class="prev" href="templates.html"><span>Previous</span>Templates</a><a class="next" href="skill-pack-quick-start.html"><span>Next</span>Skill Pack quick start</a></nav>
+    <p class="page-foot">Something wrong or missing on this page? <a href="https://github.com/ai-automation-tools/promptbook/issues">Open an issue</a>.</p>
+  </main>
+
+  <aside class="toc" aria-labelledby="tocLabel">
+    <p class="nav-label" id="tocLabel">On this page</p>
+    <ul>
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#pack-manifests">Pack Manifests</a></li>
+          <li><a href="#how-to-add-a-new-pack">How to Add a New Pack</a></li>
+          <li><a href="#how-to-modify-an-existing-pack">How to Modify an Existing Pack</a></li>
+          <li><a href="#pack-guidelines">Pack Guidelines</a></li>
+          <li><a href="#testing-packs">Testing Packs</a></li>
+          <li><a href="#troubleshooting">Troubleshooting</a></li>
+          <li><a href="#api-usage">API Usage</a></li>
+          <li><a href="#existing-packs">Existing Packs</a></li>
+    </ul>
+    <a class="to-top" href="#main">Back to top</a>
+  </aside>
+</div>
+
+<footer>
+  <div class="row">
+    <span class="mono">promptbook.ai-automation-tools.dev</span>
+    <div class="right">
+      <a href="https://ai-automation-tools.dev">More tools</a>
+      <a href="https://ai-automation-tools.dev/cookies.html">Cookies</a>
+      <a href="#" data-ail-consent="manage">Cookie settings</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://ai-automation-tools.dev/consent.js" defer></script>
+</body>
+</html>

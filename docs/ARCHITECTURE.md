@@ -271,6 +271,7 @@ promptbook/
 │   ├── vite.config.ts
 │   └── tsconfig.json
 ├── homepage/                     # Static project homepage (GitHub Pages)
+│   └── docs/                     # The user docs, one HTML page per guide
 ├── scripts/                      # Repo utilities, outside the app
 │   ├── attribute-upstream.mjs    # Stamp upstream provenance on skills (--agents: agents)
 │   ├── check-upstream-drift.mjs  # Weekly drift report; --json → site/api/upstream-status.json
@@ -283,7 +284,7 @@ promptbook/
 │   ├── check-resources.mjs       # Dead-link report for the Resources menu
 │   ├── check-mcp-servers.mjs     # Flags MCP cards whose repo moved, aged or was archived
 │   └── fix-skill-frontmatter.mjs # Enforce the Agent Skills spec
-├── docs/                         # Documentation (see docs/README.md)
+├── docs/                         # Project records (see docs/README.md)
 ├── .github/workflows/            # ci.yml, upstream-drift.yml
 └── AGENTS.md                     # Repo guide for every coding agent
 ```

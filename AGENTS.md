@@ -80,7 +80,7 @@ The deployable app is `site/` (Vercel Root Directory). The full tree, one line p
 - `site/mcp/server.ts` the MCP server (never write to stdout).
 - `site/library/` the content; `site/scripts/` the index builder and the app's tests.
 - Repo root: `scripts/` (provenance, licences, NOTICE, drift, resync, content gate),
-  `homepage/`, `docs/`, `archive/leaked-sources-2026-11-18/` (kept, never served).
+  `homepage/` (with the user docs in `homepage/docs/`), `docs/` (project records), `archive/leaked-sources-2026-11-18/` (kept, never served).
 
 ## Library structure (current — numbered)
 
@@ -180,7 +180,39 @@ All optional; the app runs with none set.
 | `FRAME_ANCESTORS` | Origins allowed to frame the app (comma-separated). Unset = X-Frame-Options SAMEORIGIN and CSP `frame-ancestors 'self'`; set = CSP `frame-ancestors 'self' <origins>` and no X-Frame-Options. |
 | `NODE_ENV` | `production` serves `dist/` instead of Vite, same as `--production`. |
 
+## Docs site
+
+The user docs live at [promptbook.ai-automation-tools.dev/docs/](https://promptbook.ai-automation-tools.dev/docs/),
+in this repo's `homepage/docs/`, published with the homepage by GitHub Pages (`homepage.yml`). The repo has no user
+guide any more: `docs/` keeps the project records (architecture, roadmap, changelog, design notes, the code map). So a
+change a user can see is not finished until the page that describes it is true, in the same PR.
+
+**A change needs a docs update when it** adds a feature or changes how one behaves; fixes a bug the docs describe,
+work around or list as a known limit; adds, renames or removes a setting, `.env` variable, file location, command,
+npm script, API route, MCP tool or tool argument; or changes what read-only mode or the Host/Origin checks allow.
+A refactor, a test, library content or a change no user can notice needs none.
+
+| The change touches | Page in `homepage/docs/` |
+|:---|:---|
+| Install, `npm` scripts and checks, `.env` settings, My Library on disk, Tailscale, troubleshooting | `setup.html` |
+| MCP tools, their arguments, MCP prompts, the variables the server reads | `mcp-server.html` (and `docs/features/MCP-SERVER.md` for the design) |
+| An API route, its parameters or responses, read-only behaviour | `api.html` |
+| Frontmatter rules, file naming, provenance (`upstream:`), how to submit content | `contributing.html` |
+| A content template, or the required fields of a section | `templates.html` (the template files stay in `docs/templates/`) |
+| Skill Packs: the manifest, the pack routes, adding or changing a pack | `skill-packs.html`, `skill-pack-quick-start.html` |
+| A new area worth its own guide | A page of its own, a card on `index.html` |
+
+**How:** edit the HTML by hand; the pages are the source, so never regenerate them from Markdown. A new `h2`/`h3`
+needs an `id`, `tabindex="-1"` and an entry in the page's "On this page" list. Every page repeats the sidebar, so
+adding, renaming or reordering a page edits the sidebar of every page, the previous/next links of its neighbours and
+the cards on `index.html`; `node scripts/homepage.test.mjs` fails if the sidebars differ or a sidebar link has no
+page. Keep `homepage/docs/docs.css`'s tokens and accent in step with `homepage/index.html`; the theme key
+(`my-prompt-library.theme`) is shared. The `docs-site` skill has the full layout rules. Links inside the app (the
+footer) and on the homepage point at these pages, never at a repo guide.
+
+**Every PR body says `Docs site:`**: `same PR`, or `no change` with the reason.
+
 ## Claude Code only
 
 - `.mcp.json` at the repo root is Claude Code's project MCP config. It is empty on purpose; the
-  repo's own server is added per user with the `claude mcp add` line in [docs/mcp-server.md](docs/mcp-server.md).
+  repo's own server is added per user with the `claude mcp add` line on the [MCP server](https://promptbook.ai-automation-tools.dev/docs/mcp-server.html) docs page.

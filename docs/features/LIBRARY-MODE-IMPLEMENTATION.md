@@ -8,7 +8,7 @@
 > read-only mode (the hosted demo) they return `403` and the mode switcher is hidden. See
 > [ARCHITECTURE.md](../ARCHITECTURE.md#my-library). Phase 1 is accurate.
 >
-> **Note (2026-04-29):** This document reflects an earlier implementation phase. For current behavior (prompt creation flow, My Library removal actions, and skill-pack add/remove + mode filtering), see the 2026-04-29 entry in `docs/CHANGELOG.md` and `docs/features/API.md`.
+> **Note (2026-04-29):** This document reflects an earlier implementation phase. For current behavior (prompt creation flow, My Library removal actions, and skill-pack add/remove + mode filtering), see the 2026-04-29 entry in `docs/CHANGELOG.md` and the [API reference](https://promptbook.ai-automation-tools.dev/docs/api.html).
 
 ## ✅ Phase 1 Complete: Foundation & UI Switching
 

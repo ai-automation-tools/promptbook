@@ -117,7 +117,8 @@ site/
   mcp/server.ts        The MCP server (npm run mcp; stdio, @modelcontextprotocol/server v2):
                        search, get, browse, skills, Skill Packs, My Library writes (not
                        registered when READ_ONLY), featured + My Library prompts as MCP
-                       prompts. docs/mcp-server.md, docs/features/MCP-SERVER.md. Must never log to stdout:
+                       prompts. Docs: mcp-server.html on the docs site, and
+                       docs/features/MCP-SERVER.md. Must never log to stdout:
   mcp/setup.ts         imported first; sends console.log/info/debug to stderr and loads .env
                        quietly (dotenv 17 printed to stdout; 18 prints to stderr)
                        Adding a library section means adding it to SECTIONS in lib/library.ts
@@ -172,7 +173,10 @@ site/
                        Outside site/, so nothing serves, indexes or tests it.
   homepage/            Static homepage (one index.html, no build) → GitHub Pages via
                        .github/workflows/homepage.yml; pinned by scripts/homepage.test.mjs
-  docs/                Documentation (see docs/README.md)
+  homepage/docs/       The user docs (promptbook.ai-automation-tools.dev/docs/): one hand-edited
+                       HTML page per guide, docs.css, docs.js; fonts in homepage/fonts/.
+                       AGENTS.md, Docs site, maps changes to pages
+  docs/                Project records: architecture, roadmap, changelog (see docs/README.md)
   docs/AUTOMATIONS.local.md  Gitignored, on Mike's PC only: every scheduled job, workflow and
                        sweep that touches this repo, with next and last runs and open PRs.
                        Rewritten Sundays by the Routines job promptbook-automations-doc;
