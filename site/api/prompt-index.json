@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-09T01:47:18.045Z",
+  "buildTime": "2026-12-09T18:49:01.984Z",
   "promptCount": 922,
   "prompts": [
     {
@@ -3965,9 +3965,9 @@
         "archify",
         "diagram"
       ],
-      "checked": "2026-10-22",
-      "contentPreview": "\n# Archify\n\nCreate checked standalone HTML as a native diagram or a one-page explainer that answers a question.\n\nRun commands from your working directory. Unless the user names another location, give ",
-      "lastModified": "2026-10-27T17:31:01.807Z",
+      "checked": "2026-12-09",
+      "contentPreview": "\n# Archify\n\nRun commands from your working directory. Unless the user names another location, give each new artifact request its own folder `.archify/<type>-<slug>-<YYYYMMDD-HHMMSS>/` there (local tim",
+      "lastModified": "2026-12-09T18:48:33.401Z",
       "isUserOwned": false
     },
     {
