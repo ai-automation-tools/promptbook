@@ -4,6 +4,17 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-09 — Archify resynced under Apache-2.0
+
+**Upstream drift** (issue #377; open question answered 2026-12-08)
+- `3_Skills/Design/archify` is level with `tt-a1i/archify` at `ab5b2bc` (v3.3). Upstream relicensed the skill from MIT to Apache-2.0 on 2026-10-25, so the item's `license` and `upstream.license` now say `Apache-2.0`, its `LICENSE` is upstream's Apache-2.0 text, and upstream's `NOTICE` sits beside it and ships in the skill ZIP.
+- Only `SKILL.md` and `references/` are vendored, as before (two new references: `pr-review.md`, `story-authoring.md`). The renderer, schemas and examples come from the installed Archify package that `SKILL.md` runs, so upstream's other 600-odd files stay out.
+- Promptbook's `NOTICE` is unchanged: it counts skills rather than listing them. The drift report no longer has a `behind` row.
+
+_Touched: `site/library/3_Skills/Design/archify/`, `site/api/prompt-index.json`, `docs/OPEN-QUESTIONS.md`_
+
+---
+
 ## 2026-12-08 — User docs move to the docs site
 
 **Docs site** (roadmap: Docs site)
