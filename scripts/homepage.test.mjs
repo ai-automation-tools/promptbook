@@ -1,5 +1,5 @@
 // Pins the links homepage/ exists to carry. Run from the repo root: node scripts/homepage.test.mjs
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 
 const read = (f) => readFileSync(new URL(`../homepage/${f}`, import.meta.url), 'utf8');
@@ -29,4 +29,17 @@ const notFound = read('404.html');
 assert.ok(notFound.includes(`location.replace('${APP}' + location.pathname + location.search + location.hash)`), '404 deep-link redirect');
 assert.ok(notFound.includes(`href="${APP}/"`), '404 no-JS fallback link');
 
-console.log('homepage links ok');
+// The docs section (docs-site skill): every page repeats the same sidebar, every sidebar link
+// is a page that exists, and nothing links the repo guides the pages replaced.
+assert.ok(html.includes('href="docs/"'), 'index.html links the docs');
+const pages = readdirSync(new URL('../homepage/docs/', import.meta.url)).filter((f) => f.endsWith('.html'));
+const sidebar = (p) => [...read(`docs/${p}`).matchAll(/<a href="([^"]+)" data-page/g)].map((m) => m[1]).join(' ');
+const first = sidebar('index.html');
+const MOVED = /docs\/(setup\/SETUP|mcp-server|features\/API|CONTRIBUTING|templates\/README|skill-packs\/(README|QUICK-START))\.md/;
+for (const p of pages) {
+  assert.equal(sidebar(p), first, `docs/${p} has the same sidebar as docs/index.html`);
+  assert.doesNotMatch(read(`docs/${p}`), MOVED, `docs/${p} links no moved guide`);
+}
+for (const href of first.split(' ')) assert.ok(pages.includes(href === './' ? 'index.html' : href), `sidebar page ${href} exists`);
+
+console.log(`homepage links ok, ${pages.length} docs pages`);

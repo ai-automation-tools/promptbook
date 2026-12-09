@@ -12,7 +12,7 @@
 
 | Document | Purpose |
 |:---|:---|
-| [**Setup Guide**](SETUP.md) | Run it on your own machine and configure My Library. |
+| [**Setup Guide**](https://promptbook.ai-automation-tools.dev/docs/setup.html) | Run it on your own machine and configure My Library. |
 | [**Hosted Demo**](DEPLOYMENT.md) | How the read-only demo is built and deployed on Vercel. |
 
 ---

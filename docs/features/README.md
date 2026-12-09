@@ -12,7 +12,7 @@
 
 | Document | Purpose |
 |:---|:---|
-| [**API Reference**](API.md) | The REST endpoints. |
+| [**API Reference**](https://promptbook.ai-automation-tools.dev/docs/api.html) | The REST endpoints. |
 | [**Library Modes**](LIBRARY-MODE-IMPLEMENTATION.md) | Public Library versus My Library. |
 | [**Featured Prompts**](FEATURED-PROMPTS.md) | Which prompts are featured on the landing page. |
 | [**MCP Server design**](MCP-SERVER.md) | How the MCP server works and why: stdout rules, containment, prompts. |
