@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-09T22:03:03.803Z",
+  "buildTime": "2026-12-10T17:31:52.616Z",
   "promptCount": 924,
   "prompts": [
     {
@@ -281,7 +281,7 @@
       ],
       "checked": "2026-12-09",
       "contentPreview": "\n<!-- Last Updated: 2026-12-09 - Checked against the Koog README and docs.koog.ai (v1.4.0) -->\n\n# Koog Guide\n\nKoog is JetBrains' open-source framework for building AI agents in Kotlin or Java: a typed",
-      "lastModified": "2026-12-09T22:02:50.505Z",
+      "lastModified": "2026-12-10T17:31:12.523Z",
       "isUserOwned": false
     },
     {
@@ -577,7 +577,7 @@
       ],
       "checked": "2026-12-09",
       "contentPreview": "\n<!-- Last Updated: 2026-12-09 - Checked against the harness-sdk README and the Strands harness docs -->\n\n# Strands Harness Guide\n\nStrands Agents is an open-source agent SDK from AWS. Its **harness** ",
-      "lastModified": "2026-12-09T22:02:37.343Z",
+      "lastModified": "2026-12-10T17:31:12.523Z",
       "isUserOwned": false
     },
     {
@@ -4325,7 +4325,7 @@
         "security"
       ],
       "contentPreview": "# ai-automation-tools/agent-skills\n\nPortable Agent Skills for Claude Code and compatible agents — each a self-contained SKILL.md an agent loads only when it is needed.\n\nA skill library: browse and ins",
-      "lastModified": "2026-12-05T15:00:22.111Z",
+      "lastModified": "2026-12-10T17:31:13.803Z",
       "isUserOwned": false
     },
     {
