@@ -10,6 +10,14 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 - `1_Guides/API_Providers/koog-guide.md`: JetBrains' Kotlin/Java agent framework, repo `JetBrains/koog`, Apache-2.0.
 
 _Touched: `site/library/1_Guides/API_Providers/`, `site/api/prompt-index.json`_
+## 2026-12-11 — Upstream check
+
+**Upstreams** (`docs/UPSTREAMS.md`)
+- Every row re-read. Nothing the code assumes changed: Vercel (no `vercel.json`, Node or function entry since 11-27), Node (22 EOL 2027-04-30, 24 EOL 2028-04-30, 26 default on Vercel), the MCP spec (2026-07-28 is still the newest revision) and `npm audit --omit=dev` (0 advisories).
+- The GitHub Actions row said `actions/setup-node` v7.1.0; the workflows pin v7.2.0. Corrected.
+- Majors out since the last check, both reviewed, neither a code change: helmet 9.0.0 (2026-12-08; Node 22+, stricter CSP and HSTS inputs the app never passes) and motion 15.0.2 (`AnimatePresence` `inert`, `opacity: 0` as `0.001`). MCP SDK 2.5.0 adds nothing the server uses. Dependabot carries the bumps.
+
+_Touched: `docs/UPSTREAMS.md`_
 
 ---
 
