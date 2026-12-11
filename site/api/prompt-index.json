@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-10T17:31:52.616Z",
-  "promptCount": 924,
+  "buildTime": "2026-12-11T22:04:25.840Z",
+  "promptCount": 927,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -15814,6 +15814,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Databases/pinecone.md",
+      "title": "🔌 Pinecone",
+      "section": "6_MCP_Servers",
+      "category": "Databases",
+      "subcategory": "pinecone",
+      "tags": [
+        "mcp-server",
+        "databases",
+        "pinecone",
+        "vector-search",
+        "rag",
+        "official"
+      ],
+      "checked": "2026-12-11",
+      "contentPreview": "\n# Pinecone MCP server\n\nPinecone's developer server for searching its docs and managing, upserting into and querying your indexes, so a coding agent can test retrieval while it builds.\n\n| | |\n|:---|:-",
+      "lastModified": "2026-12-11T22:03:03.123Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Databases/postgres-mcp-pro.md",
       "title": "🔌 Postgres MCP Pro",
       "section": "6_MCP_Servers",
@@ -15883,6 +15902,25 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# Azure DevOps MCP server\n\nMicrosoft's server for Azure DevOps: projects, repos, work items, builds, pipelines, test plans and wikis.\n\n## Install\n\n**Any MCP client** (hosted server; replace `{organiz",
       "lastModified": "2026-11-18T23:09:29.440Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Developer_Tools/buildkite.md",
+      "title": "🔌 Buildkite",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "buildkite",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "buildkite",
+        "ci-cd",
+        "builds",
+        "official"
+      ],
+      "checked": "2026-12-11",
+      "contentPreview": "\n# Buildkite MCP server\n\nBuildkite's server for pipelines, builds, jobs, logs and tests, so a coding agent can find why a build failed and retry it.\n\n| | |\n|:---|:---|\n| **Source** | [buildkite/buildk",
+      "lastModified": "2026-12-11T22:03:15.818Z",
       "isUserOwned": false
     },
     {
@@ -16162,6 +16200,25 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# Serena MCP server\n\nIDE-style semantic code search, navigation and refactoring for a coding agent, at the symbol level through language servers.\n\n## Install\n\nInstall Serena with uv (the README says ",
       "lastModified": "2026-11-18T22:19:06.343Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Developer_Tools/sonarqube.md",
+      "title": "🔌 SonarQube",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "sonarqube",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "sonarqube",
+        "code-quality",
+        "security",
+        "official"
+      ],
+      "checked": "2026-12-11",
+      "contentPreview": "\n# SonarQube MCP server\n\nSonar's server that gives a coding agent your SonarQube issues, quality gates, coverage and code-snippet analysis, so it checks its own work against your rules.\n\n| | |\n|:---|:",
+      "lastModified": "2026-12-11T22:03:09.987Z",
       "isUserOwned": false
     },
     {
