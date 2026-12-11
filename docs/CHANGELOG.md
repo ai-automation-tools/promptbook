@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-09 — Library: new guides
+
+- `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
+- `1_Guides/API_Providers/koog-guide.md`: JetBrains' Kotlin/Java agent framework, repo `JetBrains/koog`, Apache-2.0.
+
+_Touched: `site/library/1_Guides/API_Providers/`, `site/api/prompt-index.json`_
 ## 2026-12-11 — Upstream check
 
 **Upstreams** (`docs/UPSTREAMS.md`)
