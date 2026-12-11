@@ -4,6 +4,13 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-10 — Library: new agents
+
+- `Quality/silent-failure-hunter`: `anthropics/claude-plugins-official` (Apache-2.0), error-handling auditor from the pr-review-toolkit plugin. Its description is single-quoted so strict YAML parsers accept it; the text is unchanged.
+- `AI_ML/Other/skill-reviewer`: `anthropics/claude-plugins-official` (Apache-2.0), reviews a skill's quality and trigger description.
+- `Development/Backend/graphql-architect`: `wshobson/agents` (MIT), GraphQL federation and schema design.
+
+_Touched: `site/library/2_Agents/`, `site/api/prompt-index.json`, `NOTICE`, `docs/CHANGELOG.md`_
 ## 2026-12-11 — Upstream check
 
 **Upstreams** (`docs/UPSTREAMS.md`)

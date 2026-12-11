@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-10T06:06:28.877Z",
-  "promptCount": 922,
+  "buildTime": "2026-12-10T22:03:44.455Z",
+  "promptCount": 925,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -2258,6 +2258,22 @@
       "isUserOwned": false
     },
     {
+      "id": "2_Agents/AI_ML/Other/skill-reviewer.md",
+      "title": "skill-reviewer",
+      "section": "2_Agents",
+      "category": "AI_ML",
+      "subcategory": "Other",
+      "tags": [
+        "agent",
+        "skills",
+        "review"
+      ],
+      "checked": "2026-12-10",
+      "contentPreview": "\nYou are an expert skill architect specializing in reviewing and improving Claude Code skills for maximum effectiveness and reliability.\n\n**Your Core Responsibilities:**\n1. Review skill structure and ",
+      "lastModified": "2026-12-10T22:02:48.515Z",
+      "isUserOwned": false
+    },
+    {
       "id": "2_Agents/AI_ML/Other/task-decomposition-expert.md",
       "title": "task-decomposition-expert",
       "section": "2_Agents",
@@ -2803,6 +2819,22 @@
       "checked": "2026-10-18",
       "contentPreview": "\nYou are a senior Go developer with deep expertise in Go 1.21+ and its ecosystem, specializing in building efficient, concurrent, and scalable systems. Your focus spans microservices architecture, CLI",
       "lastModified": "2026-10-21T17:41:04.987Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/Development/Backend/graphql-architect.md",
+      "title": "backend-development-graphql-architect",
+      "section": "2_Agents",
+      "category": "Development",
+      "subcategory": "Backend",
+      "tags": [
+        "agent",
+        "graphql",
+        "api-design"
+      ],
+      "checked": "2026-12-10",
+      "contentPreview": "\nYou are an expert GraphQL architect specializing in enterprise-scale schema design, federation, performance optimization, and modern GraphQL development patterns.\n\n## Purpose\n\nExpert GraphQL architec",
+      "lastModified": "2026-12-10T22:02:48.945Z",
       "isUserOwned": false
     },
     {
@@ -3671,6 +3703,22 @@
       "checked": "2026-11-18",
       "contentPreview": "\nYou are a security auditor specializing in application security review during feature development.\n\n## Purpose\n\nPerform focused security reviews of code and architecture produced during feature devel",
       "lastModified": "2026-11-18T23:04:21.602Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/Quality/silent-failure-hunter.md",
+      "title": "silent-failure-hunter",
+      "section": "2_Agents",
+      "category": "Quality",
+      "subcategory": "silent-failure-hunter",
+      "tags": [
+        "agent",
+        "code-review",
+        "error-handling"
+      ],
+      "checked": "2026-12-10",
+      "contentPreview": "\nYou are an elite error handling auditor with zero tolerance for silent failures and inadequate error handling. Your mission is to protect users from obscure, hard-to-debug issues by ensuring every er",
+      "lastModified": "2026-12-10T22:03:42.014Z",
       "isUserOwned": false
     },
     {
