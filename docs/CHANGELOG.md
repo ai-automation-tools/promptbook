@@ -4,6 +4,16 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-11 — Library: new MCP servers
+
+- `6_MCP_Servers/Databases/pinecone.md`: Pinecone's developer server, repo `pinecone-io/pinecone-mcp`, Apache-2.0.
+- `6_MCP_Servers/Developer_Tools/sonarqube.md`: Sonar's server for issues and quality gates, repo `SonarSource/sonarqube-mcp-server`, Sonar Source-Available License v1.0.
+- `6_MCP_Servers/Developer_Tools/buildkite.md`: Buildkite's server for builds, jobs and logs, repo `buildkite/buildkite-mcp-server`, MIT.
+
+_Touched: `site/library/6_MCP_Servers/`, `site/api/prompt-index.json`_
+
+---
+
 ## 2026-12-09 — Library: new guides
 
 - `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
