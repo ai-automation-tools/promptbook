@@ -288,7 +288,7 @@ Ctrl + T           # Expand/collapse reasoning display
 
 ---
 
-## 9. MCP (Mission Control Protocol) Integration
+## 9. MCP (Model Context Protocol) Integration
 
 Cursor supports MCP for connecting external tools and data sources.
 

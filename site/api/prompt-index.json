@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-10T17:31:52.616Z",
-  "promptCount": 924,
+  "buildTime": "2026-12-12T15:02:18.049Z",
+  "promptCount": 918,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -1491,21 +1491,6 @@
       "isUserOwned": false
     },
     {
-      "id": "1_Guides/IDE_Extensions/amazon-codewhisperer-guide.md",
-      "title": "💻 Amazon CodeWhisperer Guide",
-      "section": "1_Guides",
-      "category": "IDE_Extensions",
-      "subcategory": "amazon-codewhisperer-guide",
-      "tags": [
-        "agent-guides",
-        "ide-extensions",
-        "amazon"
-      ],
-      "contentPreview": "\n# Amazon CodeWhisperer Guide\n\n## Overview\nA comprehensive guide to leveraging Amazon CodeWhisperer in your IDE. Learn how to generate code from comments, scan for security vulnerabilities, and custom",
-      "lastModified": "2026-10-26T15:19:23.504Z",
-      "isUserOwned": false
-    },
-    {
       "id": "1_Guides/IDE_Extensions/amazon-q-guide.md",
       "title": "💻 Amazon Q Guide",
       "section": "1_Guides",
@@ -1517,8 +1502,9 @@
         "ide-extension",
         "aws"
       ],
+      "checked": "2026-12-12",
       "contentPreview": "\n# Amazon Q Guide\n\n## Overview\nAmazon Q Developer is an AI-powered assistant tailored for AWS environments and enterprise software development. This guide covers how to leverage Q for coding, AWS mana",
-      "lastModified": "2026-10-26T15:19:23.505Z",
+      "lastModified": "2026-12-12T15:02:03.358Z",
       "isUserOwned": false
     },
     {
@@ -1617,67 +1603,6 @@
       "isUserOwned": false
     },
     {
-      "id": "1_Guides/IDE_Extensions/continue_dev_vscode_guide.md",
-      "title": "💻 Continue.dev VSCode Extension",
-      "section": "1_Guides",
-      "category": "IDE_Extensions",
-      "subcategory": "continue_dev_vscode_guide",
-      "tags": [
-        "ide",
-        "continue",
-        "vscode"
-      ],
-      "contentPreview": "\n# Continue.dev VSCode Extension\n\n## Overview\nContinue is an open-source autopilot for VS Code and JetBrains. This guide focuses on setting it up for VS Code.\n\n## Agent Configuration\nConfigure your mo",
-      "lastModified": "2026-10-26T15:19:23.506Z",
-      "isUserOwned": false
-    },
-    {
-      "id": "1_Guides/IDE_Extensions/cursor-advanced-usage.md",
-      "title": "💻 Cursor Advanced Usage",
-      "section": "1_Guides",
-      "category": "IDE_Extensions",
-      "subcategory": "cursor-advanced-usage",
-      "tags": [
-        "agent-guides",
-        "cursor",
-        "ide"
-      ],
-      "contentPreview": "\n# Cursor Advanced Usage\n\nAn in-depth guide to maximizing productivity with the Cursor IDE.\n\n\n## Overview\nAn in-depth guide to maximizing productivity with the Cursor IDE.\n\n## Agent Configuration\n- **",
-      "lastModified": "2026-10-26T15:19:23.507Z",
-      "isUserOwned": false
-    },
-    {
-      "id": "1_Guides/IDE_Extensions/cursor-ide-guide.md",
-      "title": "📚 Cursor IDE Guide",
-      "section": "1_Guides",
-      "category": "IDE_Extensions",
-      "subcategory": "cursor-ide-guide",
-      "tags": [
-        "ide",
-        "cursor",
-        "setup"
-      ],
-      "contentPreview": "\n# Cursor IDE Guide\n\n## Overview\nOptimizing Cursor IDE for AI coding.\n\n## Setup Instructions\n1. Download Cursor.\n2. Log in.\n\n## Integration Points\n- Integrated terminal.\n\n## Example JSON Protocol\n```j",
-      "lastModified": "2026-10-26T15:19:23.508Z",
-      "isUserOwned": false
-    },
-    {
-      "id": "1_Guides/IDE_Extensions/cursor-setup-guide.md",
-      "title": "💻 Cursor IDE Setup Guide",
-      "section": "1_Guides",
-      "category": "IDE_Extensions",
-      "subcategory": "cursor-setup-guide",
-      "tags": [
-        "guide",
-        "cursor",
-        "ide",
-        "setup"
-      ],
-      "contentPreview": "\n# Cursor IDE Setup Guide\n\nA comprehensive guide for configuring and utilizing Cursor IDE for AI-assisted development.\n\n## Overview\nCursor is an AI-first IDE built on top of VS Code. This guide covers",
-      "lastModified": "2026-10-26T15:19:23.509Z",
-      "isUserOwned": false
-    },
-    {
       "id": "1_Guides/IDE_Extensions/cursor_ai_guide.md",
       "title": "💻 Cursor AI IDE Guide",
       "section": "1_Guides",
@@ -1692,22 +1617,7 @@
         "vscode"
       ],
       "contentPreview": "\n<!-- Last Updated: 2026-03-31 - Based on official Cursor documentation -->\n\n# Cursor AI IDE Agent Guide\n\nComprehensive reference for using Cursor AI IDE and its CLI for AI-assisted coding workflows.\n",
-      "lastModified": "2026-10-26T15:19:23.510Z",
-      "isUserOwned": false
-    },
-    {
-      "id": "1_Guides/IDE_Extensions/cursor_ide_guide.md",
-      "title": "💻 Cursor IDE Guide",
-      "section": "1_Guides",
-      "category": "IDE_Extensions",
-      "subcategory": "cursor_ide_guide",
-      "tags": [
-        "agent-guides",
-        "cursor",
-        "ide"
-      ],
-      "contentPreview": "\n# Cursor IDE Guide\n\n## Overview\nThis guide covers the configuration and usage of the Cursor IDE extension designed to assist with coding tasks, debugging, and project generation.\n\n## Agent Configurat",
-      "lastModified": "2026-10-26T15:19:23.511Z",
+      "lastModified": "2026-12-12T15:01:59.568Z",
       "isUserOwned": false
     },
     {
