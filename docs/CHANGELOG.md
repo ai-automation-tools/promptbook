@@ -4,6 +4,15 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-11 — Library: new MCP servers
+
+- `6_MCP_Servers/Databases/pinecone.md`: Pinecone's developer server, repo `pinecone-io/pinecone-mcp`, Apache-2.0.
+- `6_MCP_Servers/Developer_Tools/sonarqube.md`: Sonar's server for issues and quality gates, repo `SonarSource/sonarqube-mcp-server`, Sonar Source-Available License v1.0.
+- `6_MCP_Servers/Developer_Tools/buildkite.md`: Buildkite's server for builds, jobs and logs, repo `buildkite/buildkite-mcp-server`, MIT.
+
+_Touched: `site/library/6_MCP_Servers/`, `site/api/prompt-index.json`_
+
+---
 ## 2026-12-12 — Library refresh — guides
 
 - Merged into `IDE_Extensions/cursor_ai_guide.md` and deleted four generic stubs with nothing the guide lacked: `cursor-advanced-usage.md`, `cursor-ide-guide.md`, `cursor-setup-guide.md`, `cursor_ide_guide.md`. `cursor_ai_guide.md`: "MCP (Mission Control Protocol)" corrected to Model Context Protocol (the library's own MCP SDK guides). Cursor's docs page did not serve usable Cursor content this run, so no other Cursor claim was re-verified and no `checked:` was set.
