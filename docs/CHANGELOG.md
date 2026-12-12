@@ -4,6 +4,14 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-12 — Library refresh — guides
+
+- Merged into `IDE_Extensions/cursor_ai_guide.md` and deleted four generic stubs with nothing the guide lacked: `cursor-advanced-usage.md`, `cursor-ide-guide.md`, `cursor-setup-guide.md`, `cursor_ide_guide.md`. `cursor_ai_guide.md`: "MCP (Mission Control Protocol)" corrected to Model Context Protocol (the library's own MCP SDK guides). Cursor's docs page did not serve usable Cursor content this run, so no other Cursor claim was re-verified and no `checked:` was set.
+- Merged `IDE_Extensions/continue_dev_vscode_guide.md` into `continue_dev_guide.md` and deleted it (the fuller guide already covers VS Code install, `Cmd/Ctrl+I`, Ollama; the stub's `~/.continue/config.json` is the older format).
+- Merged `IDE_Extensions/amazon-codewhisperer-guide.md` into `amazon-q-guide.md` and deleted it. `amazon-q-guide.md` (`checked: 2026-12-12`): notes that the Amazon Q Developer CLI is now Kiro CLI, closed-source, with the open repo on critical security fixes only (README of `aws/amazon-q-developer-cli`; AWS Q Developer FAQ for Kiro).
+
+_Touched: `site/library/1_Guides/IDE_Extensions/`, `site/api/prompt-index.json`, `docs/CHANGELOG.md`_
+
 ## 2026-12-09 — Library: new guides
 
 - `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
