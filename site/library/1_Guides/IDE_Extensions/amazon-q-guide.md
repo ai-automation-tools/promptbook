@@ -4,12 +4,15 @@ tags: ["agent-guides", "amazon-q", "ide-extension", "aws"]
 category: "Agent_Guides"
 subcategory: "IDE_Extensions"
 repo: aws/amazon-q-developer-cli
+checked: 2026-12-12
 ---
 
 # Amazon Q Guide
 
 ## Overview
-Amazon Q Developer is an AI-powered assistant tailored for AWS environments and enterprise software development. This guide covers how to leverage Q for coding, AWS management, and security scanning.
+Amazon Q Developer is an AI-powered assistant tailored for AWS environments and enterprise software development. This guide covers how to leverage Q for coding, AWS management, and security scanning. Amazon CodeWhisperer (code suggestions from comments, security scans) is part of Amazon Q Developer, so its former stand-alone guide is folded in here.
+
+> **Note (checked 2026-12-12):** the open-source Amazon Q Developer CLI in `aws/amazon-q-developer-cli` is now offered as [Kiro CLI](https://kiro.dev/cli/), a closed-source product. The repo's README says it is no longer actively maintained and receives only critical security fixes.
 
 ## Agent Configuration
 
