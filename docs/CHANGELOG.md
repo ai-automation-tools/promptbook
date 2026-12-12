@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## Unreleased
+
+Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+
+---
+
 ## 2026-12-09 — Library: new guides
 
 - `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
