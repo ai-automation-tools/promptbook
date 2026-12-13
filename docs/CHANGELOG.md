@@ -4,6 +4,13 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-10 — Library: new agents
+
+- `Quality/silent-failure-hunter`: `anthropics/claude-plugins-official` (Apache-2.0), error-handling auditor from the pr-review-toolkit plugin. Its description is single-quoted so strict YAML parsers accept it; the text is unchanged.
+- `AI_ML/Other/skill-reviewer`: `anthropics/claude-plugins-official` (Apache-2.0), reviews a skill's quality and trigger description.
+- `Development/Backend/graphql-architect`: `wshobson/agents` (MIT), GraphQL federation and schema design.
+
+_Touched: `site/library/2_Agents/`, `site/api/prompt-index.json`, `NOTICE`, `docs/CHANGELOG.md`_
 ## 2026-12-12 — Diagram re-pinned
 
 - Weekly diagram check: the cited files changed only in dependency pins, the setup-node action and a footer Docs link, so no node, range or card changed. Library data-flow diagram re-pinned to current `main`.
