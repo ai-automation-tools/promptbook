@@ -7,6 +7,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-12 — Diagram re-pinned
+
+- Weekly diagram check: the cited files changed only in dependency pins, the setup-node action and a footer Docs link, so no node, range or card changed. Library data-flow diagram re-pinned to current `main`.
+
+_Touched: `docs/diagrams/`_
+
 ## 2026-12-11 — Library: new MCP servers
 
 - `6_MCP_Servers/Databases/pinecone.md`: Pinecone's developer server, repo `pinecone-io/pinecone-mcp`, Apache-2.0.

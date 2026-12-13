@@ -1,16 +1,16 @@
 {
-  "revision": "fa78e30f2f16fc0bbc80025b029760a8403bd543",
+  "revision": "3b8f6e30d9b4cd07c7eb441052cb2930fcda2d42",
   "files": {
-    ".github/workflows/upstream-drift.yml": "15d0d52932148bc76aaafa9f9af299d1be807ceb",
+    ".github/workflows/upstream-drift.yml": "65bd0735beb8bd44633491b7c915e81262a0438d",
     "scripts/resync-upstream.mjs": "863c07b75075c75ba5d3e703bed8dfb088579798",
     "site/api/index.ts": "85ab612e52e8b7a55bd9bb27b416a9f66dee247b",
     "site/api/skill-packs.ts": "4ef880866fed67679ef926e51ef3e92b8b7fbab4",
     "site/lib/library.ts": "7b313ef6af89390f8b8ef0a0d37eed51e2be29d9",
     "site/lib/my-library.ts": "12b74952266066e7ddb5b889d25d491ca99741ca",
     "site/mcp/server.ts": "81251c1e3b114eb9e6311384d98a58e1689109d4",
-    "site/package.json": "c319fb7207b7ba08ca55f7bec110d7155c011609",
+    "site/package.json": "c02d3457458d822e37a9962b88271d5aed02314b",
     "site/scripts/build-prompt-index.js": "e9870cce49e8ec692fcc4e357aa0968da24a50f9",
-    "site/src/App.tsx": "1c41d1914fe46ac5610afbf14b7c731a72c2eeb7",
+    "site/src/App.tsx": "ea6698a20a71ab1213183618effcef3d49cebc63",
     "site/src/hooks/usePromptPreviews.ts": "85ed02e46c488be21f5f376c22f72acc1ffeba3e"
   }
 }
