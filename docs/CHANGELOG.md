@@ -7,6 +7,13 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-11 — Library: new MCP servers
+
+- `6_MCP_Servers/Databases/pinecone.md`: Pinecone's developer server, repo `pinecone-io/pinecone-mcp`, Apache-2.0.
+- `6_MCP_Servers/Developer_Tools/sonarqube.md`: Sonar's server for issues and quality gates, repo `SonarSource/sonarqube-mcp-server`, Sonar Source-Available License v1.0.
+- `6_MCP_Servers/Developer_Tools/buildkite.md`: Buildkite's server for builds, jobs and logs, repo `buildkite/buildkite-mcp-server`, MIT.
+
+_Touched: `site/library/6_MCP_Servers/`, `site/api/prompt-index.json`_
 
 ---
 ## 2026-12-12 — Library refresh — guides
