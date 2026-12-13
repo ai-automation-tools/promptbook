@@ -11,6 +11,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 - `Development/Backend/graphql-architect`: `wshobson/agents` (MIT), GraphQL federation and schema design.
 
 _Touched: `site/library/2_Agents/`, `site/api/prompt-index.json`, `NOTICE`, `docs/CHANGELOG.md`_
+## 2026-12-12 — Diagram re-pinned
+
+- Weekly diagram check: the cited files changed only in dependency pins, the setup-node action and a footer Docs link, so no node, range or card changed. Library data-flow diagram re-pinned to current `main`.
+
+_Touched: `docs/diagrams/`_
+
 ## 2026-12-11 — Library: new MCP servers
 
 - `6_MCP_Servers/Databases/pinecone.md`: Pinecone's developer server, repo `pinecone-io/pinecone-mcp`, Apache-2.0.
