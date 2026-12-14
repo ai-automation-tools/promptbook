@@ -29,7 +29,7 @@ repository license.
 - anthropics/claude-cookbooks: MIT License, Copyright (c) 2023 Anthropic
   12 in site/library/4_Prompts/
 - anthropics/claude-plugins-official: Apache License, Version 2.0
-  11 in site/library/2_Agents/, 4 in site/library/4_Prompts/
+  13 in site/library/2_Agents/, 4 in site/library/4_Prompts/
 - anthropics/claude-quickstarts: MIT License, Copyright (c) 2023 Anthropic
   5 in site/library/4_Prompts/, 1 in site/library/5_System_Prompts/
 - danielmiessler/Fabric: MIT License, Copyright (c) 2012-2024 Scott Chacon and others
@@ -65,7 +65,7 @@ repository license.
 - VoltAgent/awesome-claude-code-subagents: MIT License, Copyright (c) 2025 VoltAgent
   46 in site/library/2_Agents/
 - wshobson/agents: MIT License, Copyright (c) 2024 Seth Hobson
-  15 in site/library/2_Agents/
+  16 in site/library/2_Agents/
 
 Skills: 29 from 29 repositories, each with its source's licence
 text beside its SKILL.md and named in its upstream: block.
