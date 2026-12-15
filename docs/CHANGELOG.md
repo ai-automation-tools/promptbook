@@ -7,6 +7,13 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-15 — Library: new skills
+
+- `Content/socratic-tutor`: `janestreet/agent_skills` (MIT), Jane Street's Socratic tutoring skill; a single skill, copied unchanged.
+- `Libraries/t3dotgg-tstack`: `t3dotgg/tstack` (MIT), Theo's daily PR-lifecycle skills for Claude Code and Codex; a library card.
+- `Libraries/heydamir-unslop`: `heydamir/unslop` (CC-BY-4.0), turns AI-looking UI into a designed interface; a library card.
+- `Libraries/erkamyaman-rust-anything`: `erkamyaman/rust-anything` (MIT), piece-by-piece rewrites into Rust checked against the original; a library card.
+
 ## 2026-12-14 — Library: new prompts
 
 - `MG_Styles_15/General/cel-animation-line-boil-film`, `collage-cutout-animation-film`, `shape-morph-film`, `aurora-glassmorphism-film`: `Vincentwei1021/mg-styles-15` (MIT), four more of its motion-design film prompts (05, 06, 08, 12). 18-hanazi and 19-paperclip are still uncopied.
