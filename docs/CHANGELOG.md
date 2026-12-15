@@ -4,6 +4,10 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-14 — Library: new prompts
+
+- `MG_Styles_15/General/cel-animation-line-boil-film`, `collage-cutout-animation-film`, `shape-morph-film`, `aurora-glassmorphism-film`: `Vincentwei1021/mg-styles-15` (MIT), four more of its motion-design film prompts (05, 06, 08, 12). 18-hanazi and 19-paperclip are still uncopied.
+
 ## 2026-12-10 — Library: new agents
 
 - `Quality/silent-failure-hunter`: `anthropics/claude-plugins-official` (Apache-2.0), error-handling auditor from the pr-review-toolkit plugin. Its description is single-quoted so strict YAML parsers accept it; the text is unchanged.
