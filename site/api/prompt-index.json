@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-12T17:45:42.452Z",
+  "buildTime": "2026-12-15T05:58:14.845Z",
   "promptCount": 924,
   "prompts": [
     {
@@ -3812,9 +3812,9 @@
         "business",
         "marketing"
       ],
-      "checked": "2026-11-16",
+      "checked": "2026-12-15",
       "contentPreview": "\n# Xquik X (Twitter) data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X Twitt",
-      "lastModified": "2026-11-18T16:31:36.802Z",
+      "lastModified": "2026-12-15T05:57:34.288Z",
       "isUserOwned": false
     },
     {
@@ -4020,9 +4020,9 @@
         "architecture",
         "svg"
       ],
-      "checked": "2026-12-08",
+      "checked": "2026-12-15",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-09T01:46:43.032Z",
+      "lastModified": "2026-12-15T05:57:35.239Z",
       "isUserOwned": false
     },
     {
