@@ -7,6 +7,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-16 — Library: new guides
+
+- `API_Providers/deepagents-guide`: `langchain-ai/deepagents` (MIT), LangChain's agent harness: `create_deep_agent`, backends, sub-agents, approval gates.
+- `CLI_Tools/deep-agents-code-guide`: `langchain-ai/deepagents` (MIT), the `dcode` terminal coding agent: models, approval modes, non-interactive use, config.
+- `API_Providers/agno-guide`: `agno-agi/agno` (Apache-2.0), agents, teams, the AgentOS runtime, human approval and the platform starter.
+
 ## 2026-12-15 — Library: new skills
 
 - `Content/socratic-tutor`: `janestreet/agent_skills` (MIT), Jane Street's Socratic tutoring skill; a single skill, copied unchanged.
