@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-12T17:43:16.773Z",
-  "promptCount": 921,
+  "buildTime": "2026-12-14T22:01:35.362Z",
+  "promptCount": 928,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -1504,7 +1504,7 @@
       ],
       "checked": "2026-12-12",
       "contentPreview": "\n# Amazon Q Guide\n\n## Overview\nAmazon Q Developer is an AI-powered assistant tailored for AWS environments and enterprise software development. This guide covers how to leverage Q for coding, AWS mana",
-      "lastModified": "2026-12-12T17:42:54.813Z",
+      "lastModified": "2026-12-12T17:45:21.514Z",
       "isUserOwned": false
     },
     {
@@ -1617,7 +1617,7 @@
         "vscode"
       ],
       "contentPreview": "\n<!-- Last Updated: 2026-03-31 - Based on official Cursor documentation -->\n\n# Cursor AI IDE Agent Guide\n\nComprehensive reference for using Cursor AI IDE and its CLI for AI-assisted coding workflows.\n",
-      "lastModified": "2026-12-12T17:42:54.813Z",
+      "lastModified": "2026-12-12T17:45:21.514Z",
       "isUserOwned": false
     },
     {
@@ -2209,6 +2209,22 @@
       "isUserOwned": false
     },
     {
+      "id": "2_Agents/AI_ML/Other/skill-reviewer.md",
+      "title": "skill-reviewer",
+      "section": "2_Agents",
+      "category": "AI_ML",
+      "subcategory": "Other",
+      "tags": [
+        "agent",
+        "skills",
+        "review"
+      ],
+      "checked": "2026-12-10",
+      "contentPreview": "\nYou are an expert skill architect specializing in reviewing and improving Claude Code skills for maximum effectiveness and reliability.\n\n**Your Core Responsibilities:**\n1. Review skill structure and ",
+      "lastModified": "2026-12-12T17:45:20.412Z",
+      "isUserOwned": false
+    },
+    {
       "id": "2_Agents/AI_ML/Other/task-decomposition-expert.md",
       "title": "task-decomposition-expert",
       "section": "2_Agents",
@@ -2754,6 +2770,22 @@
       "checked": "2026-10-18",
       "contentPreview": "\nYou are a senior Go developer with deep expertise in Go 1.21+ and its ecosystem, specializing in building efficient, concurrent, and scalable systems. Your focus spans microservices architecture, CLI",
       "lastModified": "2026-10-21T17:41:04.987Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/Development/Backend/graphql-architect.md",
+      "title": "backend-development-graphql-architect",
+      "section": "2_Agents",
+      "category": "Development",
+      "subcategory": "Backend",
+      "tags": [
+        "agent",
+        "graphql",
+        "api-design"
+      ],
+      "checked": "2026-12-10",
+      "contentPreview": "\nYou are an expert GraphQL architect specializing in enterprise-scale schema design, federation, performance optimization, and modern GraphQL development patterns.\n\n## Purpose\n\nExpert GraphQL architec",
+      "lastModified": "2026-12-12T17:45:20.412Z",
       "isUserOwned": false
     },
     {
@@ -3622,6 +3654,22 @@
       "checked": "2026-11-18",
       "contentPreview": "\nYou are a security auditor specializing in application security review during feature development.\n\n## Purpose\n\nPerform focused security reviews of code and architecture produced during feature devel",
       "lastModified": "2026-11-18T23:04:21.602Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/Quality/silent-failure-hunter.md",
+      "title": "silent-failure-hunter",
+      "section": "2_Agents",
+      "category": "Quality",
+      "subcategory": "silent-failure-hunter",
+      "tags": [
+        "agent",
+        "code-review",
+        "error-handling"
+      ],
+      "checked": "2026-12-10",
+      "contentPreview": "\nYou are an elite error handling auditor with zero tolerance for silent failures and inadequate error handling. Your mission is to protect users from obscure, hard-to-debug issues by ensuring every er",
+      "lastModified": "2026-12-12T17:45:20.413Z",
       "isUserOwned": false
     },
     {
@@ -13695,6 +13743,63 @@
       "isUserOwned": false
     },
     {
+      "id": "4_Prompts/MG_Styles_15/General/aurora-glassmorphism-film.md",
+      "title": "🔮 Aurora Glassmorphism Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "glassmorphism",
+        "gradient"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Aurora Glassmorphism Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of t",
+      "lastModified": "2026-12-14T22:01:25.468Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/cel-animation-line-boil-film.md",
+      "title": "🖍️ Cel Animation Line Boil Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "cel-animation",
+        "line-boil"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Cel Animation Line Boil Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form o",
+      "lastModified": "2026-12-14T22:01:25.468Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/collage-cutout-animation-film.md",
+      "title": "✂️ Collage Cutout Animation Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "collage",
+        "cutout"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Collage Cutout Animation Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form ",
+      "lastModified": "2026-12-14T22:01:25.468Z",
+      "isUserOwned": false
+    },
+    {
       "id": "4_Prompts/MG_Styles_15/General/cyberpunk-hud-fui-film.md",
       "title": "🛰️ Cyberpunk HUD (FUI) Film",
       "section": "4_Prompts",
@@ -13825,6 +13930,25 @@
       "checked": "2026-11-30",
       "contentPreview": "\n# Pixel Art 8-bit Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this s",
       "lastModified": "2026-11-30T22:01:59.455Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/shape-morph-film.md",
+      "title": "🔷 Shape Morph Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "morph",
+        "icons"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Shape Morph Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this style",
+      "lastModified": "2026-12-14T22:01:25.468Z",
       "isUserOwned": false
     },
     {
@@ -15739,7 +15863,7 @@
       ],
       "checked": "2026-12-11",
       "contentPreview": "\n# Pinecone MCP server\n\nPinecone's developer server for searching its docs and managing, upserting into and querying your indexes, so a coding agent can test retrieval while it builds.\n\n| | |\n|:---|:-",
-      "lastModified": "2026-12-12T17:42:53.812Z",
+      "lastModified": "2026-12-12T17:45:21.514Z",
       "isUserOwned": false
     },
     {
@@ -15830,7 +15954,7 @@
       ],
       "checked": "2026-12-11",
       "contentPreview": "\n# Buildkite MCP server\n\nBuildkite's server for pipelines, builds, jobs, logs and tests, so a coding agent can find why a build failed and retry it.\n\n| | |\n|:---|:---|\n| **Source** | [buildkite/buildk",
-      "lastModified": "2026-12-12T17:42:53.812Z",
+      "lastModified": "2026-12-12T17:45:21.514Z",
       "isUserOwned": false
     },
     {
@@ -16128,7 +16252,7 @@
       ],
       "checked": "2026-12-11",
       "contentPreview": "\n# SonarQube MCP server\n\nSonar's server that gives a coding agent your SonarQube issues, quality gates, coverage and code-snippet analysis, so it checks its own work against your rules.\n\n| | |\n|:---|:",
-      "lastModified": "2026-12-12T17:42:53.812Z",
+      "lastModified": "2026-12-12T17:45:21.514Z",
       "isUserOwned": false
     },
     {
