@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-14T22:01:35.362Z",
-  "promptCount": 928,
+  "buildTime": "2026-12-15T22:06:02.515Z",
+  "promptCount": 932,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -3905,6 +3905,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Content/socratic-tutor/SKILL.md",
+      "title": "socratic-tutor",
+      "section": "3_Skills",
+      "category": "Content",
+      "subcategory": "socratic-tutor",
+      "tags": [
+        "skill",
+        "content",
+        "education",
+        "tutoring"
+      ],
+      "checked": "2026-12-15",
+      "contentPreview": "\n# Socratic Tutor\n\nAct as a personal tutor that takes the user from their current level to genuine\nmastery of a topic using the maieutic (Socratic) method: teach primarily by asking\nquestions that for",
+      "lastModified": "2026-12-15T22:05:30.360Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Data/scholar-evaluation/SKILL.md",
       "title": "Scholar Evaluation",
       "section": "3_Skills",
@@ -4670,6 +4687,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Libraries/erkamyaman-rust-anything.md",
+      "title": "erkamyaman/rust-anything",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "erkamyaman-rust-anything",
+      "tags": [
+        "skill",
+        "skill-library",
+        "rust",
+        "migration",
+        "development"
+      ],
+      "contentPreview": "# erkamyaman/rust-anything\n\nRewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerSh",
+      "lastModified": "2026-12-15T22:03:50.974Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Libraries/expo-skills.md",
       "title": "expo/skills",
       "section": "3_Skills",
@@ -4834,6 +4868,22 @@
       ],
       "contentPreview": "# hashicorp/agent-skills\n\nA collection of Agent skills and Claude Code plugins for HashiCorp products.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/hash",
       "lastModified": "2026-11-18T23:07:28.097Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/heydamir-unslop.md",
+      "title": "heydamir/unslop",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "heydamir-unslop",
+      "tags": [
+        "skill",
+        "skill-library",
+        "design",
+        "ui"
+      ],
+      "contentPreview": "# heydamir/unslop\n\nA Claude skill that turns vibecoded, AI-looking UI into a designed interface\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/heydamir/un",
+      "lastModified": "2026-12-15T22:04:06.604Z",
       "isUserOwned": false
     },
     {
@@ -5419,6 +5469,22 @@
       ],
       "contentPreview": "# supabase/agent-skills\n\nAgent Skills to help developers using AI agents with Supabase\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/supabase/agent-skill",
       "lastModified": "2026-11-18T22:15:19.818Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/t3dotgg-tstack.md",
+      "title": "t3dotgg/tstack",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "t3dotgg-tstack",
+      "tags": [
+        "skill",
+        "skill-library",
+        "development",
+        "git"
+      ],
+      "contentPreview": "# t3dotgg/tstack\n\nThe agent skills I use every day. Works with Claude Code and Codex.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/t3dotgg/tstack). Prom",
+      "lastModified": "2026-12-15T22:05:02.156Z",
       "isUserOwned": false
     },
     {
