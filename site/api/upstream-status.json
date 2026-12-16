@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-07",
+  "checked": "2026-12-15",
   "items": {
     "2_Agents/AI_ML/AI_Engineering_SMEs/ai-engineer.md": {
       "verdict": "current",
@@ -183,6 +183,13 @@
       "branch": "main",
       "extra": 0
     },
+    "2_Agents/AI_ML/Other/skill-reviewer.md": {
+      "verdict": "current",
+      "repo": "anthropics/claude-plugins-official",
+      "path": "plugins/plugin-dev/agents/skill-reviewer.md",
+      "branch": "main",
+      "extra": 0
+    },
     "2_Agents/AI_ML/Other/task-decomposition-expert.md": {
       "verdict": "current",
       "repo": "davila7/claude-code-templates",
@@ -348,6 +355,13 @@
       "verdict": "current",
       "repo": "VoltAgent/awesome-claude-code-subagents",
       "path": "categories/02-language-specialists/golang-pro.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/Development/Backend/graphql-architect.md": {
+      "verdict": "current",
+      "repo": "wshobson/agents",
+      "path": "plugins/backend-development/agents/graphql-architect.md",
       "branch": "main",
       "extra": 0
     },
@@ -799,6 +813,13 @@
       "branch": "main",
       "extra": 0
     },
+    "2_Agents/Quality/silent-failure-hunter.md": {
+      "verdict": "current",
+      "repo": "anthropics/claude-plugins-official",
+      "path": "plugins/pr-review-toolkit/agents/silent-failure-hunter.md",
+      "branch": "main",
+      "extra": 0
+    },
     "2_Agents/Quality/team-debugger.md": {
       "verdict": "current",
       "repo": "wshobson/agents",
@@ -842,11 +863,11 @@
       "extra": 0
     },
     "3_Skills/AI_ML/find-skills/SKILL.md": {
-      "verdict": "current",
+      "verdict": "drifted",
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills/SKILL.md",
       "branch": "main",
-      "extra": 0
+      "extra": 0.12
     },
     "3_Skills/AI_ML/whisper/SKILL.md": {
       "verdict": "current",
@@ -870,11 +891,11 @@
       "extra": 0
     },
     "3_Skills/Content/General/humanizer/SKILL.md": {
-      "verdict": "drifted",
+      "verdict": "behind",
       "repo": "blader/humanizer",
       "path": "SKILL.md",
       "branch": "main",
-      "extra": 0.19
+      "extra": 0.71
     },
     "3_Skills/Content/General/i-have-adhd/SKILL.md": {
       "verdict": "current",
@@ -919,23 +940,30 @@
       "extra": 0
     },
     "3_Skills/Design/archify/SKILL.md": {
-      "verdict": "behind",
+      "verdict": "current",
       "repo": "tt-a1i/archify",
       "path": "archify/SKILL.md",
       "branch": "main",
-      "extra": 0.2
+      "extra": 0
     },
     "3_Skills/Design/diagram-design/SKILL.md": {
       "verdict": "drifted",
       "repo": "cathrynlavery/diagram-design",
       "path": "skills/diagram-design/SKILL.md",
       "branch": "main",
-      "extra": 0.11
+      "extra": 0.13
     },
     "3_Skills/Design/popular-web-designs/SKILL.md": {
       "verdict": "current",
       "repo": "ArgentAIOS/argentos-core",
       "path": "skills/hermes/creative/popular-web-designs/SKILL.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "3_Skills/Design/stack-diagram/SKILL.md": {
+      "verdict": "current",
+      "repo": "caru-ini/stack-diagram",
+      "path": "skills/stack-diagram/SKILL.md",
       "branch": "main",
       "extra": 0
     },
@@ -953,12 +981,19 @@
       "branch": "main",
       "extra": 0
     },
+    "3_Skills/Development/Engineering/fast-anything/SKILL.md": {
+      "verdict": "behind",
+      "repo": "EL4CTEO/fast-anything",
+      "path": "skills/fast-anything/SKILL.md",
+      "branch": "main",
+      "extra": 1
+    },
     "3_Skills/Development/Engineering/planning-with-files/SKILL.md": {
-      "verdict": "current",
+      "verdict": "behind",
       "repo": "OthmanAdi/planning-with-files",
       "path": "skills/planning-with-files/SKILL.md",
       "branch": "master",
-      "extra": 0
+      "extra": 0.99
     },
     "3_Skills/Development/Git/git-pushing/SKILL.md": {
       "verdict": "current",
