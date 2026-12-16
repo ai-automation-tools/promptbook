@@ -16,18 +16,12 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
+import { LICENSE_FILE, spdxOf } from "./licence.mjs";
 
 const WRITE = process.argv.includes("--write");
 const LIB = path.join(path.dirname(fileURLToPath(import.meta.url)), "..", "site", "library");
 /** The sections whose items are copied from elsewhere; guides and MCP cards are written here. */
 const COPIED = ["2_Agents", "3_Skills", "4_Prompts", "5_System_Prompts"];
-export const LICENSE_FILE = /^(LICENSE|COPYING)(\.(md|txt))?$/i;
-
-/** SPDX id from a licence text; NOASSERTION when it is not plain MIT or Apache-2.0. */
-const spdxOf = (text) =>
-  /^\s*MIT License\s*\n/.test(text) ? "MIT"
-  : /^\s*Apache License\s*\n\s*Version 2\.0/.test(text) ? "Apache-2.0"
-  : "NOASSERTION";
 
 const gh = (p) => JSON.parse(execFileSync("gh", ["api", p], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }));
 const isSkill = (p) => path.basename(p) === "SKILL.md";

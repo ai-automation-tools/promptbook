@@ -158,6 +158,8 @@ site/
                        promptbook-find-* jobs. docs/DISCOVERY.md, the ledger its --write filled,
                        closed 2026-11-18 apart from its `reject` rows),
                        vendor-skill-licenses.mjs (every copied item's `license:`, and a skill's LICENSE file, from gh),
+                       licence.mjs (LICENSE_FILE, spdxOf, relicensed: shared by that script, the drift check
+                       and the resync, which read an upstream skill folder's own LICENSE),
                        build-notice.mjs (NOTICE's list of sources, from those stamps; upstream.test.mjs checks it),
                        check-content.mjs (PB-06 content gate in CI: instruction overrides, invisible
                        Unicode, AI-addressed HTML comments, curl|sh; prints file:line, never the text;
