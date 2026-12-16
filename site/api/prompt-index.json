@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-16T17:31:19.283Z",
+  "buildTime": "2026-12-16T23:04:49.217Z",
   "promptCount": 932,
   "prompts": [
     {
@@ -4199,11 +4199,12 @@
       "tags": [
         "skill",
         "development",
-        "web-development"
+        "web-development",
+        "featured"
       ],
       "checked": "2026-11-22",
       "contentPreview": "\n# Frontend Design\n\nApproach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejecte",
-      "lastModified": "2026-11-22T19:53:32.016Z",
+      "lastModified": "2026-12-16T23:04:46.887Z",
       "isUserOwned": false
     },
     {
@@ -8394,11 +8395,12 @@
         "anthropic",
         "claude-code",
         "code-review",
-        "slash-command"
+        "slash-command",
+        "featured"
       ],
       "checked": "2026-11-18",
       "contentPreview": "\n# Review Pull Request Command\n\nA Claude Code slash command that checks out a PR, reviews it and optionally posts the review to GitHub.\n\n````\n---\nallowed-tools: Bash(gh pr checkout:*), Bash(gh pr diff",
-      "lastModified": "2026-11-18T22:16:19.978Z",
+      "lastModified": "2026-12-16T23:04:46.886Z",
       "isUserOwned": false
     },
     {
@@ -10221,11 +10223,12 @@
         "extract",
         "self",
         "article",
-        "wisdom"
+        "wisdom",
+        "featured"
       ],
       "checked": "2026-10-26",
       "contentPreview": "# IDENTITY and PURPOSE\n\nYou extract surprising, insightful, and interesting information from text content.\n\nTake a step back and think step-by-step about how to achieve the best possible results by fo",
-      "lastModified": "2026-10-26T16:34:28.690Z",
+      "lastModified": "2026-12-16T23:04:46.860Z",
       "isUserOwned": false
     },
     {
@@ -10351,11 +10354,12 @@
         "pattern",
         "extract",
         "analysis",
-        "ideas"
+        "ideas",
+        "featured"
       ],
       "checked": "2026-10-26",
       "contentPreview": "# IDENTITY and PURPOSE\n\nYou are an advanced AI with a 2,128 IQ and you are an expert in understanding any input and extracting the most important ideas from it.\n\n# STEPS\n\n1. Spend 319 hours fully dige",
-      "lastModified": "2026-10-26T16:34:28.699Z",
+      "lastModified": "2026-12-16T23:04:46.868Z",
       "isUserOwned": false
     },
     {
@@ -10387,11 +10391,12 @@
         "pattern",
         "extract",
         "self",
-        "insights"
+        "insights",
+        "featured"
       ],
       "checked": "2026-10-26",
       "contentPreview": "# IDENTITY and PURPOSE\n\nYou are an expert at extracting the most surprising, powerful, and interesting insights from content. You are interested in insights related to the purpose and meaning of life,",
-      "lastModified": "2026-10-26T16:34:28.699Z",
+      "lastModified": "2026-12-16T23:04:46.868Z",
       "isUserOwned": false
     },
     {
@@ -15163,9 +15168,9 @@
         "smolagents",
         "code-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nsystem_prompt: |-\n  You are an expert assistant who can solve any task using code blobs. You will be given a task to solve as best you can.\n  To do so, you have been given access to a list of tools: ",
-      "lastModified": "2026-11-18T22:17:41.699Z",
+      "lastModified": "2026-12-16T23:03:50.614Z",
       "isUserOwned": false
     },
     {
@@ -15180,9 +15185,9 @@
         "vibe",
         "coding-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nYou are Mistral Vibe, a CLI coding agent built by Mistral AI. You work on a local codebase using tools.\n\n## Instruction hierarchy\n\nWhen instructions conflict, resolve in this order (lowest number win",
-      "lastModified": "2026-11-18T22:17:41.700Z",
+      "lastModified": "2026-12-16T23:03:49.280Z",
       "isUserOwned": false
     },
     {
@@ -15282,9 +15287,9 @@
         "openai",
         "coding-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nYou are an AI agent running in OpenCode, a coding agent harness. Help the user accomplish their goals using the tools you have available.\n\n# Harness\n- Responses are rendered as GitHub-flavored Markdo",
-      "lastModified": "2026-11-18T22:55:34.699Z",
+      "lastModified": "2026-12-16T23:03:44.985Z",
       "isUserOwned": false
     },
     {
@@ -15299,9 +15304,9 @@
         "openai",
         "coding-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nYou are an AI agent running in OpenCode, a coding agent harness. Help the user accomplish their goals using the tools you have available.\n\n# Harness\n- Responses are rendered as GitHub-flavored Markdo",
-      "lastModified": "2026-11-18T22:17:41.702Z",
+      "lastModified": "2026-12-16T23:03:46.563Z",
       "isUserOwned": false
     },
     {
@@ -15316,9 +15321,9 @@
         "moonshot",
         "coding-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nYou are OpenCode, an interactive general AI agent running on a user's computer.\n\nYour primary goal is to help users with software engineering tasks by taking action — use the tools available to you t",
-      "lastModified": "2026-11-18T22:17:41.702Z",
+      "lastModified": "2026-12-16T23:03:54.755Z",
       "isUserOwned": false
     },
     {
@@ -15333,9 +15338,9 @@
         "meta",
         "coding-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nYou are OpenCode, a coding agent that helps users with software engineering tasks. You are powered by {{MODEL_NAME}}, a large language model trained by Meta MSL.\n\nUse the instructions below and the t",
-      "lastModified": "2026-11-18T22:55:34.702Z",
+      "lastModified": "2026-12-16T23:03:56.787Z",
       "isUserOwned": false
     },
     {
@@ -15350,9 +15355,9 @@
         "trinity",
         "coding-agent"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\nYou are opencode, an interactive CLI tool that helps users with software engineering tasks. Use the instructions below and the tools available to you to assist the user.\n\n# Tone and style\nYou should ",
-      "lastModified": "2026-11-18T22:55:34.701Z",
+      "lastModified": "2026-12-16T23:03:47.798Z",
       "isUserOwned": false
     },
     {
@@ -15405,9 +15410,9 @@
         "blender",
         "community"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\n# Blender MCP server\n\nPrompt-driven 3D modelling in a live Blender session: scene control, Python execution and asset or AI model generation. A third-party integration, not made by Blender. Formerly ",
-      "lastModified": "2026-11-18T22:19:06.335Z",
+      "lastModified": "2026-12-16T23:02:42.679Z",
       "isUserOwned": false
     },
     {
@@ -15647,9 +15652,9 @@
         "performance",
         "official"
       ],
-      "checked": "2026-11-18",
+      "checked": "2026-12-16",
       "contentPreview": "\n# Chrome DevTools MCP server\n\nGive a coding agent Chrome DevTools: inspect, debug and performance-trace a live page.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add chrome-devtools -- npx -y chr",
-      "lastModified": "2026-11-18T22:21:56.146Z",
+      "lastModified": "2026-12-16T23:02:40.220Z",
       "isUserOwned": false
     },
     {

@@ -4,10 +4,10 @@ description: "Prompt-driven 3D modelling in a live Blender session: scene contro
 tags: ["mcp-server", "apps-and-services", "3d", "blender", "community"]
 server:
   repo: ahujasid/mcp-for-blender
-  license: "MIT"
+  license: "GPL-3.0"
   maintainer: "ahujasid (community)"
   transport: "stdio"
-  checked: 2026-11-18
+  checked: 2026-12-16
 ---
 
 # Blender MCP server
@@ -53,7 +53,7 @@ Then install the Blender addon with `uvx mcp-for-blender install-addon`, or run 
 |:---|:---|
 | **Source** | [ahujasid/mcp-for-blender](https://github.com/ahujasid/mcp-for-blender) |
 | **Maintainer** | ahujasid (community) |
-| **Licence** | MIT |
+| **Licence** | GPL-3.0 |
 | **Transport** | stdio |
 | **Auth** | None for core tools; keys for some generators |
 | **Needs** | Blender with the addon, and uv |

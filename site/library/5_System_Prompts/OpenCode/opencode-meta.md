@@ -4,11 +4,12 @@ tags: ["system-prompt", "opencode", "meta", "coding-agent"]
 category: "LLM Instructions"
 subcategory: "OpenCode"
 upstream:
-  match: exact
+  match: similar
   repo: anomalyco/opencode
   path: packages/core/src/plugin/system-prompt/meta.txt
-  ref: 49cbcd8c0c31867d315b04f9951e0ef869e5e1bc
-  checked: 2026-11-18
+  ref: 2be552c4
+  checked: 2026-12-16
+  note: "Upstream split meta.txt into behaviour sections (and added meta-ember.txt); this is the full prompt as of the earlier capture."
   license: MIT
 ---
 
