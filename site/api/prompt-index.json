@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-15T05:58:14.845Z",
-  "promptCount": 924,
+  "buildTime": "2026-12-16T17:31:19.283Z",
+  "promptCount": 932,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -3814,7 +3814,7 @@
       ],
       "checked": "2026-12-15",
       "contentPreview": "\n# Xquik X (Twitter) data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X Twitt",
-      "lastModified": "2026-12-15T05:57:34.288Z",
+      "lastModified": "2026-12-16T17:30:40.750Z",
       "isUserOwned": false
     },
     {
@@ -3902,6 +3902,23 @@
       "checked": "2026-11-09",
       "contentPreview": "\n# Obsidian Flavored Markdown Skill\n\nThis skill enables Claude Code to create and edit valid Obsidian Flavored Markdown, including all Obsidian-specific syntax extensions.\n\n## Overview\n\nObsidian uses ",
       "lastModified": "2026-11-10T05:27:11.167Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Content/socratic-tutor/SKILL.md",
+      "title": "socratic-tutor",
+      "section": "3_Skills",
+      "category": "Content",
+      "subcategory": "socratic-tutor",
+      "tags": [
+        "skill",
+        "content",
+        "education",
+        "tutoring"
+      ],
+      "checked": "2026-12-15",
+      "contentPreview": "\n# Socratic Tutor\n\nAct as a personal tutor that takes the user from their current level to genuine\nmastery of a topic using the maieutic (Socratic) method: teach primarily by asking\nquestions that for",
+      "lastModified": "2026-12-16T17:30:42.111Z",
       "isUserOwned": false
     },
     {
@@ -4022,7 +4039,7 @@
       ],
       "checked": "2026-12-15",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-15T05:57:35.239Z",
+      "lastModified": "2026-12-16T17:30:40.753Z",
       "isUserOwned": false
     },
     {
@@ -4670,6 +4687,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Libraries/erkamyaman-rust-anything.md",
+      "title": "erkamyaman/rust-anything",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "erkamyaman-rust-anything",
+      "tags": [
+        "skill",
+        "skill-library",
+        "rust",
+        "migration",
+        "development"
+      ],
+      "contentPreview": "# erkamyaman/rust-anything\n\nRewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerSh",
+      "lastModified": "2026-12-16T17:30:42.111Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Libraries/expo-skills.md",
       "title": "expo/skills",
       "section": "3_Skills",
@@ -4834,6 +4868,22 @@
       ],
       "contentPreview": "# hashicorp/agent-skills\n\nA collection of Agent skills and Claude Code plugins for HashiCorp products.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/hash",
       "lastModified": "2026-11-18T23:07:28.097Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/heydamir-unslop.md",
+      "title": "heydamir/unslop",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "heydamir-unslop",
+      "tags": [
+        "skill",
+        "skill-library",
+        "design",
+        "ui"
+      ],
+      "contentPreview": "# heydamir/unslop\n\nA Claude skill that turns vibecoded, AI-looking UI into a designed interface\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/heydamir/un",
+      "lastModified": "2026-12-16T17:30:42.111Z",
       "isUserOwned": false
     },
     {
@@ -5419,6 +5469,22 @@
       ],
       "contentPreview": "# supabase/agent-skills\n\nAgent Skills to help developers using AI agents with Supabase\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/supabase/agent-skill",
       "lastModified": "2026-11-18T22:15:19.818Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/t3dotgg-tstack.md",
+      "title": "t3dotgg/tstack",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "t3dotgg-tstack",
+      "tags": [
+        "skill",
+        "skill-library",
+        "development",
+        "git"
+      ],
+      "contentPreview": "# t3dotgg/tstack\n\nThe agent skills I use every day. Works with Claude Code and Codex.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/t3dotgg/tstack). Prom",
+      "lastModified": "2026-12-16T17:30:42.111Z",
       "isUserOwned": false
     },
     {
@@ -13743,6 +13809,63 @@
       "isUserOwned": false
     },
     {
+      "id": "4_Prompts/MG_Styles_15/General/aurora-glassmorphism-film.md",
+      "title": "🔮 Aurora Glassmorphism Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "glassmorphism",
+        "gradient"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Aurora Glassmorphism Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of t",
+      "lastModified": "2026-12-16T17:30:42.118Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/cel-animation-line-boil-film.md",
+      "title": "🖍️ Cel Animation Line Boil Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "cel-animation",
+        "line-boil"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Cel Animation Line Boil Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form o",
+      "lastModified": "2026-12-16T17:30:42.118Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/collage-cutout-animation-film.md",
+      "title": "✂️ Collage Cutout Animation Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "collage",
+        "cutout"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Collage Cutout Animation Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form ",
+      "lastModified": "2026-12-16T17:30:42.118Z",
+      "isUserOwned": false
+    },
+    {
       "id": "4_Prompts/MG_Styles_15/General/cyberpunk-hud-fui-film.md",
       "title": "🛰️ Cyberpunk HUD (FUI) Film",
       "section": "4_Prompts",
@@ -13873,6 +13996,25 @@
       "checked": "2026-11-30",
       "contentPreview": "\n# Pixel Art 8-bit Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this s",
       "lastModified": "2026-11-30T22:01:59.455Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/shape-morph-film.md",
+      "title": "🔷 Shape Morph Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "morph",
+        "icons"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Shape Morph Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this style",
+      "lastModified": "2026-12-16T17:30:42.120Z",
       "isUserOwned": false
     },
     {

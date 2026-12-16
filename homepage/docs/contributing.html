@@ -329,6 +329,7 @@ more, fail it. Those are changes a person should read. Once someone has, they ad
 <li>Usage examples with real commands</li>
 <li>Configuration options</li>
 <li>Troubleshooting guide</li>
+<li>A repo that publishes many skills is one card, not copies of its skills: <code>3_Skills/Libraries/&lt;owner&gt;-&lt;repo&gt;.md</code> with <code>title</code> and <code>repo:</code> set to <code>owner/repo</code>, <code>description</code> set to the repo's GitHub description, and the tags <code>skill</code>, <code>skill-library</code> and the repo's topics. Write the frontmatter, then <code>cd site &amp;&amp; node scripts/refresh-library-cards.mjs --write</code> fills the body with a link to the repo and its whole README (relative links made absolute), and <code>npm run build:index</code>. Only a skill that stands alone is copied in as a <code>SKILL.md</code> folder</li>
 </ul>
 <h2 id="validation-checklist" tabindex="-1">Validation Checklist</h2>
 <p>Before submitting, verify:</p>

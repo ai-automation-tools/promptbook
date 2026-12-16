@@ -4,6 +4,32 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## Unreleased
+
+Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-15 — Library: new skills
+
+- `Content/socratic-tutor`: `janestreet/agent_skills` (MIT), Jane Street's Socratic tutoring skill; a single skill, copied unchanged.
+- `Libraries/t3dotgg-tstack`: `t3dotgg/tstack` (MIT), Theo's daily PR-lifecycle skills for Claude Code and Codex; a library card.
+- `Libraries/heydamir-unslop`: `heydamir/unslop` (CC-BY-4.0), turns AI-looking UI into a designed interface; a library card.
+- `Libraries/erkamyaman-rust-anything`: `erkamyaman/rust-anything` (MIT), piece-by-piece rewrites into Rust checked against the original; a library card.
+
+## 2026-12-12 — A skill folder's own licence is read before resync
+
+**Provenance scripts** (roadmap, Upkeep)
+- `check-upstream-drift.mjs` and `resync-upstream.mjs` used to skip the licence comparison when an upstream skill folder had its own `LICENSE`, on the assumption that the file still said what the copy was stamped with. That is how archify's MIT → Apache-2.0 change (upstream `9c306ee8`, 2026-10-25) showed up as plain `behind`, a lane a resync would have taken. Both now read that file. The drift check fetches it raw (no API quota) and reports `relicensed` with the file named (`stamped MIT, archify/LICENSE now Apache-2.0`). The resync reads it from the files it fetches and refuses before writing anything. A folder licence it can't fetch is an `error` row, not a pass.
+- New `scripts/licence.mjs` holds the shared rules: `LICENSE_FILE`, `spdxOf` and `relicensed`. `vendor-skill-licenses.mjs` uses them too. `spdxOf` now also names a one-line Apache header (`git-pushing`'s), "The MIT License (MIT)" and CC0. Any other text is `NOASSERTION`, which is never flagged.
+- `scripts/upstream.test.mjs` checks `spdxOf` and `relicensed`, including an MIT stamp against archify's Apache-2.0 `LICENSE`. It also checks that every skill's shipped `LICENSE` reads as the licence its `upstream.license` names.
+- Checked against the live upstreams, with archify's stamp temporarily set back to `MIT`: the full drift run (162 items, 52 repos) listed archify as `relicensed` and nothing else, and `resync-upstream.mjs --dry-run Design/archify` refused it. With the real Apache-2.0 stamp, the dry run goes through.
+
+_Touched: `scripts/licence.mjs`, `scripts/check-upstream-drift.mjs`, `scripts/resync-upstream.mjs`, `scripts/vendor-skill-licenses.mjs`, `scripts/upstream.test.mjs`, `docs/development/CODE-MAP.md`, `docs/ROADMAP.md`_
+
+---
+
+## 2026-12-14 — Library: new prompts
+
+- `MG_Styles_15/General/cel-animation-line-boil-film`, `collage-cutout-animation-film`, `shape-morph-film`, `aurora-glassmorphism-film`: `Vincentwei1021/mg-styles-15` (MIT), four more of its motion-design film prompts (05, 06, 08, 12). 18-hanazi and 19-paperclip are still uncopied.
+
 ## 2026-12-10 — Library: new agents
 
 - `Quality/silent-failure-hunter`: `anthropics/claude-plugins-official` (Apache-2.0), error-handling auditor from the pr-review-toolkit plugin. Its description is single-quoted so strict YAML parsers accept it; the text is unchanged.
