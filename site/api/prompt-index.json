@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-12T17:45:42.452Z",
-  "promptCount": 924,
+  "buildTime": "2026-12-14T22:01:35.362Z",
+  "promptCount": 928,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -13743,6 +13743,63 @@
       "isUserOwned": false
     },
     {
+      "id": "4_Prompts/MG_Styles_15/General/aurora-glassmorphism-film.md",
+      "title": "🔮 Aurora Glassmorphism Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "glassmorphism",
+        "gradient"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Aurora Glassmorphism Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of t",
+      "lastModified": "2026-12-14T22:01:25.468Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/cel-animation-line-boil-film.md",
+      "title": "🖍️ Cel Animation Line Boil Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "cel-animation",
+        "line-boil"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Cel Animation Line Boil Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form o",
+      "lastModified": "2026-12-14T22:01:25.468Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/collage-cutout-animation-film.md",
+      "title": "✂️ Collage Cutout Animation Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "collage",
+        "cutout"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Collage Cutout Animation Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form ",
+      "lastModified": "2026-12-14T22:01:25.468Z",
+      "isUserOwned": false
+    },
+    {
       "id": "4_Prompts/MG_Styles_15/General/cyberpunk-hud-fui-film.md",
       "title": "🛰️ Cyberpunk HUD (FUI) Film",
       "section": "4_Prompts",
@@ -13873,6 +13930,25 @@
       "checked": "2026-11-30",
       "contentPreview": "\n# Pixel Art 8-bit Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this s",
       "lastModified": "2026-11-30T22:01:59.455Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/MG_Styles_15/General/shape-morph-film.md",
+      "title": "🔷 Shape Morph Film",
+      "section": "4_Prompts",
+      "category": "MG_Styles_15",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "motion-design",
+        "claude",
+        "video",
+        "morph",
+        "icons"
+      ],
+      "checked": "2026-12-14",
+      "contentPreview": "\n# Shape Morph Film\n\n````text\nYou are the director, motion designer, engineer and sound designer of ONE 10-second motion-design film.\nThe goal is the most classic, yet most stunning form of this style",
+      "lastModified": "2026-12-14T22:01:25.468Z",
       "isUserOwned": false
     },
     {
