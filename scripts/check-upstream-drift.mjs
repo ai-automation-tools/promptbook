@@ -52,6 +52,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
+import { LICENSE_FILE, relicensed, spdxOf } from "./licence.mjs";
 
 const args = process.argv.slice(2);
 const OUT = args.includes("--out") ? args[args.indexOf("--out") + 1] : null;
@@ -165,13 +166,7 @@ for (const f of [...files, ...walk(path.join(LIB, "4_Prompts"), (n) => n.endsWit
   stampedLicences.set(u.repo, m);
 }
 
-/**
- * Upstream's licence no longer what this copy was stamped with: a person decides, and the weekly
- * resync (behind/drifted only) never touches it. NONE (licence removed) counts.
- * ponytail: compared only as SPDX ids; GitHub's NOASSERTION (a licence it can't name) is not flagged.
- */
-const relicensed = (stamped, now) =>
-  Boolean(stamped && now && stamped !== "NOASSERTION" && now !== "NOASSERTION" && stamped !== now);
+// `relicensed` (./licence.mjs): the weekly resync (behind/drifted only) never touches such an item.
 
 console.error(`attributed skills and agents to check: ${targets.length}`);
 console.error(`skipping ${skipped.unknown} unknown, ${skipped.ambiguous} ambiguous, ${skipped.fork} fork, ${skipped.none} unstamped`);
@@ -200,10 +195,13 @@ for (const repo of repos) {
     const data = await tr.json();
     const blobs = (data.tree || []).filter((x) => x.type === "blob").map((x) => x.path);
     const paths = blobs.filter((p) => /\.md$/i.test(p));
-    // Folders with their own licence file: a skill there is under that, not the repo's licence.
-    const licensedDirs = new Set(blobs.filter((p) => /^(LICENSE|COPYING)(\.(md|txt))?$/i.test(p.split("/").pop()))
-      .map((p) => p.split("/").slice(0, -1).join("/")));
-    trees.set(repo, { branch, paths, license, licensedDirs });
+    // Folders with their own licence file, by folder: a skill there is under that, not the repo's licence.
+    const licenceFiles = new Map();
+    for (const p of blobs.filter((b) => LICENSE_FILE.test(b.split("/").pop()))) {
+      const dir = p.split("/").slice(0, -1).join("/");
+      if (!licenceFiles.has(dir)) licenceFiles.set(dir, p);
+    }
+    trees.set(repo, { branch, paths, license, licenceFiles });
   } catch (e) {
     trees.set(repo, { error: String(e.message || e) });
   }
@@ -230,9 +228,20 @@ for (const t of targets) {
       || null;
   }
   if (!resolved) { rows.push({ ...t, verdict: "upstream-gone" }); continue; }
-  const ownLicence = isSkill(resolved) && tree.licensedDirs.has(resolved.split("/").slice(0, -1).join("/"));
-  if (!ownLicence && relicensed(t.u.license, tree.license)) {
-    rows.push({ ...t, resolved, verdict: "relicensed", detail: `stamped ${t.u.license}, upstream now ${tree.license}` });
+  // A skill folder's own licence file is read, since GitHub names only the repo root's: archify's
+  // folder went MIT -> Apache-2.0 (2026-10-25) and showed as plain `behind` while this was skipped.
+  const dir = resolved.split("/").slice(0, -1).join("/");
+  const ownFile = isSkill(resolved) && dir ? tree.licenceFiles.get(dir) : undefined;
+  let now = tree.license, licenceError;
+  if (ownFile) {
+    try {
+      const r = await fetch(`https://raw.githubusercontent.com/${t.u.repo}/${tree.branch}/${ownFile}`);
+      if (r.ok) now = spdxOf(await r.text()); else licenceError = `raw HTTP ${r.status}`;
+    } catch (e) { licenceError = String(e.message || e); }
+  }
+  if (licenceError) { rows.push({ ...t, resolved, verdict: "error", detail: `${ownFile}: ${licenceError}` }); continue; }
+  if (relicensed(t.u.license, now)) {
+    rows.push({ ...t, resolved, verdict: "relicensed", detail: `stamped ${t.u.license}, ${ownFile ?? "upstream"} now ${now}` });
     continue;
   }
 
