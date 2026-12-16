@@ -7,6 +7,20 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-16 — Monthly upkeep
+
+| File | Action | Reason / source |
+|:---|:---|:---|
+| `6_MCP_Servers/Apps_and_Services/blender.md` | fixed | Licence MIT → GPL-3.0 (GitHub and the repo's LICENSE, read this run); `checked` today |
+| `6_MCP_Servers/Browser_Automation/chrome-devtools.md` | fixed | Licence Apache-2.0 → BSD-3-Clause (GitHub, this run); `checked` today |
+| `5_System_Prompts/OpenCode/opencode-gpt.md`, `opencode-gpt-astra.md`, `opencode-trinity.md` | resynced verbatim | Same files still at `packages/core/src/plugin/system-prompt/`; drift report's `upstream-gone` was wrong. `ref` and `checked` updated |
+| `5_System_Prompts/Mistral/mistral-vibe-cli.md` | resynced verbatim | `vibe/core/prompts/cli.md` had changed (`error` in drift report) |
+| `5_System_Prompts/HuggingFace/smolagents-code-agent.md` | repointed | Body already identical to upstream; `ref` and `checked` updated |
+| `5_System_Prompts/OpenCode/opencode-kimi.md`, `opencode-meta.md` | repointed | Upstream cut `kimi.txt` to a one-paragraph note and split `meta.txt` into sections: `match: similar` with a note, body kept |
+| `4_Prompts/Fabric/Extract/extract-article-wisdom.md`, `extract-insights.md`, `extract-ideas.md`, `4_Prompts/Claude_Cookbooks/Commands/review-pr-command.md` | featured | Prompts section had 0 featured (floor 4) |
+| `3_Skills/Development/Web_Development/frontend-design/SKILL.md` | featured | Skills had 3 featured (floor 4) |
+| Skill Packs, tags | none | `build-skill-packs.mjs`: 0 fixed; `backfill-tags.mjs`: 0 untagged |
+
 ## 2026-12-15 — Library: new skills
 
 - `Content/socratic-tutor`: `janestreet/agent_skills` (MIT), Jane Street's Socratic tutoring skill; a single skill, copied unchanged.

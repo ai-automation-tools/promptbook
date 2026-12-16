@@ -4,11 +4,12 @@ tags: ["system-prompt", "opencode", "moonshot", "coding-agent"]
 category: "LLM Instructions"
 subcategory: "OpenCode"
 upstream:
-  match: exact
+  match: similar
   repo: anomalyco/opencode
   path: packages/core/src/plugin/system-prompt/kimi.txt
-  ref: 007afb1b0c8a36dff93d7945909d4e976545ba95
-  checked: 2026-11-18
+  ref: eee9fd7a
+  checked: 2026-12-16
+  note: "Upstream cut kimi.txt down to a one-paragraph subagent note (commit eee9fd7a); this is the full prompt as of the earlier capture."
   license: MIT
 ---
 

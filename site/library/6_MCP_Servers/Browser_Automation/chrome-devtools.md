@@ -4,10 +4,10 @@ description: "Give a coding agent Chrome DevTools: inspect, debug and performanc
 tags: ["mcp-server", "browser-automation", "browser", "debugging", "performance", "official"]
 server:
   repo: ChromeDevTools/chrome-devtools-mcp
-  license: "Apache-2.0"
+  license: "BSD-3-Clause"
   maintainer: "Chrome DevTools team (official)"
   transport: "stdio"
-  checked: 2026-11-18
+  checked: 2026-12-16
 ---
 
 # Chrome DevTools MCP server
@@ -54,7 +54,7 @@ It controls a Chrome instance, so anything open in that profile is visible to th
 |:---|:---|
 | **Source** | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) |
 | **Maintainer** | Chrome DevTools team (official) |
-| **Licence** | Apache-2.0 |
+| **Licence** | BSD-3-Clause |
 | **Transport** | stdio |
 | **Auth** | None |
 | **Needs** | Node.js LTS and Chrome |

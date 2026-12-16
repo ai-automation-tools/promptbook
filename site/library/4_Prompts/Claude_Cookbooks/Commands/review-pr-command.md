@@ -1,7 +1,7 @@
 ---
 title: "🔍 Review Pull Request Command"
 description: "A Claude Code slash command that checks out a PR, reviews it and optionally posts the review to GitHub."
-tags: ["anthropic","claude-code","code-review","slash-command"]
+tags: ["anthropic","claude-code","code-review","slash-command","featured"]
 category: "Claude_Cookbooks"
 subcategory: "Commands"
 upstream:
