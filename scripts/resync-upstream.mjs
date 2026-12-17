@@ -39,6 +39,7 @@
  */
 import fs from "node:fs";
 import path from "node:path";
+import { LICENSE_FILE, relicensed, spdxOf } from "./licence.mjs";
 
 const argv = process.argv.slice(2);
 const DRY = argv.includes("--dry-run");
@@ -138,14 +139,11 @@ const today = new Date().toISOString().slice(0, 10);
 
 /**
  * PB-17: never resync from an upstream whose licence is no longer the one the copy was stamped
- * with (check-upstream-drift.mjs reports it as `relicensed`). A skill folder with its own licence
- * file upstream is under that file, not the repo's. Same rule as the drift check: SPDX ids only.
+ * with (check-upstream-drift.mjs reports it as `relicensed`; same rule, ./licence.mjs). A skill
+ * folder with its own licence file upstream is under that file, not the repo's, so its text is
+ * read: archify's folder went MIT -> Apache-2.0 while its repo licence said nothing.
  */
-const relicensed = (u, t, upDir) => {
-  if (upDir !== undefined && t.blobs.some((p) => p.startsWith(upDir + "/") && /^(LICENSE|COPYING)(\.(md|txt))?$/i.test(p.slice(upDir.length + 1)))) return false;
-  return Boolean(u.license && u.license !== "NOASSERTION" && t.license !== "NOASSERTION" && u.license !== t.license);
-};
-const refuse = (rel, u, t) => console.error(`✗ ${rel}: ${u.repo} is now ${t.license}, this copy was stamped ${u.license}; not resynced (see the drift report)`);
+const refuse = (rel, u, now, where) => console.error(`✗ ${rel}: ${where} is now ${now}, this copy was stamped ${u.license}; not resynced (see the drift report)`);
 let failed = 0;
 
 for (const rel of skills) {
@@ -164,7 +162,7 @@ for (const rel of skills) {
       ? u.path
       : t.blobs.find((p) => /\.md$/i.test(p) && !/(^|\/)SKILL\.md$/i.test(p) && nameOf(p) === wanted);
     if (!up) { console.error(`✗ ${rel}: not found in ${u.repo}`); failed++; continue; }
-    if (relicensed(u, t)) { refuse(rel, u, t); failed++; continue; }
+    if (relicensed(u.license, t.license)) { refuse(rel, u, t.license, u.repo); failed++; continue; }
     const r = await fetch(`https://raw.githubusercontent.com/${t.repo}/${t.sha}/${up}`);
     if (!r.ok) { console.error(`✗ ${rel}: raw ${up}: HTTP ${r.status}`); failed++; continue; }
     const body = splitFrontmatter(await r.text()).body;
@@ -199,7 +197,6 @@ for (const rel of skills) {
   if (!upSkill) { console.error(`✗ ${rel}: not found in ${u.repo}`); failed++; continue; }
 
   const upDir = upSkill.slice(0, upSkill.lastIndexOf("/"));
-  if (relicensed(u, t, upDir)) { refuse(rel, u, t); failed++; continue; }
   const members = t.blobs.filter((p) => p.startsWith(upDir + "/"));
 
   const get = async (p) => {
@@ -212,6 +209,10 @@ for (const rel of skills) {
   try {
     files = await Promise.all(members.map(async (p) => ({ rel: p.slice(upDir.length + 1), buf: await get(p) })));
   } catch (e) { console.error(`✗ ${rel}: ${e.message}`); failed++; continue; }
+
+  const own = files.find((f) => LICENSE_FILE.test(f.rel)); // top level of the folder only
+  const now = own ? spdxOf(own.buf.toString("utf8")) : t.license;
+  if (relicensed(u.license, now)) { refuse(rel, u, now, own ? `${u.repo}/${upDir}/${own.rel}` : u.repo); failed++; continue; }
 
   const written = new Set();
   for (const f of files) {
@@ -233,7 +234,7 @@ for (const rel of skills) {
 
   // A LICENSE beside SKILL.md that upstream keeps at its repo root was vendored here on
   // purpose (vendor-skill-licenses.mjs); it is not stale.
-  const vendoredLicense = (p) => path.dirname(p) === localDir && /^(LICENSE|COPYING)(\.(md|txt))?$/i.test(path.basename(p));
+  const vendoredLicense = (p) => path.dirname(p) === localDir && LICENSE_FILE.test(path.basename(p));
   const extra = walk(localDir).filter((p) => !written.has(p) && !vendoredLicense(p));
   for (const p of extra) {
     const show = path.relative(SKILLS, p).split(path.sep).join("/");

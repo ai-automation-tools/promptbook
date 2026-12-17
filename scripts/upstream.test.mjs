@@ -328,4 +328,39 @@ assert.equal(readUpstream(stampUpstream(tagsLast, { ref: "newsha", checked: "202
   console.log("  NOTICE lists every copied item's source, with its licence");
 }
 
+// --- a skill folder's own licence is read, not assumed (archify went MIT -> Apache-2.0) ---
+// check-upstream-drift.mjs and resync-upstream.mjs read an upstream folder's LICENSE with
+// spdxOf and compare it to the stamp with relicensed; both skipped such folders before.
+{
+  const { LICENSE_FILE, spdxOf, relicensed } = await import("./licence.mjs");
+  const LIB = path.join(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, "$1")), "..", "site", "library");
+  const archify = fs.readFileSync(path.join(LIB, "3_Skills", "Design", "archify", "LICENSE"), "utf8");
+  assert.equal(spdxOf(archify), "Apache-2.0");
+  assert.equal(relicensed("MIT", spdxOf(archify)), true, "an MIT stamp on an Apache-2.0 folder is relicensed");
+  assert.equal(spdxOf("Apache License Version 2.0, January 2004\n"), "Apache-2.0", "one-line Apache header");
+  assert.equal(spdxOf("The MIT License (MIT)\r\n\r\nCopyright"), "MIT");
+  assert.equal(spdxOf("Copyright 2026 someone\nAll rights reserved."), "NOASSERTION");
+  assert.equal(relicensed("MIT", "NOASSERTION"), false, "a licence nobody can name is never flagged");
+  assert.equal(relicensed("MIT", "NONE"), true, "a removed licence is flagged");
+  assert.equal(relicensed("MIT", undefined), false);
+  // The same rule over what we ship: each skill's LICENSE reads as the licence its stamp names.
+  const mismatched = [];
+  const skills = (d, out = []) => {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      if (e.isDirectory()) skills(path.join(d, e.name), out);
+      else if (e.name === "SKILL.md") out.push(d);
+    }
+    return out;
+  };
+  for (const dir of skills(path.join(LIB, "3_Skills"))) {
+    const own = fs.readdirSync(dir).find((n) => LICENSE_FILE.test(n));
+    const stamped = readUpstream(splitFrontmatter(fs.readFileSync(path.join(dir, "SKILL.md"), "utf8")).fm)?.license;
+    if (!own) continue; // the provenance block above fails a skill without one
+    const now = spdxOf(fs.readFileSync(path.join(dir, own), "utf8"));
+    if (relicensed(stamped, now)) mismatched.push(`${path.relative(LIB, dir).split(path.sep).join("/")}: stamped ${stamped}, ${own} reads ${now}`);
+  }
+  assert.deepEqual(mismatched, [], "a skill's LICENSE file matches its upstream.license");
+  console.log("  folder licences are read (spdxOf) and compared with the stamp");
+}
+
 console.log("upstream: all checks passed");
