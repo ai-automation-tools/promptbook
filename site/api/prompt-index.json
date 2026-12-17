@@ -1,8 +1,28 @@
 {
   "version": 1,
-  "buildTime": "2026-12-16T17:31:19.283Z",
-  "promptCount": 932,
+  "buildTime": "2026-12-17T03:44:39.654Z",
+  "promptCount": 935,
   "prompts": [
+    {
+      "id": "1_Guides/API_Providers/agno-guide.md",
+      "title": "🤖 Agno Guide: Agents, Teams and the AgentOS Runtime (Python)",
+      "section": "1_Guides",
+      "category": "API_Providers",
+      "subcategory": "agno-guide",
+      "tags": [
+        "agent-guides",
+        "agno",
+        "agentos",
+        "agents",
+        "sdk",
+        "multi-agent",
+        "mcp"
+      ],
+      "checked": "2026-12-16",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-16 - Checked against the Agno README and docs.agno.com (SDK, runtime, human in the loop, coding agents) -->\n\n# Agno Guide\n\nAgno is a Python SDK for agents, teams and workfl",
+      "lastModified": "2026-12-17T03:44:22.156Z",
+      "isUserOwned": false
+    },
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
       "title": "💻 Anthropic API Guide",
@@ -138,6 +158,26 @@
       "checked": "2026-11-18",
       "contentPreview": "\n<!-- Last Updated: 2026-11-18 - Checked against docs.crewai.com and the crewAIInc/crewAI README -->\n\n# CrewAI Guide: Agents, Tasks, Crews and Flows\n\nCrewAI's README describes two building blocks: Cre",
       "lastModified": "2026-11-18T23:05:43.808Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "1_Guides/API_Providers/deepagents-guide.md",
+      "title": "🧠 Deep Agents Guide: LangChain's Batteries-Included Agent Harness (Python)",
+      "section": "1_Guides",
+      "category": "API_Providers",
+      "subcategory": "deepagents-guide",
+      "tags": [
+        "agent-guides",
+        "langchain",
+        "deepagents",
+        "harness",
+        "sdk",
+        "subagents",
+        "mcp"
+      ],
+      "checked": "2026-12-16",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-16 - Checked against the deepagents README and the LangChain Deep Agents docs (overview, customization, backends) -->\n\n# Deep Agents Guide\n\nDeep Agents is LangChain's open ",
+      "lastModified": "2026-12-17T03:44:22.163Z",
       "isUserOwned": false
     },
     {
@@ -702,6 +742,26 @@
       "checked": "2026-11-18",
       "contentPreview": "\n<!-- Last Updated: 2026-11-18 - Checked against the Crush README -->\n\n# Crush Guide\n\nCrush is Charm's terminal coding agent: a TUI you start in a project folder, pointed at the\nmodel provider of your",
       "lastModified": "2026-11-18T20:56:56.543Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "1_Guides/CLI_Tools/deep-agents-code-guide.md",
+      "title": "⌨️ Deep Agents Code Guide: LangChain's Terminal Coding Agent (dcode)",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "deep-agents-code-guide",
+      "tags": [
+        "agent-guides",
+        "langchain",
+        "deepagents",
+        "cli",
+        "terminal",
+        "coding-agent",
+        "mcp"
+      ],
+      "checked": "2026-12-16",
+      "contentPreview": "\n<!-- Last Updated: 2026-12-16 - Checked against the Deep Agents Code docs (overview, quickstart, command reference, approval modes, configuration) -->\n\n# Deep Agents Code Guide\n\nDeep Agents Code (`dc",
+      "lastModified": "2026-12-17T03:44:22.185Z",
       "isUserOwned": false
     },
     {
@@ -3814,7 +3874,7 @@
       ],
       "checked": "2026-12-15",
       "contentPreview": "\n# Xquik X (Twitter) data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X Twitt",
-      "lastModified": "2026-12-16T17:30:40.750Z",
+      "lastModified": "2026-12-17T03:44:24.153Z",
       "isUserOwned": false
     },
     {
@@ -4039,7 +4099,7 @@
       ],
       "checked": "2026-12-15",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-16T17:30:40.753Z",
+      "lastModified": "2026-12-17T03:44:24.161Z",
       "isUserOwned": false
     },
     {
