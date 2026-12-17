@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-16T17:31:19.283Z",
-  "promptCount": 932,
+  "buildTime": "2026-12-17T03:41:36.842Z",
+  "promptCount": 933,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/anthropic_api_guide.md",
@@ -4868,6 +4868,22 @@
       ],
       "contentPreview": "# hashicorp/agent-skills\n\nA collection of Agent skills and Claude Code plugins for HashiCorp products.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/hash",
       "lastModified": "2026-11-18T23:07:28.097Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/healthvietnam-healthvietnam-com.md",
+      "title": "healthvietnam/healthvietnam.com",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "healthvietnam-healthvietnam-com",
+      "tags": [
+        "skill",
+        "skill-library",
+        "health",
+        "mcp"
+      ],
+      "contentPreview": "# healthvietnam/healthvietnam.com\n\nFive installable Agent Skills (`SKILL.md`) for evidence-based medical Q&A, lab interpretation, WHO Asia-Pacific nutrition planning, maternal/sleep wellness, and 8-la",
+      "lastModified": "2026-12-17T03:41:11.409Z",
       "isUserOwned": false
     },
     {
