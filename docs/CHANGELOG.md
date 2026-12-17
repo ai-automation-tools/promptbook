@@ -7,6 +7,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-17 — Library: new agents
+
+- `AI_ML/Agent_SDK/agent-sdk-verifier-py`, `agent-sdk-verifier-ts`: `anthropics/claude-plugins-official` (Apache-2.0), checkers for Claude Agent SDK apps.
+- `AI_ML/Data_SMEs/vector-database-engineer`: `wshobson/agents` (MIT), vector DBs, embeddings and hybrid search for RAG.
+- `Quality/launch-readiness-auditor`: `VoltAgent/awesome-claude-code-subagents` (MIT), pre-launch bundle-secret, header, email-DNS and crawler audit.
+
 ## 2026-12-16 — Library: new guides
 
 - `API_Providers/deepagents-guide`: `langchain-ai/deepagents` (MIT), LangChain's agent harness: `create_deep_agent`, backends, sub-agents, approval gates.

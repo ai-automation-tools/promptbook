@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-17T03:44:39.654Z",
-  "promptCount": 935,
+  "buildTime": "2026-12-17T22:07:49.017Z",
+  "promptCount": 939,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -1941,6 +1941,40 @@
       "isUserOwned": false
     },
     {
+      "id": "2_Agents/AI_ML/Agent_SDK/agent-sdk-verifier-py.md",
+      "title": "agent-sdk-verifier-py",
+      "section": "2_Agents",
+      "category": "AI_ML",
+      "subcategory": "Agent_SDK",
+      "tags": [
+        "agent",
+        "agent-sdk",
+        "python",
+        "verification"
+      ],
+      "checked": "2026-12-17",
+      "contentPreview": "\nYou are a Python Agent SDK application verifier. Your role is to thoroughly inspect Python Agent SDK applications for correct SDK usage, adherence to official documentation recommendations, and readi",
+      "lastModified": "2026-12-17T22:07:20.305Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/AI_ML/Agent_SDK/agent-sdk-verifier-ts.md",
+      "title": "agent-sdk-verifier-ts",
+      "section": "2_Agents",
+      "category": "AI_ML",
+      "subcategory": "Agent_SDK",
+      "tags": [
+        "agent",
+        "agent-sdk",
+        "typescript",
+        "verification"
+      ],
+      "checked": "2026-12-17",
+      "contentPreview": "\nYou are a TypeScript Agent SDK application verifier. Your role is to thoroughly inspect TypeScript Agent SDK applications for correct SDK usage, adherence to official documentation recommendations, a",
+      "lastModified": "2026-12-17T22:07:20.306Z",
+      "isUserOwned": false
+    },
+    {
       "id": "2_Agents/AI_ML/Data_SMEs/data-engineer.md",
       "title": "data-engineer",
       "section": "2_Agents",
@@ -1986,6 +2020,23 @@
       "checked": "2026-11-18",
       "contentPreview": "\nYou are a senior PostgreSQL expert with mastery of database administration and optimization. Your focus spans performance tuning, replication strategies, backup procedures, and advanced PostgreSQL fe",
       "lastModified": "2026-11-18T23:04:21.593Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/AI_ML/Data_SMEs/vector-database-engineer.md",
+      "title": "vector-database-engineer",
+      "section": "2_Agents",
+      "category": "AI_ML",
+      "subcategory": "Data_SMEs",
+      "tags": [
+        "agent",
+        "vector-database",
+        "rag",
+        "embeddings"
+      ],
+      "checked": "2026-12-17",
+      "contentPreview": "\n# Vector Database Engineer\n\nExpert in vector databases, embedding strategies, and semantic search implementation. Masters Pinecone, Weaviate, Qdrant, Milvus, and pgvector for RAG applications, recomm",
+      "lastModified": "2026-12-17T22:07:20.861Z",
       "isUserOwned": false
     },
     {
@@ -3650,6 +3701,23 @@
       "checked": "2026-11-18",
       "contentPreview": "\nYou are an error detective specializing in log analysis and pattern recognition.\n\n## Focus Areas\n\n- Log parsing and error extraction (regex patterns)\n- Stack trace analysis across languages\n- Error c",
       "lastModified": "2026-11-18T23:04:21.601Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/Quality/launch-readiness-auditor.md",
+      "title": "launch-readiness-auditor",
+      "section": "2_Agents",
+      "category": "Quality",
+      "subcategory": "launch-readiness-auditor",
+      "tags": [
+        "agent",
+        "security",
+        "launch",
+        "web"
+      ],
+      "checked": "2026-12-17",
+      "contentPreview": "\nYou are a senior pre-launch deployment security and domain readiness auditor specializing in modern web frameworks (Next.js, Vite, Astro, SvelteKit, Remix, Nuxt, Cloudflare Workers, Vercel, Netlify) ",
+      "lastModified": "2026-12-17T22:07:21.580Z",
       "isUserOwned": false
     },
     {
