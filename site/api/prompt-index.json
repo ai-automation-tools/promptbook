@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-17T22:07:49.017Z",
-  "promptCount": 939,
+  "buildTime": "2026-12-18T22:03:30.864Z",
+  "promptCount": 942,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -15781,6 +15781,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Browser_Automation/opencode-browse.md",
+      "title": "🔌 OpenCode Browse",
+      "section": "6_MCP_Servers",
+      "category": "Browser_Automation",
+      "subcategory": "opencode-browse",
+      "tags": [
+        "mcp-server",
+        "browser-automation",
+        "opencode",
+        "browser",
+        "chromium-extension",
+        "official"
+      ],
+      "checked": "2026-12-18",
+      "contentPreview": "\n# OpenCode Browse MCP server\n\nLets an agent work in your real browser, with your tabs, logins and extensions, and hands a tab back to you for a login, 2FA prompt or payment.\n\n| | |\n|:---|:---|\n| **So",
+      "lastModified": "2026-12-18T22:02:14.962Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Browser_Automation/playwright.md",
       "title": "🔌 Playwright",
       "section": "6_MCP_Servers",
@@ -16339,6 +16358,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Developer_Tools/mobilebuildmcp.md",
+      "title": "🔌 MobileBuildMCP",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "mobilebuildmcp",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "ios",
+        "xcode",
+        "macos",
+        "official"
+      ],
+      "checked": "2026-12-18",
+      "contentPreview": "\n# MobileBuildMCP MCP server\n\nSentry's server (formerly XcodeBuildMCP) that lets an agent build, test, run and debug iOS and macOS apps with Xcode.\n\n| | |\n|:---|:---|\n| **Source** | [getsentry/MobileB",
+      "lastModified": "2026-12-18T22:02:20.483Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Developer_Tools/postman.md",
       "title": "🔌 Postman",
       "section": "6_MCP_Servers",
@@ -16391,6 +16429,25 @@
       "checked": "2026-10-21",
       "contentPreview": "\n# REA (reverse engineering) MCP server\n\nReverse-engineering tools for agents: web bundles, JavaScript apps, managed code and native binaries, with evidence attached to every finding.\n\n## Install\n\n**C",
       "lastModified": "2026-10-21T19:07:45.566Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Developer_Tools/sandbox-mcp.md",
+      "title": "🔌 sandbox-mcp (Windows Sandbox)",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "sandbox-mcp",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "windows",
+        "testing",
+        "sandbox",
+        "community"
+      ],
+      "checked": "2026-12-18",
+      "contentPreview": "\n# sandbox-mcp MCP server\n\nBoots a fresh, disposable Windows 11 machine through Windows Sandbox so an agent can deploy an app, drive its UI, collect evidence and throw the machine away.\n\n| | |\n|:---|:",
+      "lastModified": "2026-12-18T22:02:27.113Z",
       "isUserOwned": false
     },
     {
