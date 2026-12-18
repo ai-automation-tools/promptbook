@@ -11,8 +11,8 @@ themselves are installed from their sources, never vendored here.
 | Folder | Servers |
 |:---|:---|
 | `Reference/` | Filesystem, Fetch, Memory, Sequential Thinking, Git, Time (`modelcontextprotocol/servers`), Microsoft Learn |
-| `Browser_Automation/` | Playwright, Chrome DevTools |
-| `Developer_Tools/` | GitHub, Context7, MarkItDown, REA, Codebase Memory, Grafana, Serena, Context Mode, Framelink for Figma, Docker MCP Gateway, Azure DevOps, Postman, Mobile MCP, Sentry, Datadog, SonarQube, Buildkite, and this library's own server |
+| `Browser_Automation/` | Playwright, Chrome DevTools, OpenCode Browse |
+| `Developer_Tools/` | GitHub, Context7, MarkItDown, REA, Codebase Memory, Grafana, Serena, Context Mode, Framelink for Figma, Docker MCP Gateway, Azure DevOps, Postman, Mobile MCP, Sentry, Datadog, SonarQube, Buildkite, MobileBuildMCP, sandbox-mcp, and this library's own server |
 | `Cloud_Platforms/` | Supabase, Cloudflare, AWS, MongoDB, Neon, Terraform, Heroku, Azure, Kubernetes, Firebase |
 | `Databases/` | MCP Toolbox for Databases, ClickHouse, Qdrant, Redis, DuckDB and MotherDuck, Postgres MCP Pro, Pinecone |
 | `Web_and_Search/` | Exa, Tavily, Firecrawl, Apify, Perplexity, Brave Search |
