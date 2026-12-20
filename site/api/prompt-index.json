@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-17T22:07:49.017Z",
+  "buildTime": "2026-12-20T07:03:00.709Z",
   "promptCount": 939,
   "prompts": [
     {
@@ -4231,9 +4231,9 @@
         "performance",
         "profiling"
       ],
-      "checked": "2026-12-08",
-      "contentPreview": "\n# fast-anything\n\nThe `fast-anything` CLI measures, records, builds, checks and swaps. You write the Rust.\n(The same steps are MCP tools: `fast_scan`, `fast_port`, `fast_verify`, `fast_enable`, `fast_",
-      "lastModified": "2026-12-09T01:46:43.045Z",
+      "checked": "2026-12-20",
+      "contentPreview": "\n# Profile an application\n\nStart from the user's real command and project root. Run `fast_inspect` first to find configured workloads, package scripts, workspaces and inferred checks without executing",
+      "lastModified": "2026-12-20T07:02:31.209Z",
       "isUserOwned": false
     },
     {
@@ -4249,9 +4249,9 @@
         "agents",
         "workflow"
       ],
-      "checked": "2026-12-07",
-      "contentPreview": "\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## FIRST: Restore Project State\n\n**Before continuing**, resolve the plan this task owns:\n\n1. U",
-      "lastModified": "2026-12-09T01:43:02.120Z",
+      "checked": "2026-12-20",
+      "contentPreview": "\n# Planning with Files\n\nWork directly on simple requests. Give quick plans in chat unless the user wants one saved. For one saved outcome use `--quick` (PowerShell `-Quick`) with one phase and one che",
+      "lastModified": "2026-12-20T07:02:31.361Z",
       "isUserOwned": false
     },
     {
