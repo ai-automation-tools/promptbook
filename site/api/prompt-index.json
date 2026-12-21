@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-17T22:07:49.017Z",
+  "buildTime": "2026-12-21T18:29:35.309Z",
   "promptCount": 939,
   "prompts": [
     {
@@ -4165,9 +4165,9 @@
         "architecture",
         "svg"
       ],
-      "checked": "2026-12-15",
+      "checked": "2026-12-21",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-17T03:44:24.161Z",
+      "lastModified": "2026-12-21T18:28:32.976Z",
       "isUserOwned": false
     },
     {
