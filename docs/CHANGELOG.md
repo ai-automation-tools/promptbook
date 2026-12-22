@@ -6,6 +6,8 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ## Unreleased
 
+Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84)): two stray low surrogates in a prompt's Markdown could throw while the page rendered it.
+
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
