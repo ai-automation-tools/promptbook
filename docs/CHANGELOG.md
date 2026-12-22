@@ -9,6 +9,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-18 — Library: new MCP servers
+
+- `Browser_Automation/opencode-browse`: `anomalyco/browse` (MIT), agents in your real, signed-in browser.
+- `Developer_Tools/mobilebuildmcp`: `getsentry/MobileBuildMCP` (MIT), build, test and debug iOS and macOS apps with Xcode (formerly XcodeBuildMCP).
+- `Developer_Tools/sandbox-mcp`: `shanselman/sandbox-mcp` (MIT), disposable Windows 11 machines through Windows Sandbox.
+
 ## 2026-12-17 — Library: new agents
 
 - `AI_ML/Agent_SDK/agent-sdk-verifier-py`, `agent-sdk-verifier-ts`: `anthropics/claude-plugins-official` (Apache-2.0), checkers for Claude Agent SDK apps.
