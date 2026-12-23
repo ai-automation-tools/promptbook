@@ -11,6 +11,13 @@ Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-23 — Library: new guides
+
+- `CLI_Tools/grok-build-guide`: `xai-org/grok-build` (Apache-2.0), SpaceXAI's terminal agent: permissions, sandbox, headless runs, MCP, custom models.
+- `CLI_Tools/t3-code-guide`: `pingdotgg/t3code` (MIT), one interface for Claude Code, Codex and others, with remote access from a phone.
+- `CLI_Tools/orca-guide`: `stablyai/orca` (MIT), parallel agents in git worktrees: CLI, orchestration, scheduled automations.
+- `CLI_Tools/oh-my-pi-guide`: `can1357/oh-my-pi` (MIT), the `omp` fork of Pi: models, approval modes, headless runs, MCP.
+
 ## 2026-12-22 — Library: new skills
 
 - `Development/Engineering/rederive`: `EricJujianZou/rederive` (MIT), teaches a codebase by having you re-derive its design decisions; a single skill, copied unchanged.
