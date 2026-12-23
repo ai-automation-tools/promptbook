@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-17T22:07:49.017Z",
-  "promptCount": 939,
+  "buildTime": "2026-12-22T22:04:39.411Z",
+  "promptCount": 943,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -4255,6 +4255,24 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Development/Engineering/rederive/SKILL.md",
+      "title": "rederive",
+      "section": "3_Skills",
+      "category": "Development",
+      "subcategory": "Engineering",
+      "tags": [
+        "skill",
+        "development",
+        "learning",
+        "codebase",
+        "interview"
+      ],
+      "checked": "2026-12-22",
+      "contentPreview": "\n# Rederive\n\nThe user designs the system themselves from the bare problem and the basic facts of the platform, not from frameworks they have heard of. You pose problems and add constraints. Explaining",
+      "lastModified": "2026-12-22T22:04:20.560Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Development/Git/git-context-controller/SKILL.md",
       "title": "📋 gcc",
       "section": "3_Skills",
@@ -5048,6 +5066,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Libraries/ibelick-skills.md",
+      "title": "ibelick/skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "ibelick-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "design",
+        "ui",
+        "frontend"
+      ],
+      "contentPreview": "# ibelick/skills\n\nMaking things with agents.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/ibelick/skills). Promptbook keeps one card for it rather than ",
+      "lastModified": "2026-12-22T22:03:25.733Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Libraries/jadegate-jadegate.md",
       "title": "JadeGate/jadegate",
       "section": "3_Skills",
@@ -5107,6 +5142,23 @@
       ],
       "contentPreview": "# langchain-ai/langchain-skills\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/langchain-ai/langchain-",
       "lastModified": "2026-12-05T15:01:01.622Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/leonxlnx-cinetic.md",
+      "title": "Leonxlnx/cinetic",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "leonxlnx-cinetic",
+      "tags": [
+        "skill",
+        "skill-library",
+        "video",
+        "motion-design",
+        "remotion"
+      ],
+      "contentPreview": "# Leonxlnx/cinetic\n\nCinematic launch films and motion design from code, directed by your coding agent.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/Leon",
+      "lastModified": "2026-12-22T22:03:31.147Z",
       "isUserOwned": false
     },
     {
@@ -5211,6 +5263,23 @@
       ],
       "contentPreview": "# mongodb/agent-skills\n\nUse the official MongoDB Skills with your favorite coding agent to build faster.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/mo",
       "lastModified": "2026-11-18T23:07:28.098Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/morganlinton-beautifulrust.md",
+      "title": "morganlinton/BeautifulRust",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "morganlinton-beautifulrust",
+      "tags": [
+        "skill",
+        "skill-library",
+        "rust",
+        "code-review",
+        "clippy"
+      ],
+      "contentPreview": "# morganlinton/BeautifulRust\n\nAgent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini C",
+      "lastModified": "2026-12-22T22:03:38.735Z",
       "isUserOwned": false
     },
     {
