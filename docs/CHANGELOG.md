@@ -4,6 +4,13 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-24 — Library: new agents
+
+- `Development/session-historian`: `VoltAgent/awesome-claude-code-subagents` (MIT), recovers past decisions and fixes from git history and local transcripts.
+- `Product/aeo-visibility-auditor`: `VoltAgent/awesome-claude-code-subagents` (MIT), audits why AI answer engines don't cite a page.
+- `Development/mermaid-expert`: `wshobson/agents` (MIT), Mermaid flowcharts, sequences and ERDs.
+- `Design/design-system-architect`: `wshobson/agents` (MIT), design tokens and component libraries; new `Design/` folder.
+
 ## Unreleased
 
 Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84)): two stray low surrogates in a prompt's Markdown could throw while the page rendered it.
