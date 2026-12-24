@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-17T22:07:49.017Z",
-  "promptCount": 939,
+  "buildTime": "2026-12-23T22:05:30.546Z",
+  "promptCount": 947,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -837,6 +837,26 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/CLI_Tools/grok-build-guide.md",
+      "title": "🛰️ Grok Build Guide: SpaceXAI's Terminal Coding Agent",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "grok-build-guide",
+      "tags": [
+        "agent-guides",
+        "grok-build",
+        "xai",
+        "cli",
+        "coding-agent",
+        "sandbox",
+        "mcp"
+      ],
+      "checked": "2026-12-23",
+      "contentPreview": "\n# Grok Build Guide\n\nGrok Build (`grok`) is SpaceXAI's coding agent for the terminal: a full-screen TUI, a headless mode\nfor scripts and CI, and an Agent Client Protocol (ACP) mode for editors. This g",
+      "lastModified": "2026-12-23T22:05:28.503Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/CLI_Tools/hermes-agent-guide.md",
       "title": "☤ Hermes Agent Guide: Self-Improving Agent with a Messaging Gateway",
       "section": "1_Guides",
@@ -943,6 +963,26 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/CLI_Tools/oh-my-pi-guide.md",
+      "title": "🧩 oh-my-pi Guide: The Coding Agent With an IDE Wired In",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "oh-my-pi-guide",
+      "tags": [
+        "agent-guides",
+        "oh-my-pi",
+        "omp",
+        "cli",
+        "coding-agent",
+        "lsp",
+        "mcp"
+      ],
+      "checked": "2026-12-23",
+      "contentPreview": "\n# oh-my-pi Guide\n\noh-my-pi (`omp`) is a fork of [Pi](https://github.com/badlogic/pi-mono) that ships with language\nservers, a debugger, subagents, a reviewer model and MCP built in. This guide covers",
+      "lastModified": "2026-12-23T22:05:14.817Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/CLI_Tools/ohmyzsh-cli-guide.md",
       "title": "📚 Ohmyzsh CLI Guide",
       "section": "1_Guides",
@@ -1044,6 +1084,25 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/CLI_Tools/orca-guide.md",
+      "title": "🐋 Orca Guide: Run Parallel Coding Agents in Worktrees",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "orca-guide",
+      "tags": [
+        "agent-guides",
+        "orca",
+        "orchestration",
+        "worktrees",
+        "multi-agent",
+        "cli"
+      ],
+      "checked": "2026-12-23",
+      "contentPreview": "\n# Orca Guide\n\nOrca is an MIT-licensed desktop app (macOS, Windows, Linux, with iOS and Android companions) that\nruns any CLI coding agent, each task in its own git worktree. This guide covers install",
+      "lastModified": "2026-12-23T22:05:06.252Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/CLI_Tools/pi-guide.md",
       "title": "🥧 Pi Coding Agent Guide",
       "section": "1_Guides",
@@ -1093,6 +1152,25 @@
       ],
       "contentPreview": "\n<!-- Last Updated: 2026-04-18 - Synced with upstream documentation -->\n\n# SWE-agent CLI Guide\n\n## Overview\nSWE-agent turns language models into software engineering agents. Upstream now recommends mi",
       "lastModified": "2026-11-21T18:03:33.101Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "1_Guides/CLI_Tools/t3-code-guide.md",
+      "title": "🕹️ T3 Code Guide: Drive Claude Code, Codex and More From Any Device",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "t3-code-guide",
+      "tags": [
+        "agent-guides",
+        "t3-code",
+        "orchestration",
+        "coding-agent",
+        "remote-access",
+        "mobile"
+      ],
+      "checked": "2026-12-23",
+      "contentPreview": "\n# T3 Code Guide\n\nT3 Code is an open-source control plane for coding agents. It runs the agents already installed and\nsigned in on your machine (Claude Code, Codex, OpenCode, Grok Build, Antigravity, ",
+      "lastModified": "2026-12-23T22:04:58.455Z",
       "isUserOwned": false
     },
     {
@@ -4255,6 +4333,24 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Development/Engineering/rederive/SKILL.md",
+      "title": "rederive",
+      "section": "3_Skills",
+      "category": "Development",
+      "subcategory": "Engineering",
+      "tags": [
+        "skill",
+        "development",
+        "learning",
+        "codebase",
+        "interview"
+      ],
+      "checked": "2026-12-22",
+      "contentPreview": "\n# Rederive\n\nThe user designs the system themselves from the bare problem and the basic facts of the platform, not from frameworks they have heard of. You pose problems and add constraints. Explaining",
+      "lastModified": "2026-12-22T22:04:20.560Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Development/Git/git-context-controller/SKILL.md",
       "title": "📋 gcc",
       "section": "3_Skills",
@@ -5048,6 +5144,23 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Libraries/ibelick-skills.md",
+      "title": "ibelick/skills",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "ibelick-skills",
+      "tags": [
+        "skill",
+        "skill-library",
+        "design",
+        "ui",
+        "frontend"
+      ],
+      "contentPreview": "# ibelick/skills\n\nMaking things with agents.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/ibelick/skills). Promptbook keeps one card for it rather than ",
+      "lastModified": "2026-12-22T22:03:25.733Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Libraries/jadegate-jadegate.md",
       "title": "JadeGate/jadegate",
       "section": "3_Skills",
@@ -5107,6 +5220,23 @@
       ],
       "contentPreview": "# langchain-ai/langchain-skills\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/langchain-ai/langchain-",
       "lastModified": "2026-12-05T15:01:01.622Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/leonxlnx-cinetic.md",
+      "title": "Leonxlnx/cinetic",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "leonxlnx-cinetic",
+      "tags": [
+        "skill",
+        "skill-library",
+        "video",
+        "motion-design",
+        "remotion"
+      ],
+      "contentPreview": "# Leonxlnx/cinetic\n\nCinematic launch films and motion design from code, directed by your coding agent.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/Leon",
+      "lastModified": "2026-12-22T22:03:31.147Z",
       "isUserOwned": false
     },
     {
@@ -5211,6 +5341,23 @@
       ],
       "contentPreview": "# mongodb/agent-skills\n\nUse the official MongoDB Skills with your favorite coding agent to build faster.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/mo",
       "lastModified": "2026-11-18T23:07:28.098Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/morganlinton-beautifulrust.md",
+      "title": "morganlinton/BeautifulRust",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "morganlinton-beautifulrust",
+      "tags": [
+        "skill",
+        "skill-library",
+        "rust",
+        "code-review",
+        "clippy"
+      ],
+      "contentPreview": "# morganlinton/BeautifulRust\n\nAgent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini C",
+      "lastModified": "2026-12-22T22:03:38.735Z",
       "isUserOwned": false
     },
     {
