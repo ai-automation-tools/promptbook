@@ -12,25 +12,26 @@ is not an installable agent belongs in `4_Prompts`.
 
 | Folder | Files | What |
 |:---|---:|:---|
-| `Development/Backend/` | 50 | Language and framework specialists, backend architecture |
-| `Development/` | 9 | Refactoring, code exploration and architecture, git workflow, planning, docs-drift edits |
+| `Development/Backend/` | 51 | Language and framework specialists, backend architecture |
+| `Development/` | 11 | Refactoring, code exploration and architecture, git workflow, planning, docs-drift edits, session history, Mermaid diagrams |
 | `DevOps/` | 10 | Kubernetes, Terraform, Docker, CI, observability, incident response, SRE, platform, chaos, monorepos |
-| `Quality/` | 15 | Test, QA, accessibility, security and threat modeling, debugging, performance and code-review analysers |
+| `Quality/` | 16 | Test, QA, accessibility, security and threat modeling, debugging, performance and code-review analysers |
 | `Modernization/` | 2 | Legacy-code analysis and business-rule extraction |
-| `Product/` | 2 | Product management and UX research |
+| `Product/` | 3 | Product management, UX research and AI-search (AEO) visibility audits |
+| `Design/` | 1 | Design systems and design tokens |
 | `Research/` | 2 | Market research and technical (code and docs) research |
 | `AI_ML/MCP/` | 8 | MCP server builders and reviewers |
 | `AI_ML/Agent_SDK/` | 2 | Verifiers for Claude Agent SDK apps (Python, TypeScript) |
-| `AI_ML/Other/` | 10 | ADRs, model evaluation, agent and plugin authoring, assorted AI engineering |
+| `AI_ML/Other/` | 11 | ADRs, model evaluation, agent and plugin authoring, assorted AI engineering |
 | `AI_ML/AI_Engineering_SMEs/` | 6 | AI engineering specialists |
 | `AI_ML/Data_SMEs/`, `Power-BI/`, `Prompting/` | 8 | Data, PostgreSQL, BI and prompt engineering |
-| **Total** | **124** | |
+| **Total** | **131** | |
 
 ## Provenance
 
 Every file carries an `upstream:` block (`scripts/attribute-upstream.mjs --agents`); nearly all are
 `exact` copies, a few `similar`, and a few `unknown` (our own). Sources:
-`VoltAgent/awesome-claude-code-subagents` (47), `wshobson/agents` (17),
+`VoltAgent/awesome-claude-code-subagents` (49), `wshobson/agents` (19),
 `anthropics/claude-plugins-official` (15), `davila7/claude-code-templates` (22),
 `github/awesome-copilot` (17), `affaan-m/ECC` (4), `0xfurai/claude-code-subagents` (3), `davepoon/buildwithclaude` (2). The
 Monday drift check compares the `exact` and `similar` ones with their upstream and the Saturday
