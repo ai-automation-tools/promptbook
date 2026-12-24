@@ -67,7 +67,7 @@ repository license.
 - wshobson/agents: MIT License, Copyright (c) 2024 Seth Hobson
   17 in site/library/2_Agents/
 
-Skills: 30 from 30 repositories, each with its source's licence
+Skills: 31 from 31 repositories, each with its source's licence
 text beside its SKILL.md and named in its upstream: block.
 System prompts quoted from the vendor's own page: 28, licence NOASSERTION
 (no licence is claimed for them; each names the page it was retrieved from).
