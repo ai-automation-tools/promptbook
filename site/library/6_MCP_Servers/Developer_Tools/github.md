@@ -7,7 +7,7 @@ server:
   license: "MIT"
   maintainer: "GitHub (official)"
   transport: "HTTP (remote), stdio (Docker)"
-  checked: 2026-10-21
+  checked: 2026-12-27
 ---
 
 # GitHub MCP server
@@ -55,4 +55,4 @@ Give the token the narrowest scopes the work needs, and keep it in a `.env` file
 | **Auth** | OAuth on the remote server, or a personal access token |
 | **Needs** | Docker for the local server; nothing for the remote one |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-27. The Monthly Upkeep re-checks every card._

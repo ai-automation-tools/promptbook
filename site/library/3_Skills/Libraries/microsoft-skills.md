@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-28:*
 
 # Agent Skills
 
@@ -564,9 +564,7 @@ AGENTS.md                # Agent configuration template
 ├── workflows/           # GitHub Actions (daily doc updates)
 └── copilot-instructions.md
 
-docs/                    # Generated llms.txt files (daily workflow) - GitHub Pages hosted
-├── llms.txt             # Links + summaries
-└── llms-full.txt        # Full content
+docs/                    # Built site published to GitHub Pages
 
 skills/                  # Symlinks for backward compatibility
 ├── python/              # -> ../.github/skills/*-py

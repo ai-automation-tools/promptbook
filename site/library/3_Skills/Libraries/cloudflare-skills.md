@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Cloudflare Skills
 
@@ -102,8 +102,8 @@ Skills are contextual and auto-loaded based on your conversation. When a request
 | sandbox-next | Sandbox on `@cloudflare/sandbox@next` (1.0 preview); recommended for new projects |
 | sandbox-stable | Sandbox on the current stable `@cloudflare/sandbox` package |
 | sandbox-migrate-to-next | Port a stable Sandbox app to `@cloudflare/sandbox@next` |
-| cf-cli | Finding and running Cloudflare CLI (`cf`) commands, and choosing between `cf` and Wrangler |
-| wrangler | Deploying and managing Workers, KV, R2, D1, Vectorize, Queues, Workflows |
+| cf-cli | Cloudflare CLI (`cf`) 1.0 — recommended default CLI for all new and existing Cloudflare projects, including migrating from Wrangler |
+| wrangler | Deploying and managing unmigrated Wrangler projects (`wrangler.jsonc` / `wrangler.toml`) across Workers, KV, R2, D1, Vectorize, Queues, and Workflows |
 | cloudflare-app-bootstrap | Getting a new or checked-out app to a working local request: bindings, secrets, initial data, and verification |
 | workers-best-practices | Writing, reviewing, or configuring production Workers |
 | workers-development | Local development and debugging with Local Explorer: binding data, traces, and logs; routes deployed-Worker debugging to observability |
@@ -114,6 +114,7 @@ Skills are contextual and auto-loaded based on your conversation. When a request
 | cloudflare-one | Designing, configuring, troubleshooting, or reviewing [Cloudflare One](https://developers.cloudflare.com/cloudflare-one/) deployments across Access, Gateway, WARP, Tunnel, Magic WAN, DLP, CASB, posture, and identity, including service-token access for agents and other non-browser clients |
 | cloudflare-one-migrations | Migration assessments, policy mapping, rollout plans, and gap analysis for Zscaler, Palo Alto, legacy VPN/SWG, and SASE migrations to Cloudflare One |
 | gateway-workers | Writing and reviewing Workers invoked by the Forward action in Gateway HTTP policies |
+| programmable-flow-protection | Writing, verifying, testing, and deploying Programmable Flow Protection programs that filter UDP traffic for Magic Transit |
 
 ## MCP Servers
 

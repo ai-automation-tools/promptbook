@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 <p align="center">
   <a href="https://clerk.com?utm_source=github&utm_medium=clerk_skills" target="_blank" rel="noopener noreferrer">
@@ -134,7 +134,8 @@ For product analytics, the MCP server sends Clerk an event for each tool call. I
 | Skill | Purpose | When to Use |
 |-------|---------|-------------|
 | `/clerk` | **Router** - Routes to the right skill | Always start here |
-| `clerk-cli` | Clerk CLI operations | Users, orgs, apps, env keys, logs, deploy checks |
+| `clerk-cli` | Clerk CLI operations | Users, orgs, apps, env keys, logs, deploy checks, your own MCP server |
+| `clerk-mcp-server` | Protect and instrument an MCP server | `@clerk/mcp-tools`, OAuth metadata, MCP analytics |
 | `clerk-setup` | Add Clerk to any framework | New projects, framework setup |
 | `clerk-migrate` | Migrate users into Clerk | Importing users from another auth provider, dev → prod |
 | `clerk-custom-ui` | Custom sign-in/up and appearance | Building custom forms, styling |
@@ -190,6 +191,7 @@ for how temporary keys and later account claiming work.
 | "List Clerk users" | `clerk-cli` |
 | "Why did this user's sign-in fail?" | `clerk-cli` |
 | "Add Clerk auth to my Next.js app" | `clerk-setup` |
+| "Protect my MCP server with Clerk" | `clerk-mcp-server` |
 | "Migrate my users from Auth0 to Clerk" | `clerk-migrate` |
 | "Use Server Actions with Clerk" | `clerk-nextjs-patterns` |
 | "Add Clerk to my Vue app" | `clerk-vue-patterns` |

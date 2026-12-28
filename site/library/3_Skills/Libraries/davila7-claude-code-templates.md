@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 <p align="center">
   <a href="https://www.aitmpl.com">
@@ -73,19 +73,23 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
   <a href="https://github.com/davila7/claude-code-templates/blob/main/CHANGELOG.md">Changelog</a>
 </p>
 
+<p align="center">
+  <b>English</b> &nbsp;·&nbsp; <a href="https://github.com/davila7/claude-code-templates/blob/main/README.zh.md">简体中文</a>
+</p>
+
 <p align="center"><sub>SPONSORED BY</sub></p>
 
 <p align="center">
-  <a href="https://proxy-seller.com/?partner=DKN86HR5VI69P">
-    <img src="https://raw.githubusercontent.com/davila7/claude-code-templates/main/docs/sponsors/proxyseller.png" alt="Proxy-Seller" width="280" />
+  <a href="https://www.rapidproxy.io/?ref=claude">
+    <img src="https://raw.githubusercontent.com/davila7/claude-code-templates/main/docs/sponsors/rapidproxy.png" alt="RapidProxy" width="280" />
   </a>
 </p>
 
 <p align="center">
-  <b>Proxy-Seller proudly supports this project.</b><br />
-  Reliable proxy infrastructure for any workflow: private residential, mobile (4G/5G/LTE), ISP, and datacenter IPv4/IPv6 proxies, all with HTTP(S) and SOCKS5 support.<br />
-  Residential IPs across 220+ locations, targeting by country, city, or ISP, and 24/7 support.<br /><br />
-  <a href="https://proxy-seller.com/?partner=DKN86HR5VI69P"><img src="https://img.shields.io/badge/Get%2015%25%20off-code%20CCT15-22c55e?style=for-the-badge" alt="Get 15% off with code CCT15" /></a>
+  <b>Sponsored by RapidProxy.</b><br />
+  RapidProxy provides 90M+ residential IPs across 195+ countries, with sticky and rotating sessions, HTTP(S)/SOCKS5 support, and high concurrency.<br />
+  Assign a separate session per account for cleaner IP isolation. Traffic never expires, with flexible geo-targeting and 99.99% uptime.<br /><br />
+  <a href="https://www.rapidproxy.io/?ref=claude"><img src="https://img.shields.io/badge/Get%2010%25%20off-code%20RAPID10-22c55e?style=for-the-badge" alt="Get 10% off with code RAPID10" /></a>
 </p>
 
 <picture>
@@ -133,6 +137,7 @@ npx claude-code-templates@latest --hook git/conventional-commits
 npx claude-code-templates@latest --mod security/secret-redactor      # Claude Code 2.1.287+
 npx claude-code-templates@latest --loop engineering/docs-sweep-loop  # also installs the components the loop uses
 npx claude-code-templates@latest --plugin productivity/champion-kit  # via the aitmpl marketplace, Claude Code 2.1.288+
+npx claude-code-templates@latest --ade rex/agent-board               # Rex plugin, Rex Server 1.1+
 ```
 
 </details>

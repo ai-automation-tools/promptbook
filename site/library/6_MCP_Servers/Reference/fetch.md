@@ -8,7 +8,7 @@ server:
   license: "Apache-2.0 / MIT"
   maintainer: "MCP project (reference server)"
   transport: "stdio"
-  checked: 2026-10-21
+  checked: 2026-12-27
 ---
 
 # Fetch MCP server
@@ -46,7 +46,7 @@ claude mcp add fetch -- uvx mcp-server-fetch
 
 ## Notes
 
-The server can reach any address the machine can, including local network services. Run it where that is acceptable.
+By default it refuses private, loopback, link-local and other non-public addresses; `--allow-private-ips` turns that guard off. A request sent through a proxy is resolved by the proxy, so the guard cannot fully check it.
 
 ## Details
 
@@ -57,6 +57,6 @@ The server can reach any address the machine can, including local network servic
 | **Licence** | Apache-2.0 / MIT |
 | **Transport** | stdio |
 | **Auth** | None |
-| **Needs** | uv (for uvx) or pip |
+| **Needs** | uv (for uvx, which fetches a suitable Python), or pip with Python 3.11.5+ |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-27. The Monthly Upkeep re-checks every card._

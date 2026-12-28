@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # [UI UX Pro Max](https://uupm.cc)
 
@@ -339,7 +339,9 @@ The npm package is `ui-ux-pro-max-cli`; it still installs the `uipro` command. O
 ```bash
 uipro init --ai claude --global   # Install to ~/.claude/skills/
 uipro init --ai cursor --global   # Install to ~/.cursor/skills/
+uipro init --ai windsurf --global # Install to ~/.codeium/windsurf/skills/
 uipro init --ai copilot --global  # Install to ~/.copilot/skills/
+uipro init --ai opencode --global # Install to ~/.config/opencode/skills/
 uipro init --ai antigravity --global # Install to ~/.agents/skills/
 uipro init --ai zcode --global    # Install to ~/.zcode/skills/
 uipro init --ai kimi --global     # Install to ~/.kimi-code/skills/

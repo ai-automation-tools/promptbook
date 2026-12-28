@@ -1,18 +1,18 @@
 ---
 title: "wshobson/agents"
-description: "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
+description: "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
 repo: wshobson/agents
 tags: ["skill","skill-library","design","development"]
 ---
 # wshobson/agents
 
-Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 
 A skill library: browse and install its skills from [the repo on GitHub](https://github.com/wshobson/agents). Promptbook keeps one card for it rather than a copy of each skill.
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Plugins, agents, and skills for AI coding tools
 
@@ -25,7 +25,7 @@ Use one collection of plugins, agents, skills, and commands across Claude Code, 
 
 Contributors write each component once, in Markdown, in the Claude Code plugin format. Adapters under `tools/adapters/` generate the format each harness reads, map model aliases to that harness's models, and translate tool permissions where the harness supports them. CI regenerates the artifacts for every harness, validates them, and runs the OpenCode, Antigravity CLI, and Pi artifacts through their installed CLIs. The [capability matrix](https://github.com/wshobson/agents/blob/main/docs/harnesses.md) lists what each harness supports, and [ARCHITECTURE.md](https://github.com/wshobson/agents/blob/main/ARCHITECTURE.md) describes the design.
 
-The catalog contains 93 plugins, including 91 local plugins and 2 external entries. The local source contains 199 agents, 185 skills, and 103 commands. Plugins cover Python and JavaScript development, code review, testing, infrastructure, security, and other work.
+The catalog contains 93 plugins, including 91 local plugins and 2 external entries. The local source contains 199 agents, 186 skills, and 103 commands. Plugins cover Python and JavaScript development, code review, testing, infrastructure, security, and other work.
 
 ## Multi-harness support
 
@@ -166,7 +166,7 @@ Pi's agents require its reference `subagent` extension or a compatible extension
 |---|---:|---|
 | Plugins | 93 | Installable groups of components, including 91 local plugins and 2 external entries |
 | Agents | 199 | Instructions for specialist subagents that handle delegated work |
-| Skills | 185 | Guidance and reference material that an agent loads when relevant |
+| Skills | 186 | Guidance and reference material that an agent loads when relevant |
 | Commands | 103 | Named workflows you invoke, such as project scaffolding or a security scan |
 
 The agent, skill, and command counts cover local source files. External plugins provide their own components and installation requirements.

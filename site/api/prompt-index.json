@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-23T22:05:30.546Z",
+  "buildTime": "2026-12-28T07:28:49.323Z",
   "promptCount": 947,
   "prompts": [
     {
@@ -3986,9 +3986,9 @@
         "ai-ml",
         "find-skills"
       ],
-      "checked": "2026-08-27",
-      "contentPreview": "\n# Find Skills\n\nThis skill helps you discover and install skills from the open agent skills ecosystem.\n\n## When to Use This Skill\n\nUse this skill when the user:\n\n- Asks \"how do I do X\" where X might b",
-      "lastModified": "2026-10-27T17:42:00.333Z",
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Find Skills\n\nThis skill helps you discover and install skills from the open agent skills ecosystem.\n\n## When to Use This Skill\n\nUse this skill when the user:\n\n- Asks to find or install a skill for ",
+      "lastModified": "2026-12-28T07:26:39.021Z",
       "isUserOwned": false
     },
     {
@@ -4504,8 +4504,8 @@
         "marketing",
         "geo"
       ],
-      "contentPreview": "# AgriciDaniel/claude-seo\n\nUniversal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, ll",
-      "lastModified": "2026-12-05T15:00:20.915Z",
+      "contentPreview": "# AgriciDaniel/claude-seo\n\nUniversal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, ll",
+      "lastModified": "2026-12-28T07:24:25.914Z",
       "isUserOwned": false
     },
     {
@@ -4524,7 +4524,7 @@
         "security"
       ],
       "contentPreview": "# ai-automation-tools/agent-skills\n\nPortable Agent Skills for Claude Code and compatible agents — each a self-contained SKILL.md an agent loads only when it is needed.\n\nA skill library: browse and ins",
-      "lastModified": "2026-12-10T17:31:13.803Z",
+      "lastModified": "2026-12-28T07:24:27.006Z",
       "isUserOwned": false
     },
     {
@@ -4588,7 +4588,7 @@
         "ai-ml"
       ],
       "contentPreview": "# anthropics/claude-plugins-official\n\nOfficial, Anthropic-managed directory of high quality Claude Code Plugins.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://githu",
-      "lastModified": "2026-11-18T16:27:00.300Z",
+      "lastModified": "2026-12-28T07:24:31.348Z",
       "isUserOwned": false
     },
     {
@@ -4605,7 +4605,7 @@
         "knowledge-work"
       ],
       "contentPreview": "# anthropics/knowledge-work-plugins\n\nOpen source repository of plugins primarily intended for knowledge workers to use in Claude Cowork\n\nA skill library: browse and install its skills from [the repo o",
-      "lastModified": "2026-11-18T22:15:19.814Z",
+      "lastModified": "2026-12-28T07:24:32.569Z",
       "isUserOwned": false
     },
     {
@@ -4641,8 +4641,8 @@
         "video",
         "motion-graphics"
       ],
-      "contentPreview": "# artemnovitckii/claude-animation-skills\n\nEleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Da",
-      "lastModified": "2026-12-09T01:46:43.046Z",
+      "contentPreview": "# artemnovitckii/claude-animation-skills\n\nSixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Typ",
+      "lastModified": "2026-12-28T07:24:34.751Z",
       "isUserOwned": false
     },
     {
@@ -4656,8 +4656,8 @@
         "skill-library",
         "enterprise"
       ],
-      "contentPreview": "# baojie/shiji-kb\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/baojie/shiji-kb). Promptbook keeps on",
-      "lastModified": "2026-12-05T15:00:29.263Z",
+      "contentPreview": "# baojie/shiji-kb\n\nA 2,000-year-old history book turned into a knowledge base: 14,000 entities, 3,198 historical events, syntax highlighting for classical Chinese, built by AI agents.\n\nA skill library",
+      "lastModified": "2026-12-28T07:24:35.767Z",
       "isUserOwned": false
     },
     {
@@ -4691,7 +4691,7 @@
         "platform"
       ],
       "contentPreview": "# clerk/skills\n\nAI Skills to enhance working with Clerk\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/clerk/skills). Promptbook keeps one card for it rat",
-      "lastModified": "2026-12-05T15:00:31.296Z",
+      "lastModified": "2026-12-28T07:24:37.925Z",
       "isUserOwned": false
     },
     {
@@ -4708,7 +4708,7 @@
         "platform"
       ],
       "contentPreview": "# cloudflare/skills\n\nSkills for teaching agents how to build on Cloudflare.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/cloudflare/skills). Promptbook ",
-      "lastModified": "2026-12-05T15:00:32.298Z",
+      "lastModified": "2026-12-28T07:24:39.118Z",
       "isUserOwned": false
     },
     {
@@ -4755,7 +4755,7 @@
         "business"
       ],
       "contentPreview": "# coreyhaines31/marketingskills\n\nMarketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.\n\nA skill library: browse and install its skills from [the rep",
-      "lastModified": "2026-12-05T15:00:35.334Z",
+      "lastModified": "2026-12-28T07:24:42.302Z",
       "isUserOwned": false
     },
     {
@@ -4772,7 +4772,7 @@
         "platform"
       ],
       "contentPreview": "# databricks/databricks-agent-skills\n\nDatabricks AI Tools: skills and plugins for building on Databricks with Claude Code, Cursor, Codex, GitHub Copilot, and other AI coding agents.\n\nA skill library: ",
-      "lastModified": "2026-12-05T15:00:36.379Z",
+      "lastModified": "2026-12-28T07:24:43.423Z",
       "isUserOwned": false
     },
     {
@@ -4789,7 +4789,7 @@
         "monitoring"
       ],
       "contentPreview": "# datadog-labs/agent-skills\n\nPublic repository for Datadog Agent Skills\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/datadog-labs/agent-skills). Promptb",
-      "lastModified": "2026-12-05T15:00:37.550Z",
+      "lastModified": "2026-12-28T07:24:44.605Z",
       "isUserOwned": false
     },
     {
@@ -4807,7 +4807,7 @@
         "finance"
       ],
       "contentPreview": "# davila7/claude-code-templates\n\nOpen-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods\n\nA skill library: browse and install its skills from ",
-      "lastModified": "2026-12-05T15:00:38.440Z",
+      "lastModified": "2026-12-28T07:24:45.603Z",
       "isUserOwned": false
     },
     {
@@ -4822,7 +4822,7 @@
         "development"
       ],
       "contentPreview": "# DietrichGebert/ponytail\n\nMakes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.\n\nA skill library: browse and install its skills from [the repo ",
-      "lastModified": "2026-12-05T15:00:39.303Z",
+      "lastModified": "2026-12-28T07:24:46.564Z",
       "isUserOwned": false
     },
     {
@@ -4856,7 +4856,7 @@
         "pbr"
       ],
       "contentPreview": "# EL4CTEO/blender-skills\n\nProfessional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.\n\nA s",
-      "lastModified": "2026-12-05T15:00:41.408Z",
+      "lastModified": "2026-12-28T07:24:48.617Z",
       "isUserOwned": false
     },
     {
@@ -4873,7 +4873,7 @@
         "search"
       ],
       "contentPreview": "# elastic/agent-skills\n\nOfficial Elastic Skills\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/elastic/agent-skills). Promptbook keeps one card for it rat",
-      "lastModified": "2026-12-05T15:00:42.529Z",
+      "lastModified": "2026-12-28T07:24:49.800Z",
       "isUserOwned": false
     },
     {
@@ -4907,7 +4907,7 @@
         "design-engineering"
       ],
       "contentPreview": "# emilkowalski/skills\n\nSkills for Designers and Engineers.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/emilkowalski/skills). Promptbook keeps one card ",
-      "lastModified": "2026-12-05T15:00:44.411Z",
+      "lastModified": "2026-12-28T07:24:51.852Z",
       "isUserOwned": false
     },
     {
@@ -4924,7 +4924,7 @@
         "development"
       ],
       "contentPreview": "# erkamyaman/rust-anything\n\nRewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerSh",
-      "lastModified": "2026-12-16T17:30:42.111Z",
+      "lastModified": "2026-12-28T07:24:52.848Z",
       "isUserOwned": false
     },
     {
@@ -4941,7 +4941,7 @@
         "mobile"
       ],
       "contentPreview": "# expo/skills\n\nA collection of AI agent skills for working with Expo projects and Expo Application Services\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com",
-      "lastModified": "2026-12-05T15:00:45.329Z",
+      "lastModified": "2026-12-28T07:24:53.890Z",
       "isUserOwned": false
     },
     {
@@ -4975,7 +4975,7 @@
         "claude-code"
       ],
       "contentPreview": "# garrytan/gstack\n\nShip agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.\n\nA skill library: brow",
-      "lastModified": "2026-12-05T15:00:47.455Z",
+      "lastModified": "2026-12-28T07:24:55.900Z",
       "isUserOwned": false
     },
     {
@@ -4992,7 +4992,7 @@
         "engineering"
       ],
       "contentPreview": "# getsentry/skills\n\nAgent Skills used by the Sentry team for development.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/getsentry/skills). Promptbook kee",
-      "lastModified": "2026-11-18T22:15:19.814Z",
+      "lastModified": "2026-12-28T07:24:57.047Z",
       "isUserOwned": false
     },
     {
@@ -5007,7 +5007,7 @@
         "development"
       ],
       "contentPreview": "# github/awesome-copilot\n\nCommunity-contributed instructions, agents, skills, and configurations to help you make the most of GitHub Copilot.\n\nA skill library: browse and install its skills from [the ",
-      "lastModified": "2026-11-18T16:27:00.305Z",
+      "lastModified": "2026-12-28T07:24:58.166Z",
       "isUserOwned": false
     },
     {
@@ -5024,7 +5024,7 @@
         "ai-platform"
       ],
       "contentPreview": "# google-gemini/gemini-skills\n\nSkills for the Gemini API, SDK and model/agent interactions\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/google-gemini/ge",
-      "lastModified": "2026-11-18T23:07:28.096Z",
+      "lastModified": "2026-12-28T07:24:59.257Z",
       "isUserOwned": false
     },
     {
@@ -5057,7 +5057,7 @@
         "googlecloud"
       ],
       "contentPreview": "# google/skills\n\nAgent Skills for Google products and technologies\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/google/skills). Promptbook keeps one car",
-      "lastModified": "2026-12-05T15:00:52.929Z",
+      "lastModified": "2026-12-28T07:25:01.480Z",
       "isUserOwned": false
     },
     {
@@ -5123,8 +5123,8 @@
         "video",
         "animation"
       ],
-      "contentPreview": "# heygen-com/hyperframes\n\nOpen-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\nA skill",
-      "lastModified": "2026-12-05T15:00:56.398Z",
+      "contentPreview": "# heygen-com/hyperframes\n\nOpen-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.\n\nA skill lib",
+      "lastModified": "2026-12-28T07:25:05.834Z",
       "isUserOwned": false
     },
     {
@@ -5140,7 +5140,7 @@
         "data"
       ],
       "contentPreview": "# huggingface/skills\n\nGive your agents the power of the Hugging Face ecosystem\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/huggingface/skills). Promptb",
-      "lastModified": "2026-12-05T15:00:57.498Z",
+      "lastModified": "2026-12-28T07:25:06.970Z",
       "isUserOwned": false
     },
     {
@@ -5219,7 +5219,7 @@
         "agents"
       ],
       "contentPreview": "# langchain-ai/langchain-skills\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/langchain-ai/langchain-",
-      "lastModified": "2026-12-05T15:01:01.622Z",
+      "lastModified": "2026-12-28T07:25:12.219Z",
       "isUserOwned": false
     },
     {
@@ -5236,7 +5236,7 @@
         "remotion"
       ],
       "contentPreview": "# Leonxlnx/cinetic\n\nCinematic launch films and motion design from code, directed by your coding agent.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/Leon",
-      "lastModified": "2026-12-22T22:03:31.147Z",
+      "lastModified": "2026-12-28T07:25:13.150Z",
       "isUserOwned": false
     },
     {
@@ -5255,7 +5255,7 @@
         "web-design"
       ],
       "contentPreview": "# Leonxlnx/taste-skill\n\nAgent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages\n\nA skill library: browse and install its skills from",
-      "lastModified": "2026-12-05T15:01:02.583Z",
+      "lastModified": "2026-12-28T07:25:14.192Z",
       "isUserOwned": false
     },
     {
@@ -5286,7 +5286,7 @@
         "workflow"
       ],
       "contentPreview": "# mattpocock/skills\n\nSkills for Real Engineers. Straight from my .agents directory.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/mattpocock/skills). Pro",
-      "lastModified": "2026-11-18T22:15:19.817Z",
+      "lastModified": "2026-12-28T07:25:16.159Z",
       "isUserOwned": false
     },
     {
@@ -5323,7 +5323,7 @@
         "sdk"
       ],
       "contentPreview": "# microsoft/skills\n\nSkills, MCP servers, Custom Agents, Agents.md for SDKs to ground Coding Agents\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/microsof",
-      "lastModified": "2026-11-18T22:15:19.817Z",
+      "lastModified": "2026-12-28T07:25:18.375Z",
       "isUserOwned": false
     },
     {
@@ -5374,7 +5374,7 @@
         "osint"
       ],
       "contentPreview": "# mvanhorn/last30days-skill\n\nThe #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\nA skill library: browse and",
-      "lastModified": "2026-12-05T15:01:08.727Z",
+      "lastModified": "2026-12-28T07:25:21.544Z",
       "isUserOwned": false
     },
     {
@@ -5408,7 +5408,7 @@
         "platform"
       ],
       "contentPreview": "# netlify/context-and-tools\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/netlify/context-and-tools).",
-      "lastModified": "2026-11-18T23:07:28.098Z",
+      "lastModified": "2026-12-28T07:25:23.655Z",
       "isUserOwned": false
     },
     {
@@ -5425,7 +5425,7 @@
         "frontend"
       ],
       "contentPreview": "# nextlevelbuilder/ui-ux-pro-max-skill\n\nAn AI skill that provides design intelligence for building professional UI/UX across multiple platforms.\n\nA skill library: browse and install its skills from [t",
-      "lastModified": "2026-12-05T15:01:11.784Z",
+      "lastModified": "2026-12-28T07:25:24.712Z",
       "isUserOwned": false
     },
     {
@@ -5443,7 +5443,7 @@
         "rag"
       ],
       "contentPreview": "# NVIDIA/skills\n\nAgent Skills and plugins for NVIDIA products — install into Claude Code, Codex, and other coding agents to run Physical AI, robotics, simulation, CUDA, and RAG workflows end to end.\n\n",
-      "lastModified": "2026-12-05T15:01:12.967Z",
+      "lastModified": "2026-12-28T07:25:25.926Z",
       "isUserOwned": false
     },
     {
@@ -5458,7 +5458,7 @@
         "content"
       ],
       "contentPreview": "# obra/superpowers\n\nAn agentic skills framework & software development methodology that works.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/obra/superpo",
-      "lastModified": "2026-12-05T15:01:14.042Z",
+      "lastModified": "2026-12-28T07:25:26.892Z",
       "isUserOwned": false
     },
     {
@@ -5475,7 +5475,7 @@
         "notes"
       ],
       "contentPreview": "# obsidianmd/obsidian-skills\n\nTeach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.\n\nA skill library: browse and install its skills from [the repo on GitHub](https:",
-      "lastModified": "2026-12-05T15:01:14.976Z",
+      "lastModified": "2026-12-28T07:25:28.367Z",
       "isUserOwned": false
     },
     {
@@ -5543,7 +5543,7 @@
         "frontend"
       ],
       "contentPreview": "# pbakaus/impeccable\n\nThe design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.\n\nA skill library: browse and install its",
-      "lastModified": "2026-12-05T15:01:20.032Z",
+      "lastModified": "2026-12-28T07:25:32.438Z",
       "isUserOwned": false
     },
     {
@@ -5575,7 +5575,7 @@
         "database"
       ],
       "contentPreview": "# prisma/skills\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/prisma/skills). Promptbook keeps one ca",
-      "lastModified": "2026-12-05T15:01:22.242Z",
+      "lastModified": "2026-12-28T07:25:34.558Z",
       "isUserOwned": false
     },
     {
@@ -5592,7 +5592,7 @@
         "iac"
       ],
       "contentPreview": "# pulumi/agent-skills\n\nOfficial Pulumi Agent Skills for writing, migrating, and operating infrastructure with AI coding agents\n\nA skill library: browse and install its skills from [the repo on GitHub]",
-      "lastModified": "2026-12-05T15:01:23.501Z",
+      "lastModified": "2026-12-28T07:25:35.701Z",
       "isUserOwned": false
     },
     {
@@ -5626,7 +5626,7 @@
         "react"
       ],
       "contentPreview": "# remotion-dev/skills\n\nAgent Skills\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/remotion-dev/skills). Promptbook keeps one card for it rather than a co",
-      "lastModified": "2026-12-05T15:01:25.621Z",
+      "lastModified": "2026-12-28T07:25:38.040Z",
       "isUserOwned": false
     },
     {
@@ -5643,7 +5643,7 @@
         "platform"
       ],
       "contentPreview": "# render-oss/skills\n\nRender Agent Skills\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/render-oss/skills). Promptbook keeps one card for it rather than a",
-      "lastModified": "2026-12-05T15:01:26.695Z",
+      "lastModified": "2026-12-28T07:25:39.174Z",
       "isUserOwned": false
     },
     {
@@ -5660,7 +5660,7 @@
         "mcp"
       ],
       "contentPreview": "# sanity-io/agent-toolkit\n\nCollection of resources to help AI agents build better with Sanity.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/sanity-io/ag",
-      "lastModified": "2026-12-05T15:01:27.832Z",
+      "lastModified": "2026-12-28T07:25:40.394Z",
       "isUserOwned": false
     },
     {
@@ -5693,8 +5693,8 @@
         "codex",
         "cursor"
       ],
-      "contentPreview": "# sickn33/agentic-awesome-skills\n\n3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP",
-      "lastModified": "2026-12-05T15:01:30.088Z",
+      "contentPreview": "# sickn33/agentic-awesome-skills\n\n4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP",
+      "lastModified": "2026-12-28T07:25:42.689Z",
       "isUserOwned": false
     },
     {
@@ -5776,7 +5776,7 @@
         "code-review"
       ],
       "contentPreview": "# trailofbits/skills\n\nTrail of Bits skills for security research, vulnerability detection, and audit workflows\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.",
-      "lastModified": "2026-11-18T22:15:19.818Z",
+      "lastModified": "2026-12-28T07:25:48.965Z",
       "isUserOwned": false
     },
     {
@@ -5842,8 +5842,8 @@
         "design",
         "development"
       ],
-      "contentPreview": "# wshobson/agents\n\nPlugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by gen",
-      "lastModified": "2026-12-05T15:01:41.009Z",
+      "contentPreview": "# wshobson/agents\n\nMarketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool",
+      "lastModified": "2026-12-28T07:25:53.251Z",
       "isUserOwned": false
     },
     {
@@ -5863,7 +5863,7 @@
         "security"
       ],
       "contentPreview": "# xfstudio/skills\n\n“npx add-skill xfstudio/skills” to install common awsome skills for all AI ide or cli coding tools\n\nA skill library: browse and install its skills from [the repo on GitHub](https://",
-      "lastModified": "2026-12-05T15:01:42.075Z",
+      "lastModified": "2026-12-28T07:25:54.156Z",
       "isUserOwned": false
     },
     {
@@ -16424,9 +16424,9 @@
         "official",
         "featured"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# GitHub MCP server\n\nIssues, pull requests, code search, Actions and repository contents, from GitHub's own server.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add github -e GITHUB_PERSONAL_ACCE",
-      "lastModified": "2026-10-21T19:07:45.564Z",
+      "lastModified": "2026-12-28T07:28:17.055Z",
       "isUserOwned": false
     },
     {
@@ -16462,9 +16462,9 @@
         "pdf",
         "official"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# MarkItDown MCP server\n\nConvert PDFs, Office files, images, audio and web pages to Markdown a model can read.\n\n## Install\n\n**Claude Code**\n\n```bash\npip install markitdown-mcp && claude mcp add marki",
-      "lastModified": "2026-10-21T19:07:45.565Z",
+      "lastModified": "2026-12-28T07:28:17.055Z",
       "isUserOwned": false
     },
     {
@@ -16517,9 +16517,9 @@
         "agents",
         "featured"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# Promptbook MCP server\n\nThis library as an MCP server: search prompts, agents, skills and MCP cards, read any item, pull a skill with its files, and save to My Library.\n\n## Install\n\n**Claude Code** ",
-      "lastModified": "2026-10-22T22:23:06.075Z",
+      "lastModified": "2026-12-28T07:28:17.055Z",
       "isUserOwned": false
     },
     {
@@ -16535,9 +16535,9 @@
         "security",
         "binaries"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# REA (reverse engineering) MCP server\n\nReverse-engineering tools for agents: web bundles, JavaScript apps, managed code and native binaries, with evidence attached to every finding.\n\n## Install\n\n**C",
-      "lastModified": "2026-10-21T19:07:45.566Z",
+      "lastModified": "2026-12-28T07:28:17.055Z",
       "isUserOwned": false
     },
     {
@@ -16608,9 +16608,9 @@
         "web",
         "http"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# Fetch MCP server\n\nFetch a web page and hand it to the model as Markdown, in chunks it can page through.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add fetch -- uvx mcp-server-fetch\n```\n\n**Any",
-      "lastModified": "2026-10-21T19:07:45.562Z",
+      "lastModified": "2026-12-28T07:28:17.065Z",
       "isUserOwned": false
     },
     {
