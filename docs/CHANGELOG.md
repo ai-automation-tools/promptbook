@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-24 — Library: new agents
+
+- `Development/session-historian`: `VoltAgent/awesome-claude-code-subagents` (MIT), recovers past decisions and fixes from git history and local transcripts.
+- `Product/aeo-visibility-auditor`: `VoltAgent/awesome-claude-code-subagents` (MIT), audits why AI answer engines don't cite a page.
+- `Development/mermaid-expert`: `wshobson/agents` (MIT), Mermaid flowcharts, sequences and ERDs.
+
 ## Unreleased
 
 Docs: library data flow diagram re-pinned to `20c1ff73`. `resync-upstream.mjs` (a skill folder's own licence check) and `site/package.json` (dependency bumps) changed; no node, flow or card needed editing (org upkeep, 2026-12-28).
