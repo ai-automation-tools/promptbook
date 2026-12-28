@@ -8,7 +8,7 @@ server:
   license: "MIT"
   maintainer: "Microsoft (official)"
   transport: "stdio, Streamable HTTP, SSE"
-  checked: 2026-10-21
+  checked: 2026-12-27
 ---
 
 # MarkItDown MCP server
@@ -55,4 +55,4 @@ pip install markitdown-mcp && claude mcp add markitdown -- markitdown-mcp
 | **Auth** | None |
 | **Needs** | Python 3.10+ |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-27. The Monthly Upkeep re-checks every card._

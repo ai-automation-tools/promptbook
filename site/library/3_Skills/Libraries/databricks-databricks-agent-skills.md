@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Databricks AI Tools
 
@@ -134,6 +134,7 @@ Stable skills shipped from [`skills/`](https://github.com/databricks/databricks-
 - **databricks-lakebase** — Lakebase Postgres: projects, branching, autoscaling, synced tables, Data API.
 - **databricks-model-serving** — Model Serving endpoint management, AI Gateway, traffic config.
 - **databricks-pipelines** — Lakeflow Spark Declarative Pipelines (formerly DLT) for batch and streaming.
+- **databricks-genie-migrate** — Convert SQL source files with Genie Migrate, manage migration projects, and improve results using conversion skills.
 - **databricks-serverless-migration** — Migrate classic-compute workloads to serverless compute.
 - **databricks-serverless-migration-api** — Start, review, and approve managed job migrations through the Compute Migrations API and CLI.
 - **databricks-vector-search** — AI Search (formerly Vector Search) endpoints + indexes for RAG and semantic search.
@@ -367,6 +368,8 @@ command on CLI v1.27.0 or later, the skill has it add `--skills-invoked
   and it stops its buffered telemetry uploads. The rest of the CLI's
   `User-Agent` (such as the command name and execution ID) is unchanged, and
   `databricks feedback` still sends what you submit.
+
+Created jobs, dashboards, and other resources are tagged `aidevkit_project`.
 
 The plugin's hooks make no network calls (see
 [Commands and hooks](#commands-and-hooks-claude-code-cursor)).

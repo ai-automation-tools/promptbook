@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Prisma Skills
 
@@ -157,22 +157,24 @@ Reuse or provision a Prisma Postgres database, connect it to the application, an
 
 ### prisma-compute
 
-Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. Every app deploys as a Prisma Composer app (`module.ts`), from a terminal with `prisma deploy` or on every push through `prisma/cloud-deploy-action`.
+Deploy and operate apps on Prisma Compute with the Prisma 8 CLI. `prisma deploy` deploys a repository with no Composer configuration as one service, with its own install, build and start scripts; a Prisma Composer app (`module.ts`) is for several services or declared databases and buckets. Connecting a repository in the Console deploys every push (Prisma Builds), with no workflow.
 
 **Use when:**
-- Deploying a new or existing app to Prisma Compute
+- Deploying a new or existing app to Prisma Compute, with or without Composer
+- Connecting a GitHub repository so every push deploys
 - Porting a project from the removed `@prisma/cli app deploy`, `prisma.compute.ts`, or `compute:deploy` flow
-- Deploying an existing Prisma 8 app, or finishing the Console's "Set up Prisma Cloud deploys" pull request
-- Setting up preview stages, deploy on push, or CI deploys
+- Deploying an existing app as it is, or finishing a setup pull request the Console opened
+- Setting up preview environments, deploy on push, or CI deploys
 - Reading service logs, promoting, or rolling back versions
 - Managing environment variables, custom domains, databases, and buckets for a Compute project
 - Debugging failed deploys, unreachable services, 504s, or sleeping instances
 
 **Workflows covered:**
-- Composer app declaration: `module.ts`, `compute()`, build adapters per framework, and the `composer` section of `prisma.config.ts`
-- `prisma dev` and `prisma deploy`, `--stage` previews, regions, and service-token CI
-- Deploy on push with `prisma git connect` and `prisma/cloud-deploy-action`
-- `prisma service` logs, versions, rollback, and domains; `prisma project env`
+- `prisma deploy` without Composer: install, build and start detection, `PORT`, and the `service` section of `prisma.config.ts`
+- Composer app declaration: `config()` services, `module.ts`, `compute()`, build adapters per framework, and the `deploy` section of `prisma.config.ts`
+- `prisma dev` and `prisma deploy`, `--environment` previews, regions, and service-token CI
+- Deploy on push with Prisma Builds (Console or `prisma git connect`), `prisma build list`, and CI deploys with a service token
+- `prisma service` logs, versions, rollback, and domains; `prisma project variable` and `prisma postgres pitr`; reading `--json` output
 - Compute runtime limits: Bun, binding `0.0.0.0`, 60 seconds to first byte, `waitUntil` and `KeepAwakeGuard`
 - `create-prisma` scaffolds, the REST API, and the Composer control API
 
@@ -237,7 +239,7 @@ New ORM setups default to **Prisma ORM 8**. Install `prisma-orm-setup` and `pris
 
 The existing `prisma-cli`, `prisma-client-api`, driver adapter, and earlier-version upgrade skills retain their existing scope; do not use their legacy recipes for Prisma 8 setup.
 
-The `prisma-compute` skill covers the Composer-based deploy flow of the Prisma 8 CLI. For API details it defers to the version-matched `prisma-platform-core-concepts` and `prisma-composer-core-concepts` skills, which `prisma skills sync` installs from the `prisma` and `@prisma/composer` packages.
+The `prisma-compute` skill covers the deploy flow of the Prisma 8 CLI, with and without Composer. For API details it defers to the version-matched `prisma-platform-core-concepts` and `prisma-composer-core-concepts` skills, which `prisma skills sync` installs from the `prisma` and `@prisma/composer` packages.
 
 To move a PostgreSQL app from Prisma 6 or 7 to Prisma 8, use `prisma-postgres-upgrade`. The `prisma-upgrade-v7` skill is for apps moving from Prisma 6 to 7 and staying there.
 

@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-28:*
 
 # Sentry Skills
 
@@ -79,9 +79,11 @@ Works with Claude Code, Cursor, Cline, GitHub Copilot, and other compatible agen
 | [pr-screenshots](https://github.com/getsentry/skills/blob/main/skills/pr-screenshots/SKILL.md) | Capture real-product UI screenshots, lay them out as before/after tables in PR descriptions, and upload them with `gh --attach`. |
 | [pr-writer](https://github.com/getsentry/skills/blob/main/skills/pr-writer/SKILL.md) | Create, refresh, and rewrite pull request titles and descriptions following Sentry conventions. |
 | [prompt-optimizer](https://github.com/getsentry/skills/blob/main/skills/prompt-optimizer/SKILL.md) | Optimize prompts with evals, model-family adapters, and exact external context references. |
+| [review-loop](https://github.com/getsentry/skills/blob/main/skills/review-loop/SKILL.md) | Adversarially review something, fix the findings, and repeat until a fresh reviewer finds it clean. |
 | [secret-serialization](https://github.com/getsentry/skills/blob/main/skills/secret-serialization/SKILL.md) | Find secrets and tokens that leak through generated serialization such as dataclass repr, asdict, model_dump, JSON.stringify, logs, and tracing spans. |
 | [security-model](https://github.com/getsentry/skills/blob/main/skills/security-model/SKILL.md) | Define and maintain SECURITY_MODEL.md files that tell security review tools a repository's trust boundaries, invariants, reportable finding classes, and exclusions. |
 | [security-review](https://github.com/getsentry/skills/blob/main/skills/security-review/SKILL.md) | Security code review for vulnerabilities. |
+| [seer-pointer](https://github.com/getsentry/skills/blob/main/skills/seer-pointer/SKILL.md) | Put the Seer mascot on a screenshot so that its hands point at the spots a reader must see. |
 | [skill-scanner](https://github.com/getsentry/skills/blob/main/skills/skill-scanner/SKILL.md) | Scan agent skills for security issues. |
 | [skill-writer](https://github.com/getsentry/skills/blob/main/skills/skill-writer/SKILL.md) | Canonical workflow to synthesize, create, and iteratively improve agent skills for this repository. |
 | [sred-project-organizer](https://github.com/getsentry/skills/blob/main/skills/sred-project-organizer/SKILL.md) | Take a list of projects and their related documentation, and organize them into the SRED format for submission. |

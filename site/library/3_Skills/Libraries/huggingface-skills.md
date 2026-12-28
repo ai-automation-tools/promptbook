@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Hugging Face Skills
 
@@ -49,7 +49,7 @@ Hugging Face skills are compatible with Claude Code, Codex, Gemini CLI, and Curs
 2. Install the CLI skill:  
    
 ```
-/plugin install hf-cli@huggingface/skills
+/plugin install hf-cli@huggingface-skills
 ```
 
 3. To install another Hugging Face skill, use the `hf` CLI:  
@@ -119,7 +119,6 @@ This repository contains a few skills to get you started. You can also contribut
 | `hf-mem` | Estimate the GPU memory needed to run a Hugging Face model (weights, KV cache and inference overhead) and whether it fits on given GPUs, without downloading it. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/hf-mem/SKILL.md) |
 | `huggingface-datasets` | Use this skill for Hugging Face Dataset Viewer API workflows that fetch subset/split metadata, paginate rows, search text, apply filters, download parquet URLs, and read size or statistics. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/huggingface-datasets/SKILL.md) |
 | `huggingface-gradio` | Build Gradio web UIs and demos in Python. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/huggingface-gradio/SKILL.md) |
-| `huggingface-lora-space-builder` | Build and publish a Gradio demo on Hugging Face Spaces for a user-provided LoRA. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/huggingface-lora-space-builder/SKILL.md) |
 | `huggingface-papers` | Look up and read Hugging Face paper pages in markdown, and use the papers API for structured metadata such as authors, linked models/datasets/spaces, Github repo and project page. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/huggingface-papers/SKILL.md) |
 | `huggingface-spaces` | Build, deploy, and maintain applications on Hugging Face Spaces — Gradio / Docker / Static SDKs, ZeroGPU and dedicated hardware, model loading, debugging, buckets, inference providers, community grants. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/huggingface-spaces/SKILL.md) |
 | `huggingface-trackio` | Track and visualize ML training experiments with Trackio. | [SKILL.md](https://github.com/huggingface/skills/blob/main/skills/huggingface-trackio/SKILL.md) |

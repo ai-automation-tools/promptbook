@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Pulumi Agent Skills
 
@@ -61,7 +61,7 @@ Entry-point and specialized skills for writing and operating Pulumi infrastructu
 
 | Skill | Description |
 |-------|-------------|
-| [pulumi-overview](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-overview) | Entry-point across `pulumi do`, IaC projects, and Pulumi Cloud; routes to specialized skills |
+| [pulumi-overview](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-overview) | Entry-point across IaC projects and Pulumi Cloud; routes to specialized skills |
 | [pulumi-best-practices](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-best-practices) | Best practices for writing reliable Pulumi programs |
 | [pulumi-component](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-component) | Guide for authoring ComponentResource classes |
 | [pulumi-automation-api](https://github.com/pulumi/agent-skills/blob/main/pulumi/skills/pulumi-automation-api) | Best practices for using Pulumi Automation API |
@@ -181,7 +181,7 @@ This works with Claude Code, Cursor, Copilot, Codex, and other agent tools.
 Ask your AI assistant:
 
 ```text
-Use pulumi do to create an S3 bucket and a Cloudflare DNS record
+Create an S3 bucket and point a Cloudflare DNS record at it
 ```
 
 The assistant will use the `pulumi-overview` skill and route to specialized skills when needed.

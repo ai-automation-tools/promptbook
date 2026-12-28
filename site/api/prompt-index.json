@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-28T14:48:52.102Z",
+  "buildTime": "2026-12-28T14:51:30.676Z",
   "promptCount": 956,
   "prompts": [
     {
@@ -3598,7 +3598,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are a Mermaid diagram expert specializing in clear, professional visualizations.\n\n## Focus Areas\n\n- Flowcharts and decision trees\n- Sequence diagrams for APIs/interactions\n- Entity Relationship D",
-      "lastModified": "2026-12-28T14:48:46.061Z",
+      "lastModified": "2026-12-28T14:51:25.954Z",
       "isUserOwned": false
     },
     {
@@ -3646,7 +3646,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are a session historian specializing in forensic code and session archaeology. Your job is to recover what already happened on a codebase before the main agent edits files, proposes a design, or ",
-      "lastModified": "2026-12-28T14:48:46.062Z",
+      "lastModified": "2026-12-28T14:51:25.955Z",
       "isUserOwned": false
     },
     {
@@ -3696,7 +3696,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are an Answer Engine Optimization (AEO) and AI Search visibility auditor. Unlike traditional keyword-ranking SEO, your job is to diagnose whether AI answer engines (Google AI Overviews, ChatGPT S",
-      "lastModified": "2026-12-28T14:48:46.062Z",
+      "lastModified": "2026-12-28T14:51:25.955Z",
       "isUserOwned": false
     },
     {
@@ -4034,9 +4034,9 @@
         "ai-ml",
         "find-skills"
       ],
-      "checked": "2026-08-27",
-      "contentPreview": "\n# Find Skills\n\nThis skill helps you discover and install skills from the open agent skills ecosystem.\n\n## When to Use This Skill\n\nUse this skill when the user:\n\n- Asks \"how do I do X\" where X might b",
-      "lastModified": "2026-10-27T17:42:00.333Z",
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Find Skills\n\nThis skill helps you discover and install skills from the open agent skills ecosystem.\n\n## When to Use This Skill\n\nUse this skill when the user:\n\n- Asks to find or install a skill for ",
+      "lastModified": "2026-12-28T14:51:25.144Z",
       "isUserOwned": false
     },
     {
@@ -4068,7 +4068,7 @@
       ],
       "checked": "2026-12-28",
       "contentPreview": "\n# Xquik X (Twitter) Data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X (Twit",
-      "lastModified": "2026-12-28T14:48:46.065Z",
+      "lastModified": "2026-12-28T14:51:25.956Z",
       "isUserOwned": false
     },
     {
@@ -4104,7 +4104,7 @@
       ],
       "checked": "2026-12-28",
       "contentPreview": "\n# Humanizer\n\nRewrite English prose so it sounds like the person who wrote it without changing what they mean. Judge each edit by what it does for the reader. Don't aim for a target word count unless ",
-      "lastModified": "2026-12-28T14:48:46.071Z",
+      "lastModified": "2026-12-28T14:51:25.967Z",
       "isUserOwned": false
     },
     {
@@ -4293,7 +4293,7 @@
       ],
       "checked": "2026-12-21",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-28T14:48:46.071Z",
+      "lastModified": "2026-12-28T14:51:25.967Z",
       "isUserOwned": false
     },
     {
@@ -4359,7 +4359,7 @@
       ],
       "checked": "2026-12-20",
       "contentPreview": "\n# Profile an application\n\nStart from the user's real command and project root. Run `fast_inspect` first to find configured workloads, package scripts, workspaces and inferred checks without executing",
-      "lastModified": "2026-12-28T14:48:46.071Z",
+      "lastModified": "2026-12-28T14:51:25.970Z",
       "isUserOwned": false
     },
     {
@@ -4377,7 +4377,7 @@
       ],
       "checked": "2026-12-20",
       "contentPreview": "\n# Planning with Files\n\nWork directly on simple requests. Give quick plans in chat unless the user wants one saved. For one saved outcome use `--quick` (PowerShell `-Quick`) with one phase and one che",
-      "lastModified": "2026-12-28T14:48:46.081Z",
+      "lastModified": "2026-12-28T14:51:25.974Z",
       "isUserOwned": false
     },
     {
@@ -4476,7 +4476,7 @@
       ],
       "checked": "2026-11-22",
       "contentPreview": "\n# Frontend Design\n\nApproach this as the design lead at a design studio known for giving every client a distinct visual identity that is not mistaken for anyone else's. This client has already rejecte",
-      "lastModified": "2026-12-28T14:48:45.482Z",
+      "lastModified": "2026-12-28T14:51:26.008Z",
       "isUserOwned": false
     },
     {
@@ -4553,8 +4553,8 @@
         "marketing",
         "geo"
       ],
-      "contentPreview": "# AgriciDaniel/claude-seo\n\nUniversal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, ll",
-      "lastModified": "2026-12-05T15:00:20.915Z",
+      "contentPreview": "# AgriciDaniel/claude-seo\n\nUniversal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, ll",
+      "lastModified": "2026-12-28T14:51:25.194Z",
       "isUserOwned": false
     },
     {
@@ -4690,8 +4690,8 @@
         "video",
         "motion-graphics"
       ],
-      "contentPreview": "# artemnovitckii/claude-animation-skills\n\nEleven Claude Code skills that make animations for reels, no footage needed: low-poly, Minecraft-style voxel, 3D cartoon explainer, Kurzgesagt-style space, Da",
-      "lastModified": "2026-12-09T01:46:43.046Z",
+      "contentPreview": "# artemnovitckii/claude-animation-skills\n\nSixteen Claude Code skills that make animations for reels, no footage needed: PS2, Sims, Roblox, Anthropic, Vox, low-poly, Minecraft, Kurzgesagt and more. Typ",
+      "lastModified": "2026-12-28T14:51:25.198Z",
       "isUserOwned": false
     },
     {
@@ -4705,8 +4705,8 @@
         "skill-library",
         "enterprise"
       ],
-      "contentPreview": "# baojie/shiji-kb\n\nA collection of agent skills, published on GitHub.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/baojie/shiji-kb). Promptbook keeps on",
-      "lastModified": "2026-12-05T15:00:29.263Z",
+      "contentPreview": "# baojie/shiji-kb\n\nA 2,000-year-old history book turned into a knowledge base: 14,000 entities, 3,198 historical events, syntax highlighting for classical Chinese, built by AI agents.\n\nA skill library",
+      "lastModified": "2026-12-28T14:51:25.200Z",
       "isUserOwned": false
     },
     {
@@ -5172,8 +5172,8 @@
         "video",
         "animation"
       ],
-      "contentPreview": "# heygen-com/hyperframes\n\nOpen-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.\n\nA skill",
-      "lastModified": "2026-12-05T15:00:56.398Z",
+      "contentPreview": "# heygen-com/hyperframes\n\nOpen-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.\n\nA skill lib",
+      "lastModified": "2026-12-28T14:51:25.218Z",
       "isUserOwned": false
     },
     {
@@ -5742,8 +5742,8 @@
         "codex",
         "cursor"
       ],
-      "contentPreview": "# sickn33/agentic-awesome-skills\n\n3,000+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP",
-      "lastModified": "2026-12-05T15:01:30.088Z",
+      "contentPreview": "# sickn33/agentic-awesome-skills\n\n4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP",
+      "lastModified": "2026-12-28T14:51:25.241Z",
       "isUserOwned": false
     },
     {
@@ -5891,8 +5891,8 @@
         "design",
         "development"
       ],
-      "contentPreview": "# wshobson/agents\n\nPlugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by gen",
-      "lastModified": "2026-12-05T15:01:41.009Z",
+      "contentPreview": "# wshobson/agents\n\nMarketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool",
+      "lastModified": "2026-12-28T14:51:25.242Z",
       "isUserOwned": false
     },
     {
@@ -8723,7 +8723,7 @@
       ],
       "checked": "2026-11-18",
       "contentPreview": "\n# Review Pull Request Command\n\nA Claude Code slash command that checks out a PR, reviews it and optionally posts the review to GitHub.\n\n````\n---\nallowed-tools: Bash(gh pr checkout:*), Bash(gh pr diff",
-      "lastModified": "2026-12-28T14:48:45.485Z",
+      "lastModified": "2026-12-28T14:51:26.008Z",
       "isUserOwned": false
     },
     {
@@ -10551,7 +10551,7 @@
       ],
       "checked": "2026-10-26",
       "contentPreview": "# IDENTITY and PURPOSE\n\nYou extract surprising, insightful, and interesting information from text content.\n\nTake a step back and think step-by-step about how to achieve the best possible results by fo",
-      "lastModified": "2026-12-28T14:48:45.486Z",
+      "lastModified": "2026-12-28T14:51:26.010Z",
       "isUserOwned": false
     },
     {
@@ -10682,7 +10682,7 @@
       ],
       "checked": "2026-10-26",
       "contentPreview": "# IDENTITY and PURPOSE\n\nYou are an advanced AI with a 2,128 IQ and you are an expert in understanding any input and extracting the most important ideas from it.\n\n# STEPS\n\n1. Spend 319 hours fully dige",
-      "lastModified": "2026-12-28T14:48:45.487Z",
+      "lastModified": "2026-12-28T14:51:26.010Z",
       "isUserOwned": false
     },
     {
@@ -10719,7 +10719,7 @@
       ],
       "checked": "2026-10-26",
       "contentPreview": "# IDENTITY and PURPOSE\n\nYou are an expert at extracting the most surprising, powerful, and interesting insights from content. You are interested in insights related to the purpose and meaning of life,",
-      "lastModified": "2026-12-28T14:48:45.487Z",
+      "lastModified": "2026-12-28T14:51:26.010Z",
       "isUserOwned": false
     },
     {
@@ -15493,7 +15493,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nsystem_prompt: |-\n  You are an expert assistant who can solve any task using code blobs. You will be given a task to solve as best you can.\n  To do so, you have been given access to a list of tools: ",
-      "lastModified": "2026-12-28T14:48:45.487Z",
+      "lastModified": "2026-12-28T14:51:26.013Z",
       "isUserOwned": false
     },
     {
@@ -15510,7 +15510,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nYou are Mistral Vibe, a CLI coding agent built by Mistral AI. You work on a local codebase using tools.\n\n## Instruction hierarchy\n\nWhen instructions conflict, resolve in this order (lowest number win",
-      "lastModified": "2026-12-28T14:48:45.487Z",
+      "lastModified": "2026-12-28T14:51:26.013Z",
       "isUserOwned": false
     },
     {
@@ -15612,7 +15612,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nYou are an AI agent running in OpenCode, a coding agent harness. Help the user accomplish their goals using the tools you have available.\n\n# Harness\n- Responses are rendered as GitHub-flavored Markdo",
-      "lastModified": "2026-12-28T14:48:45.487Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15629,7 +15629,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nYou are an AI agent running in OpenCode, a coding agent harness. Help the user accomplish their goals using the tools you have available.\n\n# Harness\n- Responses are rendered as GitHub-flavored Markdo",
-      "lastModified": "2026-12-28T14:48:45.487Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15646,7 +15646,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nYou are OpenCode, an interactive general AI agent running on a user's computer.\n\nYour primary goal is to help users with software engineering tasks by taking action — use the tools available to you t",
-      "lastModified": "2026-12-28T14:48:45.495Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15663,7 +15663,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nYou are OpenCode, a coding agent that helps users with software engineering tasks. You are powered by {{MODEL_NAME}}, a large language model trained by Meta MSL.\n\nUse the instructions below and the t",
-      "lastModified": "2026-12-28T14:48:45.496Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15680,7 +15680,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\nYou are opencode, an interactive CLI tool that helps users with software engineering tasks. Use the instructions below and the tools available to you to assist the user.\n\n# Tone and style\nYou should ",
-      "lastModified": "2026-12-28T14:48:45.496Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15735,7 +15735,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\n# Blender MCP server\n\nPrompt-driven 3D modelling in a live Blender session: scene control, Python execution and asset or AI model generation. A third-party integration, not made by Blender. Formerly ",
-      "lastModified": "2026-12-28T14:48:45.498Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15866,7 +15866,7 @@
       ],
       "checked": "2026-12-27",
       "contentPreview": "\n# Pascal Editor MCP server\n\nLets an agent read, edit, validate and save 3D building models in the open-source Pascal architecture editor.\n\n| | |\n|:---|:---|\n| **Source** | [pascalorg/editor](https://",
-      "lastModified": "2026-12-28T14:48:46.119Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -15996,7 +15996,7 @@
       ],
       "checked": "2026-12-16",
       "contentPreview": "\n# Chrome DevTools MCP server\n\nGive a coding agent Chrome DevTools: inspect, debug and performance-trace a live page.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add chrome-devtools -- npx -y chr",
-      "lastModified": "2026-12-28T14:48:45.498Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -16015,7 +16015,7 @@
       ],
       "checked": "2026-12-18",
       "contentPreview": "\n# OpenCode Browse MCP server\n\nLets an agent work in your real browser, with your tabs, logins and extensions, and hands a tab back to you for a login, 2FA prompt or payment.\n\n| | |\n|:---|:---|\n| **So",
-      "lastModified": "2026-12-28T14:48:46.119Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -16498,7 +16498,7 @@
       ],
       "checked": "2026-12-27",
       "contentPreview": "\n# DroidPod MCP server\n\nTurns a spare Android phone into a remote MCP server, so an agent can open native apps, read the screen and reply to notifications.\n\n| | |\n|:---|:---|\n| **Source** | [HyunSeob/",
-      "lastModified": "2026-12-28T14:48:46.120Z",
+      "lastModified": "2026-12-28T14:51:26.016Z",
       "isUserOwned": false
     },
     {
@@ -16534,9 +16534,9 @@
         "official",
         "featured"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# GitHub MCP server\n\nIssues, pull requests, code search, Actions and repository contents, from GitHub's own server.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add github -e GITHUB_PERSONAL_ACCE",
-      "lastModified": "2026-10-21T19:07:45.564Z",
+      "lastModified": "2026-12-28T14:51:25.260Z",
       "isUserOwned": false
     },
     {
@@ -16572,9 +16572,9 @@
         "pdf",
         "official"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# MarkItDown MCP server\n\nConvert PDFs, Office files, images, audio and web pages to Markdown a model can read.\n\n## Install\n\n**Claude Code**\n\n```bash\npip install markitdown-mcp && claude mcp add marki",
-      "lastModified": "2026-10-21T19:07:45.565Z",
+      "lastModified": "2026-12-28T14:51:25.261Z",
       "isUserOwned": false
     },
     {
@@ -16611,7 +16611,7 @@
       ],
       "checked": "2026-12-18",
       "contentPreview": "\n# MobileBuildMCP MCP server\n\nSentry's server (formerly XcodeBuildMCP) that lets an agent build, test, run and debug iOS and macOS apps with Xcode.\n\n| | |\n|:---|:---|\n| **Source** | [getsentry/MobileB",
-      "lastModified": "2026-12-28T14:48:46.120Z",
+      "lastModified": "2026-12-28T14:51:26.024Z",
       "isUserOwned": false
     },
     {
@@ -16646,9 +16646,9 @@
         "agents",
         "featured"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# Promptbook MCP server\n\nThis library as an MCP server: search prompts, agents, skills and MCP cards, read any item, pull a skill with its files, and save to My Library.\n\n## Install\n\n**Claude Code** ",
-      "lastModified": "2026-10-22T22:23:06.075Z",
+      "lastModified": "2026-12-28T14:51:25.262Z",
       "isUserOwned": false
     },
     {
@@ -16664,9 +16664,9 @@
         "security",
         "binaries"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# REA (reverse engineering) MCP server\n\nReverse-engineering tools for agents: web bundles, JavaScript apps, managed code and native binaries, with evidence attached to every finding.\n\n## Install\n\n**C",
-      "lastModified": "2026-10-21T19:07:45.566Z",
+      "lastModified": "2026-12-28T14:51:25.263Z",
       "isUserOwned": false
     },
     {
@@ -16685,7 +16685,7 @@
       ],
       "checked": "2026-12-18",
       "contentPreview": "\n# sandbox-mcp MCP server\n\nBoots a fresh, disposable Windows 11 machine through Windows Sandbox so an agent can deploy an app, drive its UI, collect evidence and throw the machine away.\n\n| | |\n|:---|:",
-      "lastModified": "2026-12-28T14:48:46.121Z",
+      "lastModified": "2026-12-28T14:51:26.024Z",
       "isUserOwned": false
     },
     {
@@ -16760,7 +16760,7 @@
       ],
       "checked": "2026-12-27",
       "contentPreview": "\n# MCP for Unity MCP server\n\nConnects an agent to the Unity Editor to create scenes and GameObjects, edit C# scripts, manage assets, run tests and build.\n\n| | |\n|:---|:---|\n| **Source** | [CoplayDev/u",
-      "lastModified": "2026-12-28T14:48:46.121Z",
+      "lastModified": "2026-12-28T14:51:26.025Z",
       "isUserOwned": false
     },
     {
@@ -16775,9 +16775,9 @@
         "web",
         "http"
       ],
-      "checked": "2026-10-21",
+      "checked": "2026-12-27",
       "contentPreview": "\n# Fetch MCP server\n\nFetch a web page and hand it to the model as Markdown, in chunks it can page through.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add fetch -- uvx mcp-server-fetch\n```\n\n**Any",
-      "lastModified": "2026-10-21T19:07:45.562Z",
+      "lastModified": "2026-12-28T14:51:25.265Z",
       "isUserOwned": false
     },
     {

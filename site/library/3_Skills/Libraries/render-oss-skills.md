@@ -12,11 +12,11 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 # Render Skills for AI Agents
 
-A catalog of 21 skills that teach AI coding tools how to deploy, operate, and debug apps on Render. Each skill is a self-contained `SKILL.md` plus references that any compatible agent can use.
+A catalog of 22 skills that teach AI coding tools how to deploy, operate, and debug apps on Render. Each skill is a self-contained `SKILL.md` plus references that any compatible agent can use.
 
 Use this repo to:
 
@@ -52,7 +52,7 @@ render skills update   # update installed skills
 ### Other ways to install
 
 - Skills CLI: `npx skills add render-oss/skills`
-- Claude Code plugin: `/plugin marketplace add render-oss/skills` then `/plugin install render@skills`
+- [Claude Code plugin](https://github.com/render-oss/render-plugin-claude-code): `/plugin marketplace add render-oss/render-plugin-claude-code` then `/plugin install render`
 - Manual: copy any directory from `skills/` into your tool's skills path (`~/.claude/skills/`, `~/.codex/skills/`, `~/.config/opencode/skills/`, or `~/.cursor/skills/`)
 
 ### Prerequisites
@@ -87,7 +87,7 @@ render skills update   # update installed skills
 
 | Skill | What it helps with |
 | --- | --- |
-| [`render-sandboxes`](https://github.com/render-oss/skills/blob/main/skills/render-sandboxes/SKILL.md) | Run isolated workloads, transfer files, and reuse sandbox snapshots |
+| [`render-sandboxes`](https://github.com/render-oss/skills/blob/main/skills/render-sandboxes/SKILL.md) | Run untrusted or agent-generated code in isolated microVMs, transfer files, and reuse sandbox snapshots |
 | [`render-docker`](https://github.com/render-oss/skills/blob/main/skills/render-docker/SKILL.md) | Build and deploy Docker-based services |
 | [`render-env-vars`](https://github.com/render-oss/skills/blob/main/skills/render-env-vars/SKILL.md) | Manage env vars, secrets, and env groups |
 | [`render-disks`](https://github.com/render-oss/skills/blob/main/skills/render-disks/SKILL.md) | Attach and manage persistent disks |
@@ -126,6 +126,7 @@ Once installed, ask your agent things like:
 - "Add a cron job that runs every night."
 - "Configure custom domains for this web service."
 - "Migrate my Heroku app to Render."
+- "Run untrusted Python code safely in a Render Sandbox."
 
 ## Auto-approval hooks (Claude Code)
 
@@ -172,7 +173,7 @@ skills/
 ├── .github/workflows/   # CI
 ├── hooks/               # Auto-approval hook config for Claude Code
 ├── scripts/             # Install and helper scripts
-├── skills/              # 21 skill directories
+├── skills/              # 22 skill directories
 ├── README.md
 └── LICENSE
 ```

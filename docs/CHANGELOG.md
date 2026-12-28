@@ -44,6 +44,16 @@ _Touched: `scripts/resync-upstream.mjs`, `site/library/3_Skills/Content/General/
 _Touched: `site/library/3_Skills/Development/Engineering/fast-anything/`, `site/library/3_Skills/Development/Engineering/planning-with-files/`, `site/api/prompt-index.json`_
 
 ---
+
+## 2026-12-27 — Library refresh — skills and MCP
+
+- 46 skill library cards in `3_Skills/Libraries/`, each from its repo's GitHub description and README (`refresh-library-cards.mjs`): `agricidaniel-claude-seo`, `ai-automation-tools-agent-skills`, `anthropics-claude-plugins-official`, `anthropics-knowledge-work-plugins`, `artemnovitckii-claude-animation-skills`, `baojie-shiji-kb`, `clerk-skills`, `cloudflare-skills`, `coreyhaines31-marketingskills`, `databricks-databricks-agent-skills`, `datadog-labs-agent-skills`, `davila7-claude-code-templates`, `dietrichgebert-ponytail`, `el4cteo-blender-skills`, `elastic-agent-skills`, `emilkowalski-skills`, `erkamyaman-rust-anything`, `expo-skills`, `garrytan-gstack`, `getsentry-skills`, `github-awesome-copilot`, `google-gemini-gemini-skills`, `google-skills`, `heygen-com-hyperframes`, `huggingface-skills`, `langchain-ai-langchain-skills`, `leonxlnx-cinetic`, `leonxlnx-taste-skill`, `mattpocock-skills`, `microsoft-skills`, `mvanhorn-last30days-skill`, `netlify-context-and-tools`, `nextlevelbuilder-ui-ux-pro-max-skill`, `nvidia-skills`, `obra-superpowers`, `obsidianmd-obsidian-skills`, `pbakaus-impeccable`, `prisma-skills`, `pulumi-agent-skills`, `remotion-dev-skills`, `render-oss-skills`, `sanity-io-agent-toolkit`, `sickn33-agentic-awesome-skills`, `trailofbits-skills`, `wshobson-agents`, `xfstudio-skills`. `xfstudio-skills`: the README GitHub returns was replaced upstream (the Chinese catalogue of 713 skills is now an English introduction).
+- `3_Skills/AI_ML/find-skills`: resynced from `vercel-labs/skills` (MIT) at `cf40f6e`: narrower trigger, no install without the user's confirmation, search results treated as untrusted.
+- `6_MCP_Servers/Reference/fetch`: `modelcontextprotocol/servers` `src/fetch` README: non-public addresses are now refused by default; pip needs Python 3.11.5+.
+- `6_MCP_Servers/Developer_Tools/promptbook`: this repo's `site/mcp/server.ts` and `site/package.json`: Node.js 24, and refreshing a saved copy from its public item.
+- `6_MCP_Servers/Developer_Tools/rea`: `morluto/rea` README: Kuna is a supported native engine.
+- `6_MCP_Servers/Developer_Tools/github`, `markitdown`: re-read from `github/github-mcp-server` and `microsoft/markitdown`, unchanged; `checked` date only.
+
 ## 2026-12-23 — Library: new guides
 
 - `CLI_Tools/grok-build-guide`: `xai-org/grok-build` (Apache-2.0), SpaceXAI's terminal agent: permissions, sandbox, headless runs, MCP, custom models.

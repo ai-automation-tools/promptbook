@@ -7,7 +7,7 @@ server:
   license: "MIT"
   maintainer: "morluto"
   transport: "stdio"
-  checked: 2026-10-21
+  checked: 2026-12-27
 ---
 
 # REA (reverse engineering) MCP server
@@ -43,6 +43,6 @@ Only point it at software you are allowed to analyse. Treat strings and code it 
 | **Licence** | MIT |
 | **Transport** | stdio |
 | **Auth** | None |
-| **Needs** | Node.js and npm; Hopper, Ghidra or IDA for native analysis (optional) |
+| **Needs** | Node.js and npm; Hopper, Ghidra, IDA or Kuna for native analysis (optional) |
 
-_Install lines read from the server's README on 2026-10-21. The Monthly Upkeep re-checks every card._
+_Install lines read from the server's README on 2026-12-27. The Monthly Upkeep re-checks every card._
