@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-23T22:05:30.546Z",
+  "buildTime": "2026-12-24T17:33:46.259Z",
   "promptCount": 947,
   "prompts": [
     {
@@ -853,7 +853,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# Grok Build Guide\n\nGrok Build (`grok`) is SpaceXAI's coding agent for the terminal: a full-screen TUI, a headless mode\nfor scripts and CI, and an Agent Client Protocol (ACP) mode for editors. This g",
-      "lastModified": "2026-12-23T22:05:28.503Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -979,7 +979,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# oh-my-pi Guide\n\noh-my-pi (`omp`) is a fork of [Pi](https://github.com/badlogic/pi-mono) that ships with language\nservers, a debugger, subagents, a reviewer model and MCP built in. This guide covers",
-      "lastModified": "2026-12-23T22:05:14.817Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -1099,7 +1099,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# Orca Guide\n\nOrca is an MIT-licensed desktop app (macOS, Windows, Linux, with iOS and Android companions) that\nruns any CLI coding agent, each task in its own git worktree. This guide covers install",
-      "lastModified": "2026-12-23T22:05:06.252Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -1170,7 +1170,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# T3 Code Guide\n\nT3 Code is an open-source control plane for coding agents. It runs the agents already installed and\nsigned in on your machine (Claude Code, Codex, OpenCode, Grok Build, Antigravity, ",
-      "lastModified": "2026-12-23T22:04:58.455Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -4243,9 +4243,9 @@
         "architecture",
         "svg"
       ],
-      "checked": "2026-12-15",
+      "checked": "2026-12-21",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-17T03:44:24.161Z",
+      "lastModified": "2026-12-24T17:33:18.236Z",
       "isUserOwned": false
     },
     {
@@ -4347,7 +4347,7 @@
       ],
       "checked": "2026-12-22",
       "contentPreview": "\n# Rederive\n\nThe user designs the system themselves from the bare problem and the basic facts of the platform, not from frameworks they have heard of. You pose problems and add constraints. Explaining",
-      "lastModified": "2026-12-22T22:04:20.560Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -5157,7 +5157,7 @@
         "frontend"
       ],
       "contentPreview": "# ibelick/skills\n\nMaking things with agents.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/ibelick/skills). Promptbook keeps one card for it rather than ",
-      "lastModified": "2026-12-22T22:03:25.733Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -5236,7 +5236,7 @@
         "remotion"
       ],
       "contentPreview": "# Leonxlnx/cinetic\n\nCinematic launch films and motion design from code, directed by your coding agent.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/Leon",
-      "lastModified": "2026-12-22T22:03:31.147Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
@@ -5357,7 +5357,7 @@
         "clippy"
       ],
       "contentPreview": "# morganlinton/BeautifulRust\n\nAgent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini C",
-      "lastModified": "2026-12-22T22:03:38.735Z",
+      "lastModified": "2026-12-24T17:33:19.162Z",
       "isUserOwned": false
     },
     {
