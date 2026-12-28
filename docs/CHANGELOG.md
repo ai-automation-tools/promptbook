@@ -21,7 +21,6 @@ Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
-
 ## 2026-12-27 — Upstream resync: humanizer and x-twitter-scraper
 
 **Resynced (drift `behind`, issue #377, 2026-12-21 report)**
@@ -58,6 +57,18 @@ _Touched: `site/library/3_Skills/Development/Engineering/fast-anything/`, `site/
 - `Libraries/leonxlnx-cinetic`: `Leonxlnx/cinetic` (MIT), launch films and motion design from code; a library card.
 - `Libraries/ibelick-skills`: `ibelick/skills` (MIT), UI cleanup, design capture and product-film skills; a library card.
 - `Libraries/morganlinton-beautifulrust`: `morganlinton/BeautifulRust` (MIT), writing, reviewing and porting idiomatic Rust; a library card.
+
+## 2026-12-27 — Library: new MCP servers
+
+- `Developer_Tools/unity-mcp`: `CoplayDev/unity-mcp` (MIT), drive the Unity Editor from an agent.
+- `Apps_and_Services/pascal-editor`: `pascalorg/editor` (MIT), read and edit 3D building models.
+- `Developer_Tools/droidpod`: `HyunSeob/droidpod` (MIT), a spare Android phone as a remote MCP server.
+
+## 2026-12-18 — Library: new MCP servers
+
+- `Browser_Automation/opencode-browse`: `anomalyco/browse` (MIT), agents in your real, signed-in browser.
+- `Developer_Tools/mobilebuildmcp`: `getsentry/MobileBuildMCP` (MIT), build, test and debug iOS and macOS apps with Xcode (formerly XcodeBuildMCP).
+- `Developer_Tools/sandbox-mcp`: `shanselman/sandbox-mcp` (MIT), disposable Windows 11 machines through Windows Sandbox.
 
 ## 2026-12-17 — Library: new agents
 
@@ -1931,7 +1942,6 @@ _Touched: `AGENTS.md`, `CLAUDE.md`, `docs/mcp-server.md`, `docs/README.md`, `doc
 - `Business/Ecommerce/business-plan-prompts.md`: GPT-4 / Claude 3 / Gemini Advanced → Claude Sonnet 5.5 / GPT-6.1 Sol / Gemini 3.8 Flash.
 
 ---
-
 
 ## 2026-10-22 — Renamed to Promptbook
 

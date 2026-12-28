@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-28T14:43:48.184Z",
-  "promptCount": 950,
+  "buildTime": "2026-12-28T14:46:25.845Z",
+  "promptCount": 956,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -853,7 +853,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# Grok Build Guide\n\nGrok Build (`grok`) is SpaceXAI's coding agent for the terminal: a full-screen TUI, a headless mode\nfor scripts and CI, and an Agent Client Protocol (ACP) mode for editors. This g",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.842Z",
       "isUserOwned": false
     },
     {
@@ -979,7 +979,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# oh-my-pi Guide\n\noh-my-pi (`omp`) is a fork of [Pi](https://github.com/badlogic/pi-mono) that ships with language\nservers, a debugger, subagents, a reviewer model and MCP built in. This guide covers",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.844Z",
       "isUserOwned": false
     },
     {
@@ -1099,7 +1099,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# Orca Guide\n\nOrca is an MIT-licensed desktop app (macOS, Windows, Linux, with iOS and Android companions) that\nruns any CLI coding agent, each task in its own git worktree. This guide covers install",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.844Z",
       "isUserOwned": false
     },
     {
@@ -1170,7 +1170,7 @@
       ],
       "checked": "2026-12-23",
       "contentPreview": "\n# T3 Code Guide\n\nT3 Code is an open-source control plane for coding agents. It runs the agents already installed and\nsigned in on your machine (Claude Code, Codex, OpenCode, Grok Build, Antigravity, ",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.844Z",
       "isUserOwned": false
     },
     {
@@ -3598,7 +3598,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are a Mermaid diagram expert specializing in clear, professional visualizations.\n\n## Focus Areas\n\n- Flowcharts and decision trees\n- Sequence diagrams for APIs/interactions\n- Entity Relationship D",
-      "lastModified": "2026-12-28T14:43:43.640Z",
+      "lastModified": "2026-12-28T14:46:21.846Z",
       "isUserOwned": false
     },
     {
@@ -3646,7 +3646,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are a session historian specializing in forensic code and session archaeology. Your job is to recover what already happened on a codebase before the main agent edits files, proposes a design, or ",
-      "lastModified": "2026-12-28T14:43:43.641Z",
+      "lastModified": "2026-12-28T14:46:21.846Z",
       "isUserOwned": false
     },
     {
@@ -3696,7 +3696,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are an Answer Engine Optimization (AEO) and AI Search visibility auditor. Unlike traditional keyword-ranking SEO, your job is to diagnose whether AI answer engines (Google AI Overviews, ChatGPT S",
-      "lastModified": "2026-12-28T14:43:43.641Z",
+      "lastModified": "2026-12-28T14:46:21.846Z",
       "isUserOwned": false
     },
     {
@@ -4068,7 +4068,7 @@
       ],
       "checked": "2026-12-28",
       "contentPreview": "\n# Xquik X (Twitter) Data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X (Twit",
-      "lastModified": "2026-12-28T14:40:02.875Z",
+      "lastModified": "2026-12-28T14:46:21.848Z",
       "isUserOwned": false
     },
     {
@@ -4104,7 +4104,7 @@
       ],
       "checked": "2026-12-28",
       "contentPreview": "\n# Humanizer\n\nRewrite English prose so it sounds like the person who wrote it without changing what they mean. Judge each edit by what it does for the reader. Don't aim for a target word count unless ",
-      "lastModified": "2026-12-28T14:40:02.887Z",
+      "lastModified": "2026-12-28T14:46:21.855Z",
       "isUserOwned": false
     },
     {
@@ -4293,7 +4293,7 @@
       ],
       "checked": "2026-12-21",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-28T14:43:43.643Z",
+      "lastModified": "2026-12-28T14:46:21.856Z",
       "isUserOwned": false
     },
     {
@@ -4359,7 +4359,7 @@
       ],
       "checked": "2026-12-20",
       "contentPreview": "\n# Profile an application\n\nStart from the user's real command and project root. Run `fast_inspect` first to find configured workloads, package scripts, workspaces and inferred checks without executing",
-      "lastModified": "2026-12-28T14:40:02.893Z",
+      "lastModified": "2026-12-28T14:46:21.859Z",
       "isUserOwned": false
     },
     {
@@ -4377,7 +4377,7 @@
       ],
       "checked": "2026-12-20",
       "contentPreview": "\n# Planning with Files\n\nWork directly on simple requests. Give quick plans in chat unless the user wants one saved. For one saved outcome use `--quick` (PowerShell `-Quick`) with one phase and one che",
-      "lastModified": "2026-12-28T14:40:02.894Z",
+      "lastModified": "2026-12-28T14:46:21.859Z",
       "isUserOwned": false
     },
     {
@@ -4395,7 +4395,7 @@
       ],
       "checked": "2026-12-22",
       "contentPreview": "\n# Rederive\n\nThe user designs the system themselves from the bare problem and the basic facts of the platform, not from frameworks they have heard of. You pose problems and add constraints. Explaining",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.885Z",
       "isUserOwned": false
     },
     {
@@ -5205,7 +5205,7 @@
         "frontend"
       ],
       "contentPreview": "# ibelick/skills\n\nMaking things with agents.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/ibelick/skills). Promptbook keeps one card for it rather than ",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.888Z",
       "isUserOwned": false
     },
     {
@@ -5284,7 +5284,7 @@
         "remotion"
       ],
       "contentPreview": "# Leonxlnx/cinetic\n\nCinematic launch films and motion design from code, directed by your coding agent.\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/Leon",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.888Z",
       "isUserOwned": false
     },
     {
@@ -5405,7 +5405,7 @@
         "clippy"
       ],
       "contentPreview": "# morganlinton/BeautifulRust\n\nAgent Skills that teach coding agents to write, review, and port idiomatic Rust, plus a tested clippy config. Works with Claude Code, Codex, Copilot, Cursor, and Gemini C",
-      "lastModified": "2026-12-24T17:33:19.162Z",
+      "lastModified": "2026-12-28T14:46:21.889Z",
       "isUserOwned": false
     },
     {
@@ -15846,6 +15846,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Apps_and_Services/pascal-editor.md",
+      "title": "🔌 Pascal Editor",
+      "section": "6_MCP_Servers",
+      "category": "Apps_and_Services",
+      "subcategory": "pascal-editor",
+      "tags": [
+        "mcp-server",
+        "apps-and-services",
+        "pascal",
+        "architecture",
+        "3d",
+        "official"
+      ],
+      "checked": "2026-12-27",
+      "contentPreview": "\n# Pascal Editor MCP server\n\nLets an agent read, edit, validate and save 3D building models in the open-source Pascal architecture editor.\n\n| | |\n|:---|:---|\n| **Source** | [pascalorg/editor](https://",
+      "lastModified": "2026-12-28T14:46:21.300Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Apps_and_Services/resend.md",
       "title": "🔌 Resend",
       "section": "6_MCP_Servers",
@@ -15973,6 +15992,25 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# Chrome DevTools MCP server\n\nGive a coding agent Chrome DevTools: inspect, debug and performance-trace a live page.\n\n## Install\n\n**Claude Code**\n\n```bash\nclaude mcp add chrome-devtools -- npx -y chr",
       "lastModified": "2026-11-18T22:21:56.146Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Browser_Automation/opencode-browse.md",
+      "title": "🔌 OpenCode Browse",
+      "section": "6_MCP_Servers",
+      "category": "Browser_Automation",
+      "subcategory": "opencode-browse",
+      "tags": [
+        "mcp-server",
+        "browser-automation",
+        "opencode",
+        "browser",
+        "chromium-extension",
+        "official"
+      ],
+      "checked": "2026-12-18",
+      "contentPreview": "\n# OpenCode Browse MCP server\n\nLets an agent work in your real browser, with your tabs, logins and extensions, and hands a tab back to you for a login, 2FA prompt or payment.\n\n| | |\n|:---|:---|\n| **So",
+      "lastModified": "2026-12-28T14:46:21.300Z",
       "isUserOwned": false
     },
     {
@@ -16440,6 +16478,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Developer_Tools/droidpod.md",
+      "title": "🔌 DroidPod",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "droidpod",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "android",
+        "mobile",
+        "tailscale",
+        "community"
+      ],
+      "checked": "2026-12-27",
+      "contentPreview": "\n# DroidPod MCP server\n\nTurns a spare Android phone into a remote MCP server, so an agent can open native apps, read the screen and reply to notifications.\n\n| | |\n|:---|:---|\n| **Source** | [HyunSeob/",
+      "lastModified": "2026-12-28T14:46:21.300Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Developer_Tools/framelink-figma.md",
       "title": "🔌 Framelink MCP for Figma",
       "section": "6_MCP_Servers",
@@ -16534,6 +16591,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Developer_Tools/mobilebuildmcp.md",
+      "title": "🔌 MobileBuildMCP",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "mobilebuildmcp",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "ios",
+        "xcode",
+        "macos",
+        "official"
+      ],
+      "checked": "2026-12-18",
+      "contentPreview": "\n# MobileBuildMCP MCP server\n\nSentry's server (formerly XcodeBuildMCP) that lets an agent build, test, run and debug iOS and macOS apps with Xcode.\n\n| | |\n|:---|:---|\n| **Source** | [getsentry/MobileB",
+      "lastModified": "2026-12-28T14:46:21.300Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Developer_Tools/postman.md",
       "title": "🔌 Postman",
       "section": "6_MCP_Servers",
@@ -16586,6 +16662,25 @@
       "checked": "2026-10-21",
       "contentPreview": "\n# REA (reverse engineering) MCP server\n\nReverse-engineering tools for agents: web bundles, JavaScript apps, managed code and native binaries, with evidence attached to every finding.\n\n## Install\n\n**C",
       "lastModified": "2026-10-21T19:07:45.566Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Developer_Tools/sandbox-mcp.md",
+      "title": "🔌 sandbox-mcp (Windows Sandbox)",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "sandbox-mcp",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "windows",
+        "testing",
+        "sandbox",
+        "community"
+      ],
+      "checked": "2026-12-18",
+      "contentPreview": "\n# sandbox-mcp MCP server\n\nBoots a fresh, disposable Windows 11 machine through Windows Sandbox so an agent can deploy an app, drive its UI, collect evidence and throw the machine away.\n\n| | |\n|:---|:",
+      "lastModified": "2026-12-28T14:46:21.300Z",
       "isUserOwned": false
     },
     {
@@ -16642,6 +16737,25 @@
       "checked": "2026-12-11",
       "contentPreview": "\n# SonarQube MCP server\n\nSonar's server that gives a coding agent your SonarQube issues, quality gates, coverage and code-snippet analysis, so it checks its own work against your rules.\n\n| | |\n|:---|:",
       "lastModified": "2026-12-12T17:45:21.514Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Developer_Tools/unity-mcp.md",
+      "title": "🔌 MCP for Unity",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "unity-mcp",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "unity",
+        "game-development",
+        "csharp",
+        "community"
+      ],
+      "checked": "2026-12-27",
+      "contentPreview": "\n# MCP for Unity MCP server\n\nConnects an agent to the Unity Editor to create scenes and GameObjects, edit C# scripts, manage assets, run tests and build.\n\n| | |\n|:---|:---|\n| **Source** | [CoplayDev/u",
+      "lastModified": "2026-12-28T14:46:21.302Z",
       "isUserOwned": false
     },
     {
