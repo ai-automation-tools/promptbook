@@ -8,7 +8,7 @@
     "output": "library-data-flow.html",
     "repository": {
       "url": "https://github.com/ai-automation-tools/promptbook.git",
-      "revision": "3b8f6e30d9b4cd07c7eb441052cb2930fcda2d42"
+      "revision": "20c1ff739a03e0e8f25517861a2bf05e0b93b5cf"
     }
   },
   "stages": [
