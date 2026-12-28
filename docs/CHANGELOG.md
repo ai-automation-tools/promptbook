@@ -6,6 +6,8 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ## Unreleased
 
+Docs: library data flow diagram re-pinned to `20c1ff73`. `resync-upstream.mjs` (a skill folder's own licence check) and `site/package.json` (dependency bumps) changed; no node, flow or card needed editing (org upkeep, 2026-12-28).
+
 Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84)): two stray low surrogates in a prompt's Markdown could throw while the page rendered it.
 
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
