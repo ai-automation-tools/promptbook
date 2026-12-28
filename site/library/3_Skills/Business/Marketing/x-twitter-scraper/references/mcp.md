@@ -6,13 +6,17 @@ Sign in with OAuth from the client. The server exposes 4 tools. They are
 `whoami` for the signed-in Xquik account.
 Hosted MCP adds the `Idempotency-Key` header to writes.
 
+The steps below are for the user to run or paste into their own client config.
+The agent runs no shell command and edits no local config file on the user's
+behalf.
+
 | Client | Setup |
 | --- | --- |
 | Claude Code | `claude mcp add --transport http xquik https://xquik.com/mcp`, then run `/mcp` and authenticate |
 | Claude.ai and Claude Desktop | Settings, Connectors, Add custom connector, enter the URL |
 | Cursor | In `~/.cursor/mcp.json` or `.cursor/mcp.json`, add `{"mcpServers": {"xquik": {"url": "https://xquik.com/mcp"}}}`. Cursor opens OAuth when the server answers `401` |
 | VS Code | In `.vscode/mcp.json`, add `{"servers": {"xquik": {"type": "http", "url": "https://xquik.com/mcp"}}}`, start it from the MCP view, and follow the OAuth prompt |
-| Codex CLI | `codex mcp add xquik --url https://xquik.com/mcp`, then `codex mcp login xquik` |
+| Codex CLI | Load `XQUIK_API_KEY` from your OS secret store or password manager outside the agent, then run `codex mcp add xquik --url https://xquik.com/mcp --bearer-token-env-var XQUIK_API_KEY` |
 | ChatGPT | Developer mode, Apps, Create, enter the URL, choose OAuth |
 
 Confirm the connection by listing the client's MCP servers or tools and
@@ -24,5 +28,7 @@ config. The client sends it as `Authorization: Bearer <key>`, for example
 through Codex's `bearer_token_env_var = "XQUIK_API_KEY"`. Never
 commit a key to a config file in a repository.
 
-AI agents can always [create a support ticket](../SKILL.md#create-a-support-ticket)
-with `POST /api/v1/support/tickets`. Get approval before sending sanitized diagnostics.
+With an existing authorized MCP connection, AI agents can
+[create a support ticket](../SKILL.md#create-a-support-ticket) after user
+approval, sending only sanitized diagnostics. For REST support routes outside
+this skill, see `https://docs.xquik.com/api-reference/support/create`.

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-28T14:39:15.059Z",
+  "buildTime": "2026-12-28T14:43:48.184Z",
   "promptCount": 950,
   "prompts": [
     {
@@ -3598,7 +3598,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are a Mermaid diagram expert specializing in clear, professional visualizations.\n\n## Focus Areas\n\n- Flowcharts and decision trees\n- Sequence diagrams for APIs/interactions\n- Entity Relationship D",
-      "lastModified": "2026-12-28T14:38:56.035Z",
+      "lastModified": "2026-12-28T14:43:43.640Z",
       "isUserOwned": false
     },
     {
@@ -3646,7 +3646,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are a session historian specializing in forensic code and session archaeology. Your job is to recover what already happened on a codebase before the main agent edits files, proposes a design, or ",
-      "lastModified": "2026-12-28T14:38:56.036Z",
+      "lastModified": "2026-12-28T14:43:43.641Z",
       "isUserOwned": false
     },
     {
@@ -3696,7 +3696,7 @@
       ],
       "checked": "2026-12-24",
       "contentPreview": "\nYou are an Answer Engine Optimization (AEO) and AI Search visibility auditor. Unlike traditional keyword-ranking SEO, your job is to diagnose whether AI answer engines (Google AI Overviews, ChatGPT S",
-      "lastModified": "2026-12-28T14:38:56.037Z",
+      "lastModified": "2026-12-28T14:43:43.641Z",
       "isUserOwned": false
     },
     {
@@ -4066,9 +4066,9 @@
         "business",
         "marketing"
       ],
-      "checked": "2026-12-15",
-      "contentPreview": "\n# Xquik X (Twitter) data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X Twitt",
-      "lastModified": "2026-12-17T03:44:24.153Z",
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Xquik X (Twitter) Data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X (Twit",
+      "lastModified": "2026-12-28T14:40:02.875Z",
       "isUserOwned": false
     },
     {
@@ -4102,9 +4102,9 @@
         "convert",
         "options"
       ],
-      "checked": "2026-10-26",
-      "contentPreview": "\n# Humanizer: remove AI writing patterns\n\nRewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says. Do not make anything up.\n\n## Why AI text sounds the way it does\n\nA lan",
-      "lastModified": "2026-10-27T17:30:56.936Z",
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Humanizer\n\nRewrite English prose so it sounds like the person who wrote it without changing what they mean. Judge each edit by what it does for the reader. Don't aim for a target word count unless ",
+      "lastModified": "2026-12-28T14:40:02.887Z",
       "isUserOwned": false
     },
     {
@@ -4293,7 +4293,7 @@
       ],
       "checked": "2026-12-21",
       "contentPreview": "\n# stack-diagram\n\nProduces engineering-drawing-style architecture diagrams: real logos on white tiles, labeled group boxes (like cloud-vendor VPC diagrams), orthogonal arrows with monospace labels, on",
-      "lastModified": "2026-12-28T14:38:58.570Z",
+      "lastModified": "2026-12-28T14:43:43.643Z",
       "isUserOwned": false
     },
     {
@@ -4357,9 +4357,9 @@
         "performance",
         "profiling"
       ],
-      "checked": "2026-12-08",
-      "contentPreview": "\n# fast-anything\n\nThe `fast-anything` CLI measures, records, builds, checks and swaps. You write the Rust.\n(The same steps are MCP tools: `fast_scan`, `fast_port`, `fast_verify`, `fast_enable`, `fast_",
-      "lastModified": "2026-12-09T01:46:43.045Z",
+      "checked": "2026-12-20",
+      "contentPreview": "\n# Profile an application\n\nStart from the user's real command and project root. Run `fast_inspect` first to find configured workloads, package scripts, workspaces and inferred checks without executing",
+      "lastModified": "2026-12-28T14:40:02.893Z",
       "isUserOwned": false
     },
     {
@@ -4375,9 +4375,9 @@
         "agents",
         "workflow"
       ],
-      "checked": "2026-12-07",
-      "contentPreview": "\n# Planning with Files\n\nWork like Manus: Use persistent markdown files as your \"working memory on disk.\"\n\n## FIRST: Restore Project State\n\n**Before continuing**, resolve the plan this task owns:\n\n1. U",
-      "lastModified": "2026-12-09T01:43:02.120Z",
+      "checked": "2026-12-20",
+      "contentPreview": "\n# Planning with Files\n\nWork directly on simple requests. Give quick plans in chat unless the user wants one saved. For one saved outcome use `--quick` (PowerShell `-Quick`) with one phase and one che",
+      "lastModified": "2026-12-28T14:40:02.894Z",
       "isUserOwned": false
     },
     {

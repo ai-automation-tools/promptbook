@@ -21,6 +21,30 @@ Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+
+## 2026-12-27 — Upstream resync: humanizer and x-twitter-scraper
+
+**Resynced (drift `behind`, issue #377, 2026-12-21 report)**
+- `3_Skills/Content/General/humanizer` ← `blader/humanizer` `skills/humanizer` @ `772ddef` (v3.1.0 to v5.0.2, MIT, unchanged). Pasted text now returns only the finished rewrite, direct quotes and the writer's voice come before the 26 patterns, and the skill may add a fact it knows to be true. The v3.1.0 `README.md` is gone: it described the old behaviour, and upstream's skill folder has none.
+- `3_Skills/Business/Marketing/x-twitter-scraper` ← `xquik-dev/x-twitter-scraper` `skills/x-twitter-scraper` @ `fa2e91e` (MIT, unchanged). Monitor events are read only on request, the user creates webhooks so signing secrets stay out of chat, support tickets go through MCP only, and the price tables are current.
+- Both stamped paths now name the folder upstream uses. Local descriptions and tags are kept.
+
+**Fixed**
+- `scripts/resync-upstream.mjs` refuses a skill whose stamped upstream `SKILL.md` is at the repo root. It used to match no upstream files and delete the local copy as stale.
+
+_Touched: `scripts/resync-upstream.mjs`, `site/library/3_Skills/Content/General/humanizer/`, `site/library/3_Skills/Business/Marketing/x-twitter-scraper/`, `site/api/prompt-index.json`_
+
+## 2026-12-19 — Upstream resync: fast-anything and planning-with-files
+
+**Resynced (drift `behind`, issue #377, 2026-12-15 report)**
+- `3_Skills/Development/Engineering/fast-anything` ← `EL4CTEO/fast-anything` `skills/fast-anything` @ `54f0e8d` (Apache-2.0, unchanged). Upstream's Fast Anything 3.0.0 (2026-12-12) turned the skill from a port-to-Rust loop into "profile an application": `fast_inspect`, `fast_scan`, `fast_plan`, then `fast_go` or `fast_prepare` and `fast_verify`. New `agents/openai.yaml` from upstream.
+- `3_Skills/Development/Engineering/planning-with-files` ← `OthmanAdi/planning-with-files` `skills/planning-with-files` @ `3cc19df` (v3.34.2, MIT, unchanged). Upstream cut `SKILL.md` from about 6,000 words to 1,400 and moved detail into `reference.md` and a new `verification.md`; scripts and templates updated, `scripts/verify-plan.py` added.
+- Both were exact copies with no local content. Each `SKILL.md`'s upstream-owned frontmatter (`description`, and for planning-with-files `hooks` and `metadata.version`) now matches upstream too, since the resync script keeps local frontmatter and the old descriptions no longer described the bodies. `tags`, `license` and the category are kept.
+- Not taken: `3_Skills/Content/General/humanizer` (`blader/humanizer`, whose `SKILL.md` sits at the repo root). `resync-upstream.mjs --dry-run` reads that path as the folder `SKILL.m` and would prune both local files, so the skill is left as it is.
+
+_Touched: `site/library/3_Skills/Development/Engineering/fast-anything/`, `site/library/3_Skills/Development/Engineering/planning-with-files/`, `site/api/prompt-index.json`_
+
+---
 ## 2026-12-23 — Library: new guides
 
 - `CLI_Tools/grok-build-guide`: `xai-org/grok-build` (Apache-2.0), SpaceXAI's terminal agent: permissions, sandbox, headless runs, MCP, custom models.
