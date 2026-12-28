@@ -4,7 +4,17 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-24 — Library: new agents
+
+- `Development/session-historian`: `VoltAgent/awesome-claude-code-subagents` (MIT), recovers past decisions and fixes from git history and local transcripts.
+- `Product/aeo-visibility-auditor`: `VoltAgent/awesome-claude-code-subagents` (MIT), audits why AI answer engines don't cite a page.
+- `Development/mermaid-expert`: `wshobson/agents` (MIT), Mermaid flowcharts, sequences and ERDs.
+
 ## Unreleased
+
+Docs: library data flow diagram re-pinned to `20c1ff73`. `resync-upstream.mjs` (a skill folder's own licence check) and `site/package.json` (dependency bumps) changed; no node, flow or card needed editing (org upkeep, 2026-12-28).
+
+Upstream check 2026-12-27: `version: 2` removed from `site/vercel.json` (Vercel lists it as a deprecated legacy property, [vercel.json reference](https://vercel.com/docs/project-configuration/vercel-json)). Roadmap item added under **Upkeep** for the `helmet` 9, `motion` 15 and Fontsource 6 majors, and two rows added to `UPSTREAMS.md` (Claude Code MCP setup, Tailscale Serve).
 
 Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84)): two stray low surrogates in a prompt's Markdown could throw while the page rendered it.
 

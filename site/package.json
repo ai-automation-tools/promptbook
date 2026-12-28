@@ -34,7 +34,7 @@
     "@modelcontextprotocol/server": "^2.6.0",
     "@tailwindcss/vite": "^4.3.5",
     "@types/archiver": "^8.0.0",
-    "@vitejs/plugin-react": "^6.3.1",
+    "@vitejs/plugin-react": "^6.4.0",
     "archiver": "^8.0.0",
     "clsx": "^2.1.1",
     "dotenv": "^18.0.10",
@@ -42,7 +42,7 @@
     "fuse.js": "^7.5.0",
     "gray-matter": "^4.0.3",
     "helmet": "^8.3.1",
-    "lucide-react": "^1.94.0",
+    "lucide-react": "^1.96.0",
     "motion": "^14.14.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -51,7 +51,7 @@
     "rehype-sanitize": "^6.0.0",
     "remark-gfm": "^4.0.1",
     "tailwind-merge": "^3.7.3",
-    "vite": "^8.4.4",
+    "vite": "^8.4.6",
     "zod": "^4.6.7"
   },
   "devDependencies": {
@@ -61,12 +61,12 @@
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "autoprefixer": "^10.7.1",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "playwright-core": "^1.66.1",
     "tailwindcss": "^4.1.14",
     "tsx": "^4.23.16",
     "typescript": "~7.1.2",
-    "vite": "^8.4.4"
+    "vite": "^8.4.6"
   },
   "overrides": {
     "minimatch": "^11.0.1"
