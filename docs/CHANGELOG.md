@@ -12,6 +12,18 @@ Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date ord
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
 
+## 2026-12-27 — Upstream resync: humanizer and x-twitter-scraper
+
+**Resynced (drift `behind`, issue #377, 2026-12-21 report)**
+- `3_Skills/Content/General/humanizer` ← `blader/humanizer` `skills/humanizer` @ `772ddef` (v3.1.0 to v5.0.2, MIT, unchanged). Pasted text now returns only the finished rewrite, direct quotes and the writer's voice come before the 26 patterns, and the skill may add a fact it knows to be true. The v3.1.0 `README.md` is gone: it described the old behaviour, and upstream's skill folder has none.
+- `3_Skills/Business/Marketing/x-twitter-scraper` ← `xquik-dev/x-twitter-scraper` `skills/x-twitter-scraper` @ `fa2e91e` (MIT, unchanged). Monitor events are read only on request, the user creates webhooks so signing secrets stay out of chat, support tickets go through MCP only, and the price tables are current.
+- Both stamped paths now name the folder upstream uses. Local descriptions and tags are kept.
+
+**Fixed**
+- `scripts/resync-upstream.mjs` refuses a skill whose stamped upstream `SKILL.md` is at the repo root. It used to match no upstream files and delete the local copy as stale.
+
+_Touched: `scripts/resync-upstream.mjs`, `site/library/3_Skills/Content/General/humanizer/`, `site/library/3_Skills/Business/Marketing/x-twitter-scraper/`, `site/api/prompt-index.json`_
+
 ## 2026-12-19 — Upstream resync: fast-anything and planning-with-files
 
 **Resynced (drift `behind`, issue #377, 2026-12-15 report)**

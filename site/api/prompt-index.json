@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "buildTime": "2026-12-24T17:36:02.555Z",
+  "buildTime": "2026-12-28T06:16:56.308Z",
   "promptCount": 947,
   "prompts": [
     {
@@ -4018,9 +4018,9 @@
         "business",
         "marketing"
       ],
-      "checked": "2026-12-15",
-      "contentPreview": "\n# Xquik X (Twitter) data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X Twitt",
-      "lastModified": "2026-12-17T03:44:24.153Z",
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Xquik X (Twitter) Data API\n\n> Xquik is an independent third-party service. Not affiliated with X Corp. \"Twitter\" and \"X\" are trademarks of X Corp.\n\nXquik is the world's fastest and cheapest X (Twit",
+      "lastModified": "2026-12-28T06:16:43.493Z",
       "isUserOwned": false
     },
     {
@@ -4054,9 +4054,9 @@
         "convert",
         "options"
       ],
-      "checked": "2026-10-26",
-      "contentPreview": "\n# Humanizer: remove AI writing patterns\n\nRewrite AI-sounding text so it reads like the writer, not a chatbot. Keep what it says. Do not make anything up.\n\n## Why AI text sounds the way it does\n\nA lan",
-      "lastModified": "2026-10-27T17:30:56.936Z",
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Humanizer\n\nRewrite English prose so it sounds like the person who wrote it without changing what they mean. Judge each edit by what it does for the reader. Don't aim for a target word count unless ",
+      "lastModified": "2026-12-28T06:16:43.373Z",
       "isUserOwned": false
     },
     {
