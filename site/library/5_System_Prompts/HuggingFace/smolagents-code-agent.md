@@ -7,8 +7,8 @@ upstream:
   match: exact
   repo: huggingface/smolagents
   path: src/smolagents/prompts/code_agent.yaml
-  ref: 2689e450364d451a0afa0a5e883d12a031c125dd
-  checked: 2026-11-18
+  ref: 89ee947ff91b55342234dc353fd5d04f9e1df29a
+  checked: 2026-12-16
   license: Apache-2.0
 ---
 

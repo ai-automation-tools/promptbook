@@ -1,7 +1,7 @@
 ---
 title: "🧵 Extract Article Wisdom"
 description: "Extract wisdom from articles, organizing into actionable takeaways."
-tags: ["fabric","pattern","extract","self","article","wisdom"]
+tags: ["fabric","pattern","extract","self","article","wisdom","featured"]
 category: "Fabric"
 subcategory: "Extract"
 upstream:

@@ -196,6 +196,9 @@ for (const rel of skills) {
         && p.split("/").slice(-2)[0] === path.basename(localDir));
   if (!upSkill) { console.error(`✗ ${rel}: not found in ${u.repo}`); failed++; continue; }
 
+  // A repo-root SKILL.md has no folder to mirror: upDir would be "SKILL.m", match nothing, and
+  // every local file would be pruned as stale.
+  if (!upSkill.includes("/")) { console.error(`✗ ${rel}: upstream SKILL.md is at the repo root; stamp a folder path or resync by hand`); failed++; continue; }
   const upDir = upSkill.slice(0, upSkill.lastIndexOf("/"));
   const members = t.blobs.filter((p) => p.startsWith(upDir + "/"));
 
