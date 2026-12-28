@@ -18,7 +18,10 @@ top; `scripts/upstream.test.mjs` fails CI on a prompt without one.
 ├── Gemini_CLI_Action/<Topic>/             # google-github-actions/run-gemini-cli, 5 prompts (Apache-2.0)
 ├── Anthropic_Quickstarts/<Topic>/         # anthropics/claude-quickstarts, 5 agent prompts
 ├── Claude_Code_Action/<Topic>/            # anthropics/claude-code-action, 1 command prompt
-└── MG_Styles_15/General/                  # Vincentwei1021/mg-styles-15, 13 motion-design film prompts
+├── MG_Styles_15/General/                  # Vincentwei1021/mg-styles-15, 13 motion-design film prompts
+├── Vibe_Coding_Toolkit/General/           # soumatheusgomes/vibe-coding-toolkit, 2 coding prompts
+├── Paper_Proofreading/General/            # LimHyungTae/awesome-claudecode-paper-proofreading, 1 prompt
+└── CPP_Motion_Guide/General/              # cth9191/cpp-motion-guide, 1 video-guide prompt
 ```
 
 One top-level folder per collection, then the collection's own grouping. Every collection is

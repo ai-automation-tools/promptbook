@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-28T14:51:30.676Z",
-  "promptCount": 956,
+  "buildTime": "2026-12-28T22:04:30.943Z",
+  "promptCount": 960,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -6044,6 +6044,24 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# Knowledge Wiki Organizer Agent\n\nA sub-agent that merges analyzer findings into the wiki's Markdown pages and keeps them organized.\n\n````\nYou are a memory-directory organizer. You run once, after a ",
       "lastModified": "2026-11-18T23:08:29.393Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/CPP_Motion_Guide/General/shot-list-motion-guide.md",
+      "title": "🎥 Shot List to Motion Guide",
+      "section": "4_Prompts",
+      "category": "CPP_Motion_Guide",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "video",
+        "storyboard",
+        "camera",
+        "claude"
+      ],
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Shot List to Motion Guide\n\nRun it inside a clone of [cth9191/cpp-motion-guide](https://github.com/cth9191/cpp-motion-guide).\n\n````text\nTurn my shot list into a silent 1080p motion guide using this ",
+      "lastModified": "2026-12-28T22:04:26.322Z",
       "isUserOwned": false
     },
     {
@@ -14938,6 +14956,60 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# SOP Voice Workflow Backend\n\nA backend prompt that follows a store SOP with real function tools, never inventing offer IDs, receipts or ETAs.\n\n````\nYou are the procedure backend for Blossom Store. T",
       "lastModified": "2026-11-18T23:08:29.414Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/Paper_Proofreading/General/paper-figure-feedback.md",
+      "title": "📊 Paper Figure Feedback",
+      "section": "4_Prompts",
+      "category": "Paper_Proofreading",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "research",
+        "academic-writing",
+        "figures",
+        "review"
+      ],
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Paper Figure Feedback\n\n## Compatibility\n\nThis file is designed to work in either environment:\n\n- attach or reference it directly in a Claude Code or Codex session\n- copy or merge it into a paper wo",
+      "lastModified": "2026-12-28T22:04:27.357Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/Vibe_Coding_Toolkit/General/brainstorm-to-plan.md",
+      "title": "🧭 Brainstorm to Plan",
+      "section": "4_Prompts",
+      "category": "Vibe_Coding_Toolkit",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "coding",
+        "planning",
+        "requirements",
+        "agents"
+      ],
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Brainstorm to Plan\n\n## When to use\n\nUse this prompt whenever a request is open or vague enough that an agent\ncould reasonably build three different things from it — for example, \"add\na notification",
+      "lastModified": "2026-12-28T22:04:27.822Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "4_Prompts/Vibe_Coding_Toolkit/General/multi-agent-code-review.md",
+      "title": "🕵️ Multi-Agent Code Review",
+      "section": "4_Prompts",
+      "category": "Vibe_Coding_Toolkit",
+      "subcategory": "General",
+      "tags": [
+        "prompt",
+        "coding",
+        "code-review",
+        "subagents",
+        "security"
+      ],
+      "checked": "2026-12-28",
+      "contentPreview": "\n# Multi-Agent Code Review\n\n## When to use\n\nUse this prompt before merging any nontrivial change, instead of relying\non a single review pass — which inevitably favors whichever perspective\nthat review",
+      "lastModified": "2026-12-28T22:04:27.824Z",
       "isUserOwned": false
     },
     {
