@@ -1,6 +1,20 @@
 {
-  "checked": "2026-12-15",
+  "checked": "2026-12-21",
   "items": {
+    "2_Agents/AI_ML/Agent_SDK/agent-sdk-verifier-py.md": {
+      "verdict": "current",
+      "repo": "anthropics/claude-plugins-official",
+      "path": "plugins/agent-sdk-dev/agents/agent-sdk-verifier-py.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/AI_ML/Agent_SDK/agent-sdk-verifier-ts.md": {
+      "verdict": "current",
+      "repo": "anthropics/claude-plugins-official",
+      "path": "plugins/agent-sdk-dev/agents/agent-sdk-verifier-ts.md",
+      "branch": "main",
+      "extra": 0
+    },
     "2_Agents/AI_ML/AI_Engineering_SMEs/ai-engineer.md": {
       "verdict": "current",
       "repo": "VoltAgent/awesome-claude-code-subagents",
@@ -61,6 +75,13 @@
       "verdict": "current",
       "repo": "VoltAgent/awesome-claude-code-subagents",
       "path": "categories/05-data-ai/postgres-pro.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/AI_ML/Data_SMEs/vector-database-engineer.md": {
+      "verdict": "current",
+      "repo": "wshobson/agents",
+      "path": "plugins/llm-application-dev/agents/vector-database-engineer.md",
       "branch": "main",
       "extra": 0
     },
@@ -785,6 +806,13 @@
       "branch": "main",
       "extra": 0
     },
+    "2_Agents/Quality/launch-readiness-auditor.md": {
+      "verdict": "current",
+      "repo": "VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/04-quality-security/launch-readiness-auditor.md",
+      "branch": "main",
+      "extra": 0
+    },
     "2_Agents/Quality/performance-engineer.md": {
       "verdict": "current",
       "repo": "wshobson/agents",
@@ -867,7 +895,7 @@
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills/SKILL.md",
       "branch": "main",
-      "extra": 0.12
+      "extra": 0.17
     },
     "3_Skills/AI_ML/whisper/SKILL.md": {
       "verdict": "current",
@@ -884,11 +912,11 @@
       "extra": 0
     },
     "3_Skills/Business/Marketing/x-twitter-scraper/SKILL.md": {
-      "verdict": "current",
+      "verdict": "behind",
       "repo": "xquik-dev/x-twitter-scraper",
       "path": "skills/x-twitter-scraper/SKILL.md",
       "branch": "master",
-      "extra": 0
+      "extra": 0.13
     },
     "3_Skills/Content/General/humanizer/SKILL.md": {
       "verdict": "behind",
@@ -918,6 +946,13 @@
       "branch": "main",
       "extra": 0
     },
+    "3_Skills/Content/socratic-tutor/SKILL.md": {
+      "verdict": "current",
+      "repo": "janestreet/agent_skills",
+      "path": "socratic-tutor/SKILL.md",
+      "branch": "master",
+      "extra": 0
+    },
     "3_Skills/Data/scholar-evaluation/SKILL.md": {
       "verdict": "current",
       "repo": "K-Dense-AI/claude-scientific-skills",
@@ -940,11 +975,11 @@
       "extra": 0
     },
     "3_Skills/Design/archify/SKILL.md": {
-      "verdict": "current",
+      "verdict": "drifted",
       "repo": "tt-a1i/archify",
       "path": "archify/SKILL.md",
       "branch": "main",
-      "extra": 0
+      "extra": 0.18
     },
     "3_Skills/Design/diagram-design/SKILL.md": {
       "verdict": "drifted",
