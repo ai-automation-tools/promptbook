@@ -6,6 +6,8 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ## Unreleased
 
+Docs: library data flow diagram re-pinned to `20c1ff73`. `resync-upstream.mjs` (a skill folder's own licence check) and `site/package.json` (dependency bumps) changed; no node, flow or card needed editing (org upkeep, 2026-12-28).
+
 Upstream check 2026-12-27: `version: 2` removed from `site/vercel.json` (Vercel lists it as a deprecated legacy property, [vercel.json reference](https://vercel.com/docs/project-configuration/vercel-json)). Roadmap item added under **Upkeep** for the `helmet` 9, `motion` 15 and Fontsource 6 majors, and two rows added to `UPSTREAMS.md` (Claude Code MCP setup, Tailscale Serve).
 
 Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84)): two stray low surrogates in a prompt's Markdown could throw while the page rendered it.
@@ -13,6 +15,7 @@ Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g
 Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+
 ## 2026-12-23 — Library: new guides
 
 - `CLI_Tools/grok-build-guide`: `xai-org/grok-build` (Apache-2.0), SpaceXAI's terminal agent: permissions, sandbox, headless runs, MCP, custom models.
@@ -85,6 +88,7 @@ _Touched: `site/library/1_Guides/IDE_Extensions/`, `site/api/prompt-index.json`,
 _Touched: `site/library/6_MCP_Servers/`, `site/api/prompt-index.json`_
 
 ---
+
 ## 2026-12-11 — Upstream check
 
 **Upstreams** (`docs/UPSTREAMS.md`)
@@ -103,12 +107,14 @@ _Touched: `docs/UPSTREAMS.md`_
 - `Development/Backend/graphql-architect`: `wshobson/agents` (MIT), GraphQL federation and schema design.
 
 _Touched: `site/library/2_Agents/`, `site/api/prompt-index.json`, `NOTICE`, `docs/CHANGELOG.md`_
+
 ## 2026-12-09 — Library: new guides
 
 - `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
 - `1_Guides/API_Providers/koog-guide.md`: JetBrains' Kotlin/Java agent framework, repo `JetBrains/koog`, Apache-2.0.
 
 _Touched: `site/library/1_Guides/API_Providers/`, `site/api/prompt-index.json`_
+
 ## 2026-12-09 — Archify resynced under Apache-2.0
 
 **Upstream drift** (issue #377; open question answered 2026-12-08)
@@ -159,6 +165,7 @@ _Touched: `homepage/docs/`, `homepage/fonts/`, `homepage/index.html`, `scripts/h
 ## 2026-12-05 — Code diagram refresh
 
 - `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
+
 ## 2026-12-05 — Upstream resync: TypeScript MCP expert
 
 **Resynced (drift `behind`, 89% of upstream's lines missing)**
@@ -178,9 +185,11 @@ _Touched: `site/library/2_Agents/Development/Backend/typescript-mcp-expert.md`, 
 ## 2026-12-04 — Library: new MCP servers
 
 - Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
+
 ## 2026-12-03 — Library: new agents
 
 - Four exact copies, each with an `upstream:` block: `Quality/threat-modeling-expert.md` and `DevOps/monorepo-architect.md` (`wshobson/agents`, MIT), `Research/market-research-analyst.md` and `Research/technical-researcher.md` (`davepoon/buildwithclaude`, MIT; new `Research/` folder).
+
 ## 2026-12-03 — The suite's shortcuts work inside Promptbook
 
 - Embed contract v2 (`site/src/lib/embed.ts`): framed with `?embed=1`, Alt+S and Alt+0…9 go to the shell as `{suite: 1, contract: 2, type: 'key', key: 's' | '0'…'9'}` instead of stopping at the frame, so the suite switcher's shortcuts work wherever the focus is. Ctrl, Meta or Shift held means it's not the shell's. Every message now carries `contract: 2`. `test:browser` presses them inside the frame.
@@ -781,6 +790,7 @@ System prompts marked `behind` or `drifted` in `upstream-status.json` were resyn
 Next month: 15 more `drifted` system prompts (Anthropic and others, `github-copilot-chat` onward), 2 `LouisShark` Gemini Gems, `blader/humanizer` (skill, off limits); featured floor still short: agents 4 of 4 met, skills 3 of 4, prompts 0 of 4.
 
 _Touched: `site/library/5_System_Prompts/**` (above), the six featured files, `site/api/prompt-index.json`, `docs/CHANGELOG.md`._
+
 ## 2026-11-18 — Library: prefill, 10 new MCP servers
 
 Ten cards from reputable sources (official vendor servers first), each written from the server's own README read that day: Todoist (`todoist/todoist-mcp`, MIT), Contentful (`contentful/contentful-mcp-server`, MIT), Perplexity (`perplexityai/modelcontextprotocol`, MIT), Brave Search (`brave/brave-search-mcp-server`, MIT), Azure DevOps (`microsoft/azure-devops-mcp`, MIT), Postman (`postmanlabs/postman-mcp-server`, Apache-2.0), Mobile MCP (`mobile-next/mobile-mcp`, Apache-2.0), Firebase (`firebase/firebase-tools`, MIT), DuckDB and MotherDuck (`motherduckdb/mcp-server-motherduck`, MIT) and Postgres MCP Pro (`crystaldba/postgres-mcp`, MIT). The `6_MCP_Servers` README now counts 54 cards.
@@ -1078,6 +1088,7 @@ _Touched: `docs/ROADMAP.md`, `docs/CHANGELOG.md`._
 The library data-flow diagram is re-pinned to the current commit after `site/package.json` changed (dependency version bumps only). The cited script lines and every label still hold, so only the pin and generated files moved.
 
 _Touched: `docs/diagrams/`, `homepage/diagram/`, `docs/CHANGELOG.md`._
+
 ## 2026-11-10 — Security sweep: a ZIP import has a total size cap
 
 A My Library import now stops once its entries unpack to more than 100 MB in total. Each entry was already capped at about 564 KB, but 5,000 small, highly compressed entries could still unpack to gigabytes in memory on a writable local copy. `readZip` also refuses anything that isn't a Buffer. A new hostile-archive case in `test:my-library` covers the cap.
@@ -2196,6 +2207,7 @@ _Touched: `site/library/2_Agents/**`, `site/library/6_MCP_Servers/**`, `site/lib
   - `3_Skills/Platform_Integrations/Project_Hub/project-hub-scan/` ← `Skills/Projects/project-hub/project-hub-scan/SKILL.md`
 
 _Touched: the folders above, `site/api/prompt-index.json`, `docs/CHANGELOG.md`._
+
 ## 2026-10-21 — Skills refresh, generated Skill Packs, repo discovery, a data-driven Resources menu
 
 Four more pieces of the library's upkeep move from "someone should" to a script.
