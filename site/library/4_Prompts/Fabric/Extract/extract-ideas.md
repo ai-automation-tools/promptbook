@@ -1,7 +1,7 @@
 ---
 title: "🧵 Extract Ideas"
 description: "Extract/organize concepts and applications into idea collections."
-tags: ["fabric","pattern","extract","analysis","ideas"]
+tags: ["fabric","pattern","extract","analysis","ideas","featured"]
 category: "Fabric"
 subcategory: "Extract"
 upstream:
