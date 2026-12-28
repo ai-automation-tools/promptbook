@@ -7,6 +7,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 ## Unreleased
 
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-27 — Library: new MCP servers
+
+- `Developer_Tools/unity-mcp`: `CoplayDev/unity-mcp` (MIT), drive the Unity Editor from an agent.
+- `Apps_and_Services/pascal-editor`: `pascalorg/editor` (MIT), read and edit 3D building models.
+- `Developer_Tools/droidpod`: `HyunSeob/droidpod` (MIT), a spare Android phone as a remote MCP server.
+
 ## 2026-12-18 — Library: new MCP servers
 
 - `Browser_Automation/opencode-browse`: `anomalyco/browse` (MIT), agents in your real, signed-in browser.

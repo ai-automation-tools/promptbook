@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-18T22:03:30.864Z",
-  "promptCount": 942,
+  "buildTime": "2026-12-28T07:20:48.015Z",
+  "promptCount": 945,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -15651,6 +15651,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Apps_and_Services/pascal-editor.md",
+      "title": "🔌 Pascal Editor",
+      "section": "6_MCP_Servers",
+      "category": "Apps_and_Services",
+      "subcategory": "pascal-editor",
+      "tags": [
+        "mcp-server",
+        "apps-and-services",
+        "pascal",
+        "architecture",
+        "3d",
+        "official"
+      ],
+      "checked": "2026-12-27",
+      "contentPreview": "\n# Pascal Editor MCP server\n\nLets an agent read, edit, validate and save 3D building models in the open-source Pascal architecture editor.\n\n| | |\n|:---|:---|\n| **Source** | [pascalorg/editor](https://",
+      "lastModified": "2026-12-28T07:20:37.627Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Apps_and_Services/resend.md",
       "title": "🔌 Resend",
       "section": "6_MCP_Servers",
@@ -15796,7 +15815,7 @@
       ],
       "checked": "2026-12-18",
       "contentPreview": "\n# OpenCode Browse MCP server\n\nLets an agent work in your real browser, with your tabs, logins and extensions, and hands a tab back to you for a login, 2FA prompt or payment.\n\n| | |\n|:---|:---|\n| **So",
-      "lastModified": "2026-12-18T22:02:14.962Z",
+      "lastModified": "2026-12-28T07:20:37.632Z",
       "isUserOwned": false
     },
     {
@@ -16264,6 +16283,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Developer_Tools/droidpod.md",
+      "title": "🔌 DroidPod",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "droidpod",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "android",
+        "mobile",
+        "tailscale",
+        "community"
+      ],
+      "checked": "2026-12-27",
+      "contentPreview": "\n# DroidPod MCP server\n\nTurns a spare Android phone into a remote MCP server, so an agent can open native apps, read the screen and reply to notifications.\n\n| | |\n|:---|:---|\n| **Source** | [HyunSeob/",
+      "lastModified": "2026-12-28T07:20:37.627Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Developer_Tools/framelink-figma.md",
       "title": "🔌 Framelink MCP for Figma",
       "section": "6_MCP_Servers",
@@ -16504,6 +16542,25 @@
       "checked": "2026-12-11",
       "contentPreview": "\n# SonarQube MCP server\n\nSonar's server that gives a coding agent your SonarQube issues, quality gates, coverage and code-snippet analysis, so it checks its own work against your rules.\n\n| | |\n|:---|:",
       "lastModified": "2026-12-12T17:45:21.514Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Developer_Tools/unity-mcp.md",
+      "title": "🔌 MCP for Unity",
+      "section": "6_MCP_Servers",
+      "category": "Developer_Tools",
+      "subcategory": "unity-mcp",
+      "tags": [
+        "mcp-server",
+        "developer-tools",
+        "unity",
+        "game-development",
+        "csharp",
+        "community"
+      ],
+      "checked": "2026-12-27",
+      "contentPreview": "\n# MCP for Unity MCP server\n\nConnects an agent to the Unity Editor to create scenes and GameObjects, edit C# scripts, manage assets, run tests and build.\n\n| | |\n|:---|:---|\n| **Source** | [CoplayDev/u",
+      "lastModified": "2026-12-28T07:20:37.627Z",
       "isUserOwned": false
     },
     {

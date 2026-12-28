@@ -28,11 +28,9 @@ Lets an agent work in your real browser, with your tabs, logins and extensions, 
 **Claude Code** (installs the `browse` binary, adds the MCP entry to Claude Code and pairs the extension)
 
 ```bash
-curl -fsSL https://opencode.ai/browse/install | bash
+npx @opencode/browse install
 browse install -a claude
 ```
-
-On Windows, the README's installer is `irm https://opencode.ai/browse/install.ps1 | iex` in PowerShell. `npx @opencode/browse install` also works.
 
 **Any MCP client** (`mcpServers` config; `browse install --agent none` prints this entry with your path)
 
