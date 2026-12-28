@@ -4,9 +4,60 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-24 — Library: new agents
+
+- `Development/session-historian`: `VoltAgent/awesome-claude-code-subagents` (MIT), recovers past decisions and fixes from git history and local transcripts.
+- `Product/aeo-visibility-auditor`: `VoltAgent/awesome-claude-code-subagents` (MIT), audits why AI answer engines don't cite a page.
+- `Development/mermaid-expert`: `wshobson/agents` (MIT), Mermaid flowcharts, sequences and ERDs.
+
 ## Unreleased
 
+Docs: library data flow diagram re-pinned to `20c1ff73`. `resync-upstream.mjs` (a skill folder's own licence check) and `site/package.json` (dependency bumps) changed; no node, flow or card needed editing (org upkeep, 2026-12-28).
+
+Upstream check 2026-12-27: `version: 2` removed from `site/vercel.json` (Vercel lists it as a deprecated legacy property, [vercel.json reference](https://vercel.com/docs/project-configuration/vercel-json)). Roadmap item added under **Upkeep** for the `helmet` 9, `motion` 15 and Fontsource 6 majors, and two rows added to `UPSTREAMS.md` (Claude Code MCP setup, Tailscale Serve).
+
+Security: `parse5` 8.1.1 in `site/`, through `hast-util-raw` ([GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84)): two stray low surrogates in a prompt's Markdown could throw while the page rendered it.
+
+Docs sweep 2026-12-18: the 2026-12-12 and 2026-12-14 entries moved into date order; no entry reworded.
+
 Roadmap item added under **Features**: `search_library` as an MCP App, so hosts that render MCP Apps (Claude, ChatGPT, VS Code, Goose) show results as cards a person can browse and open, with no change for other hosts. MCP Apps is MCP's official UI extension, and `@modelcontextprotocol/ext-apps` 2.x is built on the SDK v2 the server already runs (2.0.4, 2026-10-27), so the server can add a view without a new SDK (monthly roadmap refresh, 2026-12-11).
+## 2026-12-27 — Upstream resync: humanizer and x-twitter-scraper
+
+**Resynced (drift `behind`, issue #377, 2026-12-21 report)**
+- `3_Skills/Content/General/humanizer` ← `blader/humanizer` `skills/humanizer` @ `772ddef` (v3.1.0 to v5.0.2, MIT, unchanged). Pasted text now returns only the finished rewrite, direct quotes and the writer's voice come before the 26 patterns, and the skill may add a fact it knows to be true. The v3.1.0 `README.md` is gone: it described the old behaviour, and upstream's skill folder has none.
+- `3_Skills/Business/Marketing/x-twitter-scraper` ← `xquik-dev/x-twitter-scraper` `skills/x-twitter-scraper` @ `fa2e91e` (MIT, unchanged). Monitor events are read only on request, the user creates webhooks so signing secrets stay out of chat, support tickets go through MCP only, and the price tables are current.
+- Both stamped paths now name the folder upstream uses. Local descriptions and tags are kept.
+
+**Fixed**
+- `scripts/resync-upstream.mjs` refuses a skill whose stamped upstream `SKILL.md` is at the repo root. It used to match no upstream files and delete the local copy as stale.
+
+_Touched: `scripts/resync-upstream.mjs`, `site/library/3_Skills/Content/General/humanizer/`, `site/library/3_Skills/Business/Marketing/x-twitter-scraper/`, `site/api/prompt-index.json`_
+
+## 2026-12-19 — Upstream resync: fast-anything and planning-with-files
+
+**Resynced (drift `behind`, issue #377, 2026-12-15 report)**
+- `3_Skills/Development/Engineering/fast-anything` ← `EL4CTEO/fast-anything` `skills/fast-anything` @ `54f0e8d` (Apache-2.0, unchanged). Upstream's Fast Anything 3.0.0 (2026-12-12) turned the skill from a port-to-Rust loop into "profile an application": `fast_inspect`, `fast_scan`, `fast_plan`, then `fast_go` or `fast_prepare` and `fast_verify`. New `agents/openai.yaml` from upstream.
+- `3_Skills/Development/Engineering/planning-with-files` ← `OthmanAdi/planning-with-files` `skills/planning-with-files` @ `3cc19df` (v3.34.2, MIT, unchanged). Upstream cut `SKILL.md` from about 6,000 words to 1,400 and moved detail into `reference.md` and a new `verification.md`; scripts and templates updated, `scripts/verify-plan.py` added.
+- Both were exact copies with no local content. Each `SKILL.md`'s upstream-owned frontmatter (`description`, and for planning-with-files `hooks` and `metadata.version`) now matches upstream too, since the resync script keeps local frontmatter and the old descriptions no longer described the bodies. `tags`, `license` and the category are kept.
+- Not taken: `3_Skills/Content/General/humanizer` (`blader/humanizer`, whose `SKILL.md` sits at the repo root). `resync-upstream.mjs --dry-run` reads that path as the folder `SKILL.m` and would prune both local files, so the skill is left as it is.
+
+_Touched: `site/library/3_Skills/Development/Engineering/fast-anything/`, `site/library/3_Skills/Development/Engineering/planning-with-files/`, `site/api/prompt-index.json`_
+
+---
+## 2026-12-23 — Library: new guides
+
+- `CLI_Tools/grok-build-guide`: `xai-org/grok-build` (Apache-2.0), SpaceXAI's terminal agent: permissions, sandbox, headless runs, MCP, custom models.
+- `CLI_Tools/t3-code-guide`: `pingdotgg/t3code` (MIT), one interface for Claude Code, Codex and others, with remote access from a phone.
+- `CLI_Tools/orca-guide`: `stablyai/orca` (MIT), parallel agents in git worktrees: CLI, orchestration, scheduled automations.
+- `CLI_Tools/oh-my-pi-guide`: `can1357/oh-my-pi` (MIT), the `omp` fork of Pi: models, approval modes, headless runs, MCP.
+
+## 2026-12-22 — Library: new skills
+
+- `Development/Engineering/rederive`: `EricJujianZou/rederive` (MIT), teaches a codebase by having you re-derive its design decisions; a single skill, copied unchanged.
+- `Libraries/leonxlnx-cinetic`: `Leonxlnx/cinetic` (MIT), launch films and motion design from code; a library card.
+- `Libraries/ibelick-skills`: `ibelick/skills` (MIT), UI cleanup, design capture and product-film skills; a library card.
+- `Libraries/morganlinton-beautifulrust`: `morganlinton/BeautifulRust` (MIT), writing, reviewing and porting idiomatic Rust; a library card.
+
 ## 2026-12-27 — Library: new MCP servers
 
 - `Developer_Tools/unity-mcp`: `CoplayDev/unity-mcp` (MIT), drive the Unity Editor from an agent.
@@ -38,6 +89,10 @@ Roadmap item added under **Features**: `search_library` as an MCP App, so hosts 
 - `Libraries/heydamir-unslop`: `heydamir/unslop` (CC-BY-4.0), turns AI-looking UI into a designed interface; a library card.
 - `Libraries/erkamyaman-rust-anything`: `erkamyaman/rust-anything` (MIT), piece-by-piece rewrites into Rust checked against the original; a library card.
 
+## 2026-12-14 — Library: new prompts
+
+- `MG_Styles_15/General/cel-animation-line-boil-film`, `collage-cutout-animation-film`, `shape-morph-film`, `aurora-glassmorphism-film`: `Vincentwei1021/mg-styles-15` (MIT), four more of its motion-design film prompts (05, 06, 08, 12). 18-hanazi and 19-paperclip are still uncopied.
+
 ## 2026-12-12 — A skill folder's own licence is read before resync
 
 **Provenance scripts** (roadmap, Upkeep)
@@ -50,22 +105,19 @@ _Touched: `scripts/licence.mjs`, `scripts/check-upstream-drift.mjs`, `scripts/re
 
 ---
 
-## 2026-12-14 — Library: new prompts
-
-- `MG_Styles_15/General/cel-animation-line-boil-film`, `collage-cutout-animation-film`, `shape-morph-film`, `aurora-glassmorphism-film`: `Vincentwei1021/mg-styles-15` (MIT), four more of its motion-design film prompts (05, 06, 08, 12). 18-hanazi and 19-paperclip are still uncopied.
-
-## 2026-12-10 — Library: new agents
-
-- `Quality/silent-failure-hunter`: `anthropics/claude-plugins-official` (Apache-2.0), error-handling auditor from the pr-review-toolkit plugin. Its description is single-quoted so strict YAML parsers accept it; the text is unchanged.
-- `AI_ML/Other/skill-reviewer`: `anthropics/claude-plugins-official` (Apache-2.0), reviews a skill's quality and trigger description.
-- `Development/Backend/graphql-architect`: `wshobson/agents` (MIT), GraphQL federation and schema design.
-
-_Touched: `site/library/2_Agents/`, `site/api/prompt-index.json`, `NOTICE`, `docs/CHANGELOG.md`_
 ## 2026-12-12 — Diagram re-pinned
 
 - Weekly diagram check: the cited files changed only in dependency pins, the setup-node action and a footer Docs link, so no node, range or card changed. Library data-flow diagram re-pinned to current `main`.
 
 _Touched: `docs/diagrams/`_
+
+## 2026-12-12 — Library refresh — guides
+
+- Merged into `IDE_Extensions/cursor_ai_guide.md` and deleted four generic stubs with nothing the guide lacked: `cursor-advanced-usage.md`, `cursor-ide-guide.md`, `cursor-setup-guide.md`, `cursor_ide_guide.md`. `cursor_ai_guide.md`: "MCP (Mission Control Protocol)" corrected to Model Context Protocol (the library's own MCP SDK guides). Cursor's docs page did not serve usable Cursor content this run, so no other Cursor claim was re-verified and no `checked:` was set.
+- Merged `IDE_Extensions/continue_dev_vscode_guide.md` into `continue_dev_guide.md` and deleted it (the fuller guide already covers VS Code install, `Cmd/Ctrl+I`, Ollama; the stub's `~/.continue/config.json` is the older format).
+- Merged `IDE_Extensions/amazon-codewhisperer-guide.md` into `amazon-q-guide.md` and deleted it. `amazon-q-guide.md` (`checked: 2026-12-12`): notes that the Amazon Q Developer CLI is now Kiro CLI, closed-source, with the open repo on critical security fixes only (README of `aws/amazon-q-developer-cli`; AWS Q Developer FAQ for Kiro).
+
+_Touched: `site/library/1_Guides/IDE_Extensions/`, `site/api/prompt-index.json`, `docs/CHANGELOG.md`_
 
 ## 2026-12-11 — Library: new MCP servers
 
@@ -76,20 +128,6 @@ _Touched: `docs/diagrams/`_
 _Touched: `site/library/6_MCP_Servers/`, `site/api/prompt-index.json`_
 
 ---
-## 2026-12-12 — Library refresh — guides
-
-- Merged into `IDE_Extensions/cursor_ai_guide.md` and deleted four generic stubs with nothing the guide lacked: `cursor-advanced-usage.md`, `cursor-ide-guide.md`, `cursor-setup-guide.md`, `cursor_ide_guide.md`. `cursor_ai_guide.md`: "MCP (Mission Control Protocol)" corrected to Model Context Protocol (the library's own MCP SDK guides). Cursor's docs page did not serve usable Cursor content this run, so no other Cursor claim was re-verified and no `checked:` was set.
-- Merged `IDE_Extensions/continue_dev_vscode_guide.md` into `continue_dev_guide.md` and deleted it (the fuller guide already covers VS Code install, `Cmd/Ctrl+I`, Ollama; the stub's `~/.continue/config.json` is the older format).
-- Merged `IDE_Extensions/amazon-codewhisperer-guide.md` into `amazon-q-guide.md` and deleted it. `amazon-q-guide.md` (`checked: 2026-12-12`): notes that the Amazon Q Developer CLI is now Kiro CLI, closed-source, with the open repo on critical security fixes only (README of `aws/amazon-q-developer-cli`; AWS Q Developer FAQ for Kiro).
-
-_Touched: `site/library/1_Guides/IDE_Extensions/`, `site/api/prompt-index.json`, `docs/CHANGELOG.md`_
-
-## 2026-12-09 — Library: new guides
-
-- `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
-- `1_Guides/API_Providers/koog-guide.md`: JetBrains' Kotlin/Java agent framework, repo `JetBrains/koog`, Apache-2.0.
-
-_Touched: `site/library/1_Guides/API_Providers/`, `site/api/prompt-index.json`_
 ## 2026-12-11 — Upstream check
 
 **Upstreams** (`docs/UPSTREAMS.md`)
@@ -101,6 +139,19 @@ _Touched: `docs/UPSTREAMS.md`_
 
 ---
 
+## 2026-12-10 — Library: new agents
+
+- `Quality/silent-failure-hunter`: `anthropics/claude-plugins-official` (Apache-2.0), error-handling auditor from the pr-review-toolkit plugin. Its description is single-quoted so strict YAML parsers accept it; the text is unchanged.
+- `AI_ML/Other/skill-reviewer`: `anthropics/claude-plugins-official` (Apache-2.0), reviews a skill's quality and trigger description.
+- `Development/Backend/graphql-architect`: `wshobson/agents` (MIT), GraphQL federation and schema design.
+
+_Touched: `site/library/2_Agents/`, `site/api/prompt-index.json`, `NOTICE`, `docs/CHANGELOG.md`_
+## 2026-12-09 — Library: new guides
+
+- `1_Guides/API_Providers/strands-harness-guide.md`: the Strands harness (`create_harness`, the `strands` CLI), repo `strands-agents/harness-sdk`, Apache-2.0.
+- `1_Guides/API_Providers/koog-guide.md`: JetBrains' Kotlin/Java agent framework, repo `JetBrains/koog`, Apache-2.0.
+
+_Touched: `site/library/1_Guides/API_Providers/`, `site/api/prompt-index.json`_
 ## 2026-12-09 — Archify resynced under Apache-2.0
 
 **Upstream drift** (issue #377; open question answered 2026-12-08)
@@ -128,9 +179,6 @@ _Touched: `homepage/docs/`, `homepage/fonts/`, `homepage/index.html`, `scripts/h
 
 ---
 
-## 2026-12-05 — Code diagram refresh
-
-- `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
 ## 2026-12-08 — Library: new skills
 
 - `stack-diagram` (caru-ini/stack-diagram, MIT) in `3_Skills/Design/`: describe a tech stack, get an architecture diagram with real logos as HTML, PNG or TSX.
@@ -151,9 +199,9 @@ _Touched: `homepage/docs/`, `homepage/fonts/`, `homepage/index.html`, `scripts/h
 
 ---
 
-## 2026-12-04 — Library: new MCP servers
+## 2026-12-05 — Code diagram refresh
 
-- Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
+- `docs/diagrams/library-data-flow` re-pinned to `fa78e30f`: line ranges follow the shared `walkLibrary()` in `lib/library.ts` (the index build and the full listing now use one walk), the copy duplicate check now includes subcategory, MCP search adds full-text recall, and the resync script refuses a relicensed upstream.
 ## 2026-12-05 — Upstream resync: TypeScript MCP expert
 
 **Resynced (drift `behind`, 89% of upstream's lines missing)**
@@ -170,6 +218,9 @@ _Touched: `site/library/2_Agents/Development/Backend/typescript-mcp-expert.md`, 
 - MCP cards re-read against their READMEs and stamped `server.checked: 2026-12-05`: `Browser_Automation/playwright.md` (`microsoft/playwright-mcp`), `Cloud_Platforms/aws.md` (`awslabs/mcp`), `Cloud_Platforms/supabase.md` (`supabase/mcp`), `Developer_Tools/context7.md` (`upstash/context7`), all unchanged otherwise; `Cloud_Platforms/cloudflare.md` (`cloudflare/mcp-server-cloudflare`) now says "Browser Run" and drops the deprecated Workers observability server from its blurb.
 - Left for the Monthly Upkeep: `Apps_and_Services/blender.md` (card says MIT, GitHub says GPL-3.0); `3_Skills/Content/General/humanizer` and `3_Skills/Design/diagram-design` (drifted, resync not safe, see PR); `3_Skills/Design/archify` (open question).
 
+## 2026-12-04 — Library: new MCP servers
+
+- Two cards, each written from the server's own README read that day (nothing copied): `Apps_and_Services/mapbox.md` (`mapbox/mcp-server`, MIT) and `Apps_and_Services/auth0.md` (`auth0/auth0-mcp-server`, MIT).
 ## 2026-12-03 — Library: new agents
 
 - Four exact copies, each with an `upstream:` block: `Quality/threat-modeling-expert.md` and `DevOps/monorepo-architect.md` (`wshobson/agents`, MIT), `Research/market-research-analyst.md` and `Research/technical-researcher.md` (`davepoon/buildwithclaude`, MIT; new `Research/` folder).
@@ -1891,7 +1942,6 @@ _Touched: `AGENTS.md`, `CLAUDE.md`, `docs/mcp-server.md`, `docs/README.md`, `doc
 - `Business/Ecommerce/business-plan-prompts.md`: GPT-4 / Claude 3 / Gemini Advanced → Claude Sonnet 5.5 / GPT-6.1 Sol / Gemini 3.8 Flash.
 
 ---
-
 
 ## 2026-10-22 — Renamed to Promptbook
 
