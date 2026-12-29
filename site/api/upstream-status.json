@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-21",
+  "checked": "2026-12-28",
   "items": {
     "2_Agents/AI_ML/Agent_SDK/agent-sdk-verifier-py.md": {
       "verdict": "current",
@@ -652,6 +652,13 @@
       "branch": "main",
       "extra": 0
     },
+    "2_Agents/Development/mermaid-expert.md": {
+      "verdict": "current",
+      "repo": "wshobson/agents",
+      "path": "plugins/documentation-generation/agents/mermaid-expert.md",
+      "branch": "main",
+      "extra": 0
+    },
     "2_Agents/Development/planner.md": {
       "verdict": "current",
       "repo": "affaan-m/ECC",
@@ -663,6 +670,13 @@
       "verdict": "current",
       "repo": "affaan-m/ECC",
       "path": "agents/refactor-cleaner.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/Development/session-historian.md": {
+      "verdict": "current",
+      "repo": "VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/06-developer-experience/session-historian.md",
       "branch": "main",
       "extra": 0
     },
@@ -747,6 +761,13 @@
       "verdict": "current",
       "repo": "anthropics/claude-plugins-official",
       "path": "plugins/code-modernization/agents/legacy-analyst.md",
+      "branch": "main",
+      "extra": 0
+    },
+    "2_Agents/Product/aeo-visibility-auditor.md": {
+      "verdict": "current",
+      "repo": "VoltAgent/awesome-claude-code-subagents",
+      "path": "categories/08-business-product/aeo-visibility-auditor.md",
       "branch": "main",
       "extra": 0
     },
@@ -891,11 +912,11 @@
       "extra": 0
     },
     "3_Skills/AI_ML/find-skills/SKILL.md": {
-      "verdict": "drifted",
+      "verdict": "current",
       "repo": "vercel-labs/skills",
       "path": "skills/find-skills/SKILL.md",
       "branch": "main",
-      "extra": 0.17
+      "extra": 0
     },
     "3_Skills/AI_ML/whisper/SKILL.md": {
       "verdict": "current",
@@ -912,18 +933,18 @@
       "extra": 0
     },
     "3_Skills/Business/Marketing/x-twitter-scraper/SKILL.md": {
-      "verdict": "behind",
+      "verdict": "current",
       "repo": "xquik-dev/x-twitter-scraper",
       "path": "skills/x-twitter-scraper/SKILL.md",
       "branch": "master",
-      "extra": 0.13
+      "extra": 0
     },
     "3_Skills/Content/General/humanizer/SKILL.md": {
-      "verdict": "behind",
+      "verdict": "current",
       "repo": "blader/humanizer",
-      "path": "SKILL.md",
+      "path": "skills/humanizer/SKILL.md",
       "branch": "main",
-      "extra": 0.71
+      "extra": 0
     },
     "3_Skills/Content/General/i-have-adhd/SKILL.md": {
       "verdict": "current",
@@ -975,18 +996,18 @@
       "extra": 0
     },
     "3_Skills/Design/archify/SKILL.md": {
-      "verdict": "drifted",
+      "verdict": "behind",
       "repo": "tt-a1i/archify",
       "path": "archify/SKILL.md",
       "branch": "main",
-      "extra": 0.18
+      "extra": 0.67
     },
     "3_Skills/Design/diagram-design/SKILL.md": {
       "verdict": "drifted",
       "repo": "cathrynlavery/diagram-design",
       "path": "skills/diagram-design/SKILL.md",
       "branch": "main",
-      "extra": 0.13
+      "extra": 0.54
     },
     "3_Skills/Design/popular-web-designs/SKILL.md": {
       "verdict": "current",
@@ -1028,7 +1049,14 @@
       "repo": "OthmanAdi/planning-with-files",
       "path": "skills/planning-with-files/SKILL.md",
       "branch": "master",
-      "extra": 0.99
+      "extra": 0.33
+    },
+    "3_Skills/Development/Engineering/rederive/SKILL.md": {
+      "verdict": "current",
+      "repo": "EricJujianZou/rederive",
+      "path": "skills/rederive/SKILL.md",
+      "branch": "master",
+      "extra": 0
     },
     "3_Skills/Development/Git/git-pushing/SKILL.md": {
       "verdict": "current",
