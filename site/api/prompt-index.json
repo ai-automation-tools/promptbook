@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-28T22:04:30.943Z",
-  "promptCount": 960,
+  "buildTime": "2026-12-29T22:06:32.952Z",
+  "promptCount": 963,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -4345,6 +4345,24 @@
       "isUserOwned": false
     },
     {
+      "id": "3_Skills/Development/Engineering/aae/SKILL.md",
+      "title": "aae",
+      "section": "3_Skills",
+      "category": "Development",
+      "subcategory": "Engineering",
+      "tags": [
+        "skill",
+        "development",
+        "performance",
+        "benchmarking",
+        "optimization"
+      ],
+      "checked": "2026-12-29",
+      "contentPreview": "\n# Autonomous Performance Tuning via the Algorithm Engineering Cycle\n\nThis program turns an autonomous agent into a performance engineer that follows the Algorithm Engineering (AE) methodology: a cycl",
+      "lastModified": "2026-12-29T22:06:11.331Z",
+      "isUserOwned": false
+    },
+    {
       "id": "3_Skills/Development/Engineering/fast-anything/SKILL.md",
       "title": "fast-anything",
       "section": "3_Skills",
@@ -4444,6 +4462,24 @@
       "checked": "2026-10-23",
       "contentPreview": "\n# Next.js Best Practices\n\n> Principles for Next.js App Router development.\n\n---\n\n## 1. Server vs Client Components\n\n### Decision Tree\n\n```\nDoes it need...?\n│\n├── useState, useEffect, event handlers\n│",
       "lastModified": "2026-10-27T17:42:24.735Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Development/Testing/tear/SKILL.md",
+      "title": "tear",
+      "section": "3_Skills",
+      "category": "Development",
+      "subcategory": "Testing",
+      "tags": [
+        "skill",
+        "development",
+        "testing",
+        "property-based-testing",
+        "concurrency"
+      ],
+      "checked": "2026-12-29",
+      "contentPreview": "\n# tear\n\ntear finds bugs by generating inputs (property tests) or sequences of actions (model tests) against **your real code**, then **shrinks** any failure to a minimal case and prints a **replay to",
+      "lastModified": "2026-12-29T22:06:11.910Z",
       "isUserOwned": false
     },
     {
@@ -5107,6 +5143,24 @@
       ],
       "contentPreview": "# google/skills\n\nAgent Skills for Google products and technologies\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/google/skills). Promptbook keeps one car",
       "lastModified": "2026-12-05T15:00:52.929Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "3_Skills/Libraries/googlechrome-modern-web-guidance.md",
+      "title": "GoogleChrome/modern-web-guidance",
+      "section": "3_Skills",
+      "category": "Libraries",
+      "subcategory": "googlechrome-modern-web-guidance",
+      "tags": [
+        "skill",
+        "skill-library",
+        "development",
+        "web",
+        "frontend",
+        "chrome"
+      ],
+      "contentPreview": "# GoogleChrome/modern-web-guidance\n\nKeep your coding agent up to date with the latest web best practices\n\nA skill library: browse and install its skills from [the repo on GitHub](https://github.com/Go",
+      "lastModified": "2026-12-29T22:05:05.789Z",
       "isUserOwned": false
     },
     {
