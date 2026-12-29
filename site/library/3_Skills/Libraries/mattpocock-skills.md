@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-28:*
 
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">
@@ -109,6 +109,14 @@ npx skills@latest add mattpocock/skills -a <agent>  # cursor, opencode, devin, w
 ```
 
 When the installer asks which skills to take, include `setup-matt-pocock-skills`. To update, run `npx skills@latest update`, and re-run `add` to pick up new skills.
+
+To install one skill exactly as it was at a commit, pin the installer and use the full SHA:
+
+```bash
+npx skills@1.10.1 add https://github.com/mattpocock/skills/tree/<full-sha>/skills/engineering/domain-modeling --copy
+```
+
+`skills-lock.json` records the commit it came from.
 
 </details>
 

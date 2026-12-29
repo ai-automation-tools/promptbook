@@ -1,7 +1,7 @@
 ---
 title: "🧵 Extract Insights"
 description: "Extract insights about life, tech, presenting as bullet points."
-tags: ["fabric","pattern","extract","self","insights"]
+tags: ["fabric","pattern","extract","self","insights","featured"]
 category: "Fabric"
 subcategory: "Extract"
 upstream:

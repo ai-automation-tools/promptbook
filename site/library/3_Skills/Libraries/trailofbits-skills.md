@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-11-18:*
+*The repo's README, copied 2026-12-28:*
 
 # Trail of Bits Skills Marketplace
 
@@ -139,6 +139,7 @@ cd /path/to/parent  # e.g., if repo is at ~/projects/skills, be in ~/projects
 | [goal-prompt](https://github.com/trailofbits/skills/blob/main/plugins/goal-prompt/) | Draft `/goal` commands for goal mode in Claude Code and Codex — verifiable completion conditions formatted to a copy-ready single line |
 | [github-triage](https://github.com/trailofbits/skills/blob/main/plugins/github-triage/) | Triage open GitHub issues and PRs: merge ready bot/approved PRs, review unreviewed ones via subagents, close resolved issues with cited comments, cross-link pending fixes, and score the rest with local-only priority and change-size estimates |
 | [let-fate-decide](https://github.com/trailofbits/skills/blob/main/plugins/let-fate-decide/) | Draw Tarot cards using cryptographic randomness to add entropy to vague planning |
+| [migrate-orjson-to-meteorjson](https://github.com/trailofbits/skills/blob/main/plugins/migrate-orjson-to-meteorjson/) | Migrate direct orjson imports and report remaining transitive dependencies |
 | [modern-cpp](https://github.com/trailofbits/skills/blob/main/plugins/modern-cpp/) | Modern C++ best practices (C++20/23/26) with compiler hardening and safe idioms |
 | [modern-python](https://github.com/trailofbits/skills/blob/main/plugins/modern-python/) | Modern Python tooling and best practices with uv, ruff, and pytest |
 | [open-sourcing](https://github.com/trailofbits/skills/blob/main/plugins/open-sourcing/) | Prepare a repository for public release: secrets hygiene, licensing, CI readiness, and release automation |

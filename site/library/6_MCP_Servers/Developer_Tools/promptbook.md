@@ -8,7 +8,7 @@ server:
   license: "Apache-2.0"
   maintainer: "ai-automation-tools (this project)"
   transport: "stdio"
-  checked: 2026-10-21
+  checked: 2026-12-27
 ---
 
 # Promptbook MCP server
@@ -41,7 +41,7 @@ claude mcp add promptbook -- npm --prefix /path/to/promptbook/site run --silent 
 - Search every section and My Library by words, section, category or tags, and read any item in full
 - Return a skill's `SKILL.md` with its support files, and list the Skill Packs
 - Offer featured and My Library prompts as slash commands, plus `library_prompt` for any id
-- Save, update and delete My Library prompts (not offered when `READ_ONLY=true`)
+- Save, update and delete My Library prompts, and refresh a saved copy from its public item (not offered when `READ_ONLY=true`)
 
 ## Notes
 
@@ -56,6 +56,6 @@ It reads the folders on your disk, so nothing else needs to be running and nothi
 | **Licence** | Apache-2.0 |
 | **Transport** | stdio |
 | **Auth** | None. Local files only |
-| **Needs** | Node.js 20+, a clone of this repo with `npm install` run in `site/` |
+| **Needs** | Node.js 24, a clone of this repo with `npm install` run in `site/` |
 
-_Install lines tested with Claude Code on 2026-10-22. The Monthly Upkeep re-checks every card._
+_Install lines tested with Claude Code on 2026-10-22; tools and requirements re-read from the code on 2026-12-27. The Monthly Upkeep re-checks every card._

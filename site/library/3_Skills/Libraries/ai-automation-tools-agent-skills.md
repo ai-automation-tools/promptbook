@@ -12,7 +12,7 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
 
 ---
 
-*The repo's README, copied 2026-12-05:*
+*The repo's README, copied 2026-12-28:*
 
 <a id="readme-top"></a>
 
@@ -30,14 +30,14 @@ A skill library: browse and install its skills from [the repo on GitHub](https:/
   <a href="https://agent-skills.ai-automation-tools.dev">Showcase site</a> ·
   <a href="#-skill-catalog">Catalog</a> ·
   <a href="#-using-a-skill">Install</a> ·
-  <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/docs/USING-SKILLS.md">Authoring guide</a> ·
+  <a href="https://agent-skills.ai-automation-tools.dev/docs/">Docs</a> ·
   <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/docs/ROADMAP.md">Roadmap</a> ·
   <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/docs/CHANGELOG.md">Changelog</a>
 </p>
 
 <p align="center">
   <a href="https://agent-skills.ai-automation-tools.dev"><img src="https://img.shields.io/badge/live-agent--skills.ai--automation--tools.dev-F2B34B?style=for-the-badge" alt="Live at agent-skills.ai-automation-tools.dev"></a>
-  <img src="https://img.shields.io/badge/skills-14-2ea44f?style=for-the-badge" alt="14 skills">
+  <img src="https://img.shields.io/badge/skills-16-2ea44f?style=for-the-badge" alt="16 skills">
   <img src="https://img.shields.io/badge/format-SKILL.md-8B5CF6?style=for-the-badge" alt="SKILL.md format">
   <img src="https://img.shields.io/badge/agent-Claude%20Code-D97757?style=for-the-badge" alt="Built for Claude Code">
   <a href="https://github.com/ai-automation-tools"><img src="https://img.shields.io/badge/org-ai--automation--tools-0078D4?style=for-the-badge&logo=github&logoColor=white" alt="ai-automation-tools"></a>
@@ -69,7 +69,9 @@ A collection of reusable skills for Claude Code and compatible AI agents. Each s
 | [**📈 business-plan-builder**](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/skill-data/core/business/business-plan-builder/README.md) | Business | Evaluates business ideas and writes a decision memo and build plan. |
 | [**🍳 recipe-validator**](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/skill-data/core/cooking/recipe-validator/README.md) | Cooking | Checks recipes for food safety, nutrition, quantities, and allergens. |
 | [**🏗️ repo-docs-builder**](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/skill-data/core/documentation/repo-docs-builder/README.md) | Documentation | Organizes repositories and creates linked READMEs, a docs tree, and the roadmap + changelog that go with it. |
+| [**🗂️ docs-html-library**](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/skill-data/core/documentation/docs-html-library/README.md) | Documentation | Turns a folder of Markdown docs into a themed static HTML library that opens from disk, and schedules a rebuild so it follows every edit. |
 | [**🐞 debugging-methodology**](https://github.com/ai-automation-tools/agent-skills/blob/main/skills/core/engineering/debugging-methodology/SKILL.md) | Engineering | Finds the root cause of a bug by reproducing it and testing one hypothesis at a time. |
+| [**🔪 diff-carve**](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/skill-data/core/engineering/diff-carve/README.md) | Engineering | Carves an oversized git branch or PR into a dependency-ordered stack of small, scored PR layers. |
 | [**🧱 full-stack-feature**](https://github.com/ai-automation-tools/agent-skills/blob/main/skills/core/engineering/full-stack-feature/SKILL.md) | Engineering | Delivers a feature across database, API and UI as one verified slice. |
 | [**⚡ performance-optimization**](https://github.com/ai-automation-tools/agent-skills/blob/main/skills/core/engineering/performance-optimization/SKILL.md) | Engineering | Profiles first, then fixes the biggest bottleneck. |
 | [**🧪 testing-strategy**](https://github.com/ai-automation-tools/agent-skills/blob/main/skills/core/engineering/testing-strategy/SKILL.md) | Engineering | Decides what to test and at which level. |
@@ -88,7 +90,6 @@ belongs here too; `npx skills` already installs it from its repo.
 | [**🌐 project-hub-scaffold**](https://github.com/ai-automation-tools/project-hub/tree/main/skills/project-hub-scaffold) | `project-hub` | Builds a local web interface for browsing project documents. |
 | [**🗓️ cronsole-windows-jobs**](https://github.com/ai-automation-tools/cronsole/tree/main/skills/cronsole-windows-jobs) | `cronsole` | Designs, registers and verifies a Windows Task Scheduler job from one of four proven archetypes. |
 | [**☁️ cronsole-claude-routines**](https://github.com/ai-automation-tools/cronsole/tree/main/skills/cronsole-claude-routines) | `cronsole` | Designs, creates and tracks a Claude Code scheduled task. |
-| [**🔪 diff-carve**](https://github.com/ai-automation-tools/diff-carve/tree/main/skills/diff-carve) | `diff-carve` | Runs DiffCarve to cut an oversized pull request into reviewable slices. |
 | [**👻 ghost-grant**](https://github.com/ai-automation-tools/nhi-toolkit/tree/main/tools/ghost-grant/skills/ghost-grant) | `ghost-grant` | Checks that the credentials a retired AI agent held have actually stopped working. |
 
 ## 🧭 Domain skills
@@ -116,7 +117,7 @@ public org repo, with where it lives and whether any copy has drifted.
 
 <a id="-using-a-skill"></a>
 
-See the [Using Skills guide](https://github.com/ai-automation-tools/agent-skills/blob/main/docs/USING-SKILLS.md) for installation and authoring instructions, or browse [Resources](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/README.md) for examples and supporting material. What's planned next is in the [roadmap](https://github.com/ai-automation-tools/agent-skills/blob/main/docs/ROADMAP.md), and what has already changed is in the [changelog](https://github.com/ai-automation-tools/agent-skills/blob/main/docs/CHANGELOG.md).
+See the [docs](https://agent-skills.ai-automation-tools.dev/docs/) for installation and authoring instructions (on Claude Code alone, Core also installs [as a plugin](https://agent-skills.ai-automation-tools.dev/docs/install.html#claude-code-plugin), no PowerShell needed), or browse [Resources](https://github.com/ai-automation-tools/agent-skills/blob/main/resources/README.md) for examples and supporting material. What's planned next is in the [roadmap](https://github.com/ai-automation-tools/agent-skills/blob/main/docs/ROADMAP.md), and what has already changed is in the [changelog](https://github.com/ai-automation-tools/agent-skills/blob/main/docs/CHANGELOG.md).
 
 ## 📄 License
 
@@ -125,5 +126,5 @@ See the [Using Skills guide](https://github.com/ai-automation-tools/agent-skills
 ---
 
 <p align="center">
-  <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/docs/USING-SKILLS.md">Using Skills</a> · <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/docs/README.md">Docs</a> · <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/LICENSE">License</a>
+  <a href="https://agent-skills.ai-automation-tools.dev/docs/">Using Skills</a> · <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/docs/README.md">Docs</a> · <a href="https://github.com/ai-automation-tools/agent-skills/blob/main/LICENSE">License</a>
 </p>
