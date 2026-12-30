@@ -4,6 +4,14 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-29 — Library: new skills
+
+- `3_Skills/Libraries/googlechrome-modern-web-guidance`: card for `GoogleChrome/modern-web-guidance` (Apache-2.0), Chrome's skills that keep a coding agent on current web platform practice.
+- `3_Skills/Development/Engineering/aae`: `CHSZLab/AgenticAlgorithmEngineering` `directory-plugin/skills/aae` @ `4629e2b` (MIT), performance tuning by falsifiable hypotheses and benchmarks.
+- `3_Skills/Development/Testing/tear`: `anomalyco/tear` `skills/tear` @ `6197d63` (MIT), property and model-based tests with replayable failures.
+
+---
+
 ## 2026-12-28 — Library: new prompts
 
 - `Vibe_Coding_Toolkit/General/multi-agent-code-review` and `brainstorm-to-plan`: `soumatheusgomes/vibe-coding-toolkit` (MIT).
