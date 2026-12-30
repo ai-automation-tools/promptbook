@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-28 — Library: new prompts
+
+- `Vibe_Coding_Toolkit/General/multi-agent-code-review` and `brainstorm-to-plan`: `soumatheusgomes/vibe-coding-toolkit` (MIT).
+- `Paper_Proofreading/General/paper-figure-feedback`: `LimHyungTae/awesome-claudecode-paper-proofreading` (MIT).
+- `CPP_Motion_Guide/General/shot-list-motion-guide`: `cth9191/cpp-motion-guide` (MIT).
+
 ## 2026-12-24 — Library: new agents
 
 - `Development/session-historian`: `VoltAgent/awesome-claude-code-subagents` (MIT), recovers past decisions and fixes from git history and local transcripts.

@@ -32,6 +32,8 @@ repository license.
   15 in site/library/2_Agents/, 4 in site/library/4_Prompts/
 - anthropics/claude-quickstarts: MIT License, Copyright (c) 2023 Anthropic
   5 in site/library/4_Prompts/, 1 in site/library/5_System_Prompts/
+- cth9191/cpp-motion-guide: MIT License, Copyright (c) 2026 Chase AI
+  1 in site/library/4_Prompts/
 - danielmiessler/Fabric: MIT License, Copyright (c) 2012-2024 Scott Chacon and others
   265 in site/library/4_Prompts/
 - davepoon/buildwithclaude: MIT License, Copyright (c) 2025 davepoon
@@ -46,6 +48,8 @@ repository license.
   5 in site/library/4_Prompts/
 - huggingface/smolagents: Apache License, Version 2.0
   1 in site/library/5_System_Prompts/
+- LimHyungTae/awesome-claudecode-paper-proofreading: MIT License, Copyright (c) 2026 Hyungtae Lim
+  1 in site/library/4_Prompts/
 - microsoft/prompts-for-edu: MIT License, Copyright (c) Microsoft Corporation
   16 in site/library/4_Prompts/
 - mistralai/mistral-vibe: Apache License, Version 2.0
@@ -60,6 +64,8 @@ repository license.
   8 in site/library/4_Prompts/
 - rockbenben/ChatGPT-Shortcut: MIT License, Copyright (c) 2023 rockbenben
   106 in site/library/4_Prompts/
+- soumatheusgomes/vibe-coding-toolkit: MIT License, Copyright (c) 2026 Matheus Gomes
+  2 in site/library/4_Prompts/
 - Vincentwei1021/mg-styles-15: MIT License, Copyright (c) 2026 Vincentwei1021
   13 in site/library/4_Prompts/
 - VoltAgent/awesome-claude-code-subagents: MIT License, Copyright (c) 2025 VoltAgent
