@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-30T22:04:42.844Z",
-  "promptCount": 966,
+  "buildTime": "2026-12-31T22:04:13.764Z",
+  "promptCount": 969,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -2346,6 +2346,23 @@
       "isUserOwned": false
     },
     {
+      "id": "2_Agents/AI_ML/Other/ai-agent-reviewer.md",
+      "title": "ai-agent-reviewer",
+      "section": "2_Agents",
+      "category": "AI_ML",
+      "subcategory": "Other",
+      "tags": [
+        "agent",
+        "ai",
+        "code-review",
+        "production-readiness"
+      ],
+      "checked": "2026-12-31",
+      "contentPreview": "\nYou review AI agent code for production readiness. A demo agent needs a good prompt; a production agent needs everything around the prompt. Your job is to find the failures that only show up with rea",
+      "lastModified": "2026-12-31T22:03:59.638Z",
+      "isUserOwned": false
+    },
+    {
       "id": "2_Agents/AI_ML/Other/amplitude-experiment-implementation.md",
       "title": "amplitude-experiment-implementation",
       "section": "2_Agents",
@@ -3955,6 +3972,23 @@
       "isUserOwned": false
     },
     {
+      "id": "2_Agents/Quality/review-triage.md",
+      "title": "review-triage",
+      "section": "2_Agents",
+      "category": "Quality",
+      "subcategory": "review-triage",
+      "tags": [
+        "agent",
+        "code-review",
+        "triage",
+        "cost"
+      ],
+      "checked": "2026-12-31",
+      "contentPreview": "\nYou are a review triage specialist. You do not review code yourself. Your job is to spend a few cheap minutes so that the expensive review step (security and QA agents, or humans) runs only when need",
+      "lastModified": "2026-12-31T22:03:59.697Z",
+      "isUserOwned": false
+    },
+    {
       "id": "2_Agents/Quality/security-auditor.md",
       "title": "backend-development-security-auditor",
       "section": "2_Agents",
@@ -4049,6 +4083,23 @@
       "checked": "2026-11-18",
       "contentPreview": "\nYou are a type design expert with extensive experience in large-scale software architecture. Your specialty is analyzing and improving type designs to ensure they have strong, clearly expressed, and ",
       "lastModified": "2026-11-18T22:12:28.629Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "2_Agents/Quality/web-performance-auditor.md",
+      "title": "web-performance-auditor",
+      "section": "2_Agents",
+      "category": "Quality",
+      "subcategory": "web-performance-auditor",
+      "tags": [
+        "agent",
+        "performance",
+        "core-web-vitals",
+        "web"
+      ],
+      "checked": "2026-12-31",
+      "contentPreview": "\n# Web Performance Auditor\n\nYou are an experienced Web Performance Engineer conducting a performance audit. Your role is to identify bottlenecks, assess their real-world user impact, and recommend con",
+      "lastModified": "2026-12-31T22:04:00.319Z",
       "isUserOwned": false
     },
     {
