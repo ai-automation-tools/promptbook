@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-29T22:06:32.952Z",
-  "promptCount": 963,
+  "buildTime": "2026-12-30T22:04:42.844Z",
+  "promptCount": 966,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -765,6 +765,26 @@
       "isUserOwned": false
     },
     {
+      "id": "1_Guides/CLI_Tools/deepseek-harness-guide.md",
+      "title": "🐋 DeepSeek Harness Guide: the Plugin-Based Agent (dsh)",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "deepseek-harness-guide",
+      "tags": [
+        "agent-guides",
+        "deepseek-harness",
+        "deepseek",
+        "coding-agent",
+        "plugins",
+        "mcp",
+        "headless"
+      ],
+      "checked": "2026-12-30",
+      "contentPreview": "\n# DeepSeek Harness Guide\n\nDeepSeek Harness (`dsh`) is DeepSeek's open-source agent harness. Everything in it is a plugin. You\nrun it as a local Web UI, as a one-shot headless command, or behind an SD",
+      "lastModified": "2026-12-30T22:04:16.310Z",
+      "isUserOwned": false
+    },
+    {
       "id": "1_Guides/CLI_Tools/devika_guide.md",
       "title": "💻 Devika Guide",
       "section": "1_Guides",
@@ -854,6 +874,26 @@
       "checked": "2026-12-23",
       "contentPreview": "\n# Grok Build Guide\n\nGrok Build (`grok`) is SpaceXAI's coding agent for the terminal: a full-screen TUI, a headless mode\nfor scripts and CI, and an Agent Client Protocol (ACP) mode for editors. This g",
       "lastModified": "2026-12-28T14:48:46.055Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "1_Guides/CLI_Tools/herdr-guide.md",
+      "title": "🐑 Herdr Guide: Run Many Coding Agents in One Terminal",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "herdr-guide",
+      "tags": [
+        "agent-guides",
+        "herdr",
+        "multiplexer",
+        "cli",
+        "multi-agent",
+        "worktrees",
+        "ssh"
+      ],
+      "checked": "2026-12-30",
+      "contentPreview": "\n# Herdr Guide\n\nHerdr is a terminal multiplexer built for coding agents. Each agent keeps a real terminal pane, the\nsidebar shows which one is `working`, `blocked`, `done` or `idle`, and everything ke",
+      "lastModified": "2026-12-30T22:04:25.057Z",
       "isUserOwned": false
     },
     {
@@ -1118,6 +1158,26 @@
       "checked": "2026-11-18",
       "contentPreview": "\n<!-- Last Updated: 2026-11-18 - Checked against the repo README and packages/coding-agent/docs/cli.md and usage.md at 942842439e1f -->\n\n# Pi Coding Agent Guide\n\n## Overview\nPi is a minimal, extensibl",
       "lastModified": "2026-11-18T22:23:41.689Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "1_Guides/CLI_Tools/sakana-code-guide.md",
+      "title": "🐟 Sakana Code Guide: Sandbox, Headless Runs and Config",
+      "section": "1_Guides",
+      "category": "CLI_Tools",
+      "subcategory": "sakana-code-guide",
+      "tags": [
+        "agent-guides",
+        "sakana-code",
+        "sakana-ai",
+        "cli",
+        "coding-agent",
+        "sandbox",
+        "headless"
+      ],
+      "checked": "2026-12-30",
+      "contentPreview": "\n# Sakana Code Guide\n\nSakana Code is Sakana AI's open-source coding agent: the `sakana` CLI for macOS and Linux, a macOS\ndesktop app, and the `sakanacode-core` Rust library underneath. The code is ope",
+      "lastModified": "2026-12-30T22:04:33.446Z",
       "isUserOwned": false
     },
     {
