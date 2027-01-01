@@ -4,6 +4,12 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-31 — Library: new agents
+
+- `Quality/review-triage`: `VoltAgent/awesome-claude-code-subagents` (MIT), decides how deep a change's review needs to be before spending on one.
+- `AI_ML/Other/ai-agent-reviewer`: `VoltAgent/awesome-claude-code-subagents` (MIT), reviews LLM agent code for production failures.
+- `Quality/web-performance-auditor`: `addyosmani/agent-skills` (MIT), Core Web Vitals and loading audit that never invents metrics.
+
 ## 2026-12-30 — Library: new guides
 
 - `1_Guides/CLI_Tools/deepseek-harness-guide`: `deepseek-ai/deepseek-harness` (MIT), running `dsh`, models, permissions, headless runs, MCP and skills.

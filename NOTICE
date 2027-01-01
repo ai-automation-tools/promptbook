@@ -20,6 +20,8 @@ repository license.
   3 in site/library/2_Agents/
 - aaif-goose/goose: Apache License, Version 2.0
   2 in site/library/5_System_Prompts/
+- addyosmani/agent-skills: MIT License, Copyright (c) 2025 Addy Osmani
+  1 in site/library/2_Agents/
 - affaan-m/ECC: MIT License, Copyright (c) 2026 Affaan Mustafa
   4 in site/library/2_Agents/
 - anomalyco/opencode: MIT License, Copyright (c) 2025 opencode
@@ -69,7 +71,7 @@ repository license.
 - Vincentwei1021/mg-styles-15: MIT License, Copyright (c) 2026 Vincentwei1021
   13 in site/library/4_Prompts/
 - VoltAgent/awesome-claude-code-subagents: MIT License, Copyright (c) 2025 VoltAgent
-  49 in site/library/2_Agents/
+  51 in site/library/2_Agents/
 - wshobson/agents: MIT License, Copyright (c) 2024 Seth Hobson
   18 in site/library/2_Agents/
 
