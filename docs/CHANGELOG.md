@@ -4,6 +4,15 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2027-01-01 — Library: new MCP servers
+
+- `Apps_and_Services/google-workspace`: `google/mcp` (Apache-2.0), Google's hosted Gmail, Drive, Docs, Calendar and other Workspace servers.
+- `Apps_and_Services/slack`: `slackapi/slack-skills-plugin` (MIT), Slack's hosted server.
+- `Databases/metabase`: `metabase/metabase` (AGPL-3.0), the server built into Metabase.
+- `Databases/datasette`: `datasette/datasette-mcp` (Apache-2.0), a read-only SQL endpoint on any Datasette.
+
+---
+
 ## 2026-12-31 — Library: new agents
 
 - `Quality/review-triage`: `VoltAgent/awesome-claude-code-subagents` (MIT), decides how deep a change's review needs to be before spending on one.
