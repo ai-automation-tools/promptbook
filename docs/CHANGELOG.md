@@ -4,6 +4,14 @@ Shipped work, newest first. Forward-looking plans live in [ROADMAP.md](ROADMAP.m
 
 ---
 
+## 2026-12-30 — Library: new guides
+
+- `1_Guides/CLI_Tools/deepseek-harness-guide`: `deepseek-ai/deepseek-harness` (MIT), running `dsh`, models, permissions, headless runs, MCP and skills.
+- `1_Guides/CLI_Tools/herdr-guide`: `herdrdev/herdr` (Apache-2.0), running and scripting many coding agents in one terminal.
+- `1_Guides/CLI_Tools/sakana-code-guide`: `SakanaAI/SakanaCode` (Apache-2.0), the `sakana` CLI's sandbox, headless runs and config.
+
+---
+
 ## 2026-12-29 — Library: new skills
 
 - `3_Skills/Libraries/googlechrome-modern-web-guidance`: card for `GoogleChrome/modern-web-guidance` (Apache-2.0), Chrome's skills that keep a coding agent on current web platform practice.
