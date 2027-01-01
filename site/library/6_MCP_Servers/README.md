@@ -14,11 +14,11 @@ themselves are installed from their sources, never vendored here.
 | `Browser_Automation/` | Playwright, Chrome DevTools, OpenCode Browse |
 | `Developer_Tools/` | GitHub, Context7, MarkItDown, REA, Codebase Memory, Grafana, Serena, Context Mode, Framelink for Figma, Docker MCP Gateway, Azure DevOps, Postman, Mobile MCP, Sentry, Datadog, SonarQube, Buildkite, MobileBuildMCP, sandbox-mcp, MCP for Unity, DroidPod, and this library's own server |
 | `Cloud_Platforms/` | Supabase, Cloudflare, AWS, MongoDB, Neon, Terraform, Heroku, Azure, Kubernetes, Firebase |
-| `Databases/` | MCP Toolbox for Databases, ClickHouse, Qdrant, Redis, DuckDB and MotherDuck, Postgres MCP Pro, Pinecone |
+| `Databases/` | MCP Toolbox for Databases, ClickHouse, Qdrant, Redis, DuckDB and MotherDuck, Postgres MCP Pro, Pinecone, Metabase, Datasette |
 | `Web_and_Search/` | Exa, Tavily, Firecrawl, Apify, Perplexity, Brave Search |
-| `Apps_and_Services/` | Notion, n8n workflow builder, Resend, Stripe, Atlassian, Hugging Face, Blender, Todoist, Contentful, Google Analytics, Sanity, Zapier, Square, Mapbox, Auth0, Pascal Editor |
+| `Apps_and_Services/` | Notion, n8n workflow builder, Resend, Stripe, Atlassian, Hugging Face, Blender, Todoist, Contentful, Google Analytics, Sanity, Zapier, Square, Mapbox, Auth0, Pascal Editor, Google Workspace, Slack |
 
-71 cards, started 2026-10-21.
+75 cards, started 2026-10-21.
 
 ## How it stays current
 

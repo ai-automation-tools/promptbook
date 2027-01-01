@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "buildTime": "2026-12-31T22:04:13.764Z",
-  "promptCount": 969,
+  "buildTime": "2027-01-01T22:05:23.287Z",
+  "promptCount": 973,
   "prompts": [
     {
       "id": "1_Guides/API_Providers/agno-guide.md",
@@ -16013,6 +16013,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Apps_and_Services/google-workspace.md",
+      "title": "🔌 Google Workspace",
+      "section": "6_MCP_Servers",
+      "category": "Apps_and_Services",
+      "subcategory": "google-workspace",
+      "tags": [
+        "mcp-server",
+        "apps-and-services",
+        "google",
+        "gmail",
+        "google-drive",
+        "official"
+      ],
+      "checked": "2027-01-01",
+      "contentPreview": "\n# Google Workspace MCP server\n\nGoogle's hosted servers for Gmail, Drive, Docs, Sheets, Slides, Calendar, Chat, Tasks and contacts, one endpoint per product.\n\n| | |\n|:---|:---|\n| **Source** | [google/",
+      "lastModified": "2027-01-01T22:04:10.550Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Apps_and_Services/hugging-face.md",
       "title": "🔌 Hugging Face",
       "section": "6_MCP_Servers",
@@ -16141,6 +16160,25 @@
       "checked": "2026-11-27",
       "contentPreview": "\n# Sanity MCP server\n\nSanity's hosted server for reading and editing a project's content, datasets, releases and schemas, so an agent works on your real content model instead of guessing it.\n\n| | |\n|:",
       "lastModified": "2026-11-27T22:03:19.502Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Apps_and_Services/slack.md",
+      "title": "🔌 Slack",
+      "section": "6_MCP_Servers",
+      "category": "Apps_and_Services",
+      "subcategory": "slack",
+      "tags": [
+        "mcp-server",
+        "apps-and-services",
+        "slack",
+        "messaging",
+        "search",
+        "official"
+      ],
+      "checked": "2027-01-01",
+      "contentPreview": "\n# Slack MCP server\n\nSlack's hosted server for searching messages and files, reading channels and threads, sending and scheduling messages, and working with canvases and lists.\n\n| | |\n|:---|:---|\n| **",
+      "lastModified": "2027-01-01T22:04:10.551Z",
       "isUserOwned": false
     },
     {
@@ -16481,6 +16519,25 @@
       "isUserOwned": false
     },
     {
+      "id": "6_MCP_Servers/Databases/datasette.md",
+      "title": "🔌 Datasette",
+      "section": "6_MCP_Servers",
+      "category": "Databases",
+      "subcategory": "datasette",
+      "tags": [
+        "mcp-server",
+        "databases",
+        "datasette",
+        "sqlite",
+        "sql",
+        "official"
+      ],
+      "checked": "2027-01-01",
+      "contentPreview": "\n# Datasette MCP server\n\nA plugin that gives any Datasette instance an MCP endpoint, so an agent can list databases, read schemas and run read-only SQL.\n\n| | |\n|:---|:---|\n| **Source** | [datasette/da",
+      "lastModified": "2027-01-01T22:04:10.556Z",
+      "isUserOwned": false
+    },
+    {
       "id": "6_MCP_Servers/Databases/mcp-toolbox.md",
       "title": "🔌 MCP Toolbox for Databases",
       "section": "6_MCP_Servers",
@@ -16496,6 +16553,25 @@
       "checked": "2026-11-18",
       "contentPreview": "\n# MCP Toolbox for Databases\n\nOne server that connects an agent to PostgreSQL, MySQL, BigQuery, Spanner, MongoDB, Redis and many more databases, with prebuilt or custom tools.\n\n## Install\n\n**Any MCP c",
       "lastModified": "2026-11-18T22:19:06.338Z",
+      "isUserOwned": false
+    },
+    {
+      "id": "6_MCP_Servers/Databases/metabase.md",
+      "title": "🔌 Metabase",
+      "section": "6_MCP_Servers",
+      "category": "Databases",
+      "subcategory": "metabase",
+      "tags": [
+        "mcp-server",
+        "databases",
+        "metabase",
+        "analytics",
+        "business-intelligence",
+        "official"
+      ],
+      "checked": "2027-01-01",
+      "contentPreview": "\n# Metabase MCP server\n\nThe MCP server built into Metabase, so an agent can search, query and create content through your semantic layer with your own permissions.\n\n| | |\n|:---|:---|\n| **Source** | [m",
+      "lastModified": "2027-01-01T22:04:10.554Z",
       "isUserOwned": false
     },
     {
